@@ -3,6 +3,11 @@
 > **Stato nel gioco:** reazioni base presenti; Overwatch interattivo e finestre E14 ancora in sviluppo
 > **Tipo:** guida giocatore, non normativa
 
+![Reazioni e decision boundary: Overwatch, Fast Reaction a 3 secondi, trigger predittivi e commit](images/wiki/core/04_reazioni-decision-boundary.png)
+
+> Nella figura «HOLD / COMMIT» accosta due cose diverse: il **Commit** chiude il piano a fine Planning,
+> mentre `HOLD` è la risposta di default quando una finestra scade. Il testo qui sotto è quello valido.
+
 ## Tre concetti diversi
 
 ### Prepared Reaction
@@ -24,6 +29,11 @@ Esempio tipico: Overwatch con `FIRE` oppure `HOLD`.
 È la vera scommessa del tipo:
 
 > «Penso che entrerai proprio lì.»
+
+![Modello decisionale unificato: Opportunity, Commit, Resolution, Effect e dove si applica a ciascun tipo di azione](images/wiki/gameplay/13_opportunity-commit-resolution-effect.png)
+
+Lo stesso schema `Opportunity → Commit → Resolution → Effect` copre azione normale, azione ritardata,
+Predictive Action e reazione: cambia **quando** avviene il commit, non la struttura.
 
 ## Overwatch
 

@@ -15,14 +15,25 @@ RefactorTactics è un tattico a **turni simultanei** su griglia esagonale: tutti
 ## Manuale
 
 - [[Meccaniche|Meccaniche]]
+- [[Sinergie e combinazioni|Sinergie-e-Combinazioni]]
 - [[Azioni e movimento|azioni-e-movimento]]
 - [[Combattimento e targeting|combattimento-e-targeting]]
 - [[Mappa, terreni e ambiente|mappa-terreni-e-ambiente]]
 - [[Reazioni, Overwatch e predizione|reazioni-overwatch-e-previsioni]]
+- [[Planning e coordinazione|planning-e-coordinazione]]
 - [[Visibilità, rumore e informazione|visibilita-rumore-e-informazione]]
 - [[Obiettivi e fine partita|obiettivi-e-fine-partita]]
 - [[FAQ|faq]]
 - [[Glossario|glossario]]
+
+## Sotto il cofano
+
+- [[TurnLog e determinismo|turnlog-e-determinismo]]
+
+## Fazioni
+
+- [[Fazioni|Fazioni]]
+- [[Conflux|Fazione-Conflux]] · [[Constrine|Fazione-Constrine]] · [[Sentinel Directorate|Fazione-Sentinel-Directorate]] · [[Resonance|Fazione-Resonance]]
 
 ## Personaggi
 

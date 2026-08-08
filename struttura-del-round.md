@@ -21,6 +21,8 @@ MOVE
 CLEANUP
 ```
 
+![Anatomia di un turno: Pianificazione 30 s, Prep, Dash, Blast, Move, Cleanup con il contenuto di ogni fase](images/wiki/core/02_anatomia-turno.png)
+
 ## Planning
 
 È la fase delle decisioni. Il giocatore prepara intenzioni e fallback senza conoscere il planning nemico.

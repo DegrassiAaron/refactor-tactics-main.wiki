@@ -7,6 +7,8 @@
 
 RefactorTactics non vuole che il giocatore conosca automaticamente tutto ciò che l'avversario sta facendo. La posizione, il facing, la linea di vista e il rumore devono creare **informazione parziale**, non caos casuale.
 
+![Facing, line of sight, cover e percezione: i quattro sistemi che definiscono l'informazione disponibile](images/wiki/core/07_facing-los-cover-percezione.png)
+
 ## Tre livelli di conoscenza
 
 Il modello ridotto della v0.1 usa:

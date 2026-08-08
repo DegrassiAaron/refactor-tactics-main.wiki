@@ -3,12 +3,18 @@
 > **Stato nel gioco:** tassonomia canonica; migrazione degli Stable ID legacy ancora in corso
 > **Tipo:** guida giocatore, non normativa
 
+![Le azioni di base disponibili a ogni eroe, con la relativa fase di risoluzione](images/wiki/core/03_azioni-universali-dash.png)
+
+> **Due avvertenze sulla figura.** Mostra `Dash` fra le azioni di base: `Dash` è invece una **mobilità
+> speciale**, con cooldown, non una fondamentale garantita a ogni eroe. E accorpa `Brace / Guard` in una
+> sola voce: sono **due azioni distinte**. Fa testo l'elenco qui sotto.
+
 ## Le azioni generiche
 
-La grammatica comune del gioco è:
+La grammatica comune del gioco è di **sette** voci:
 
 ```text
-Wait · BasicAttack · Interact · Brace · Move · Overwatch
+Wait · Move · BasicAttack · Guard · Brace · Interact · Overwatch
 ```
 
 Il kit di un personaggio aggiunge abilità specifiche sopra questa base.
@@ -24,6 +30,11 @@ L'attacco base del personaggio. Danno, range e forma dipendono dall'eroe.
 ### Interact
 
 Interazione con elementi della mappa come porte, console, ponti o obiettivi quando le relative regole lo permettono.
+
+### Guard
+
+Guardia: riduce di **15** il primo danno diretto ricevuto e regge una spinta di 1 cella. La riduzione vale
+solo contro ciò che arriva nell'arco frontale — vedi [[Facing e direzionalità|Meccanica-facing-e-direzionalita]].
 
 ### Brace
 

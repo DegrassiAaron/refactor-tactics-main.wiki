@@ -3,11 +3,15 @@
 > **Stato nel gioco:** terreni v0.1 implementati; strutture e interazioni continuano a essere estese
 > **Tipo:** guida giocatore, non normativa
 
+![La mappa è un'arma: superfici, oggetti, coperture e transizioni su una scena esagonale isometrica](images/wiki/core/05_mappa-e-un-arma.png)
+
 ## La mappa è un grafo tattico
 
 Ogni esagono è una posizione logica e i collegamenti determinano dove un'unità può andare. I livelli permettono di rappresentare terreno, ponti, quote e altri percorsi sovrapposti.
 
 Porte e ponti non sono soltanto mesh decorative: possono cambiare la **topologia** del percorso.
+
+![Mappa tattica esagonale: legenda dei tipi di cella, percorso a tappe e costo di movimento](images/wiki/gameplay/11_mappa-grafo-movimento.png)
 
 ## Gli 8 terreni della v0.1
 
@@ -24,7 +28,7 @@ Porte e ponti non sono soltanto mesh decorative: possono cambiare la **topologia
 
 ## Acqua ed elettricità
 
-L'acqua bassa rende l'unità `Wet` e crea una superficie conduttiva. Il sistema ambientale può quindi trasformare una scelta di percorso in una vulnerabilità o in un setup di combo.
+L'acqua bassa rende l'unità `Wet` e crea una superficie conduttiva. Il sistema ambientale può quindi trasformare una scelta di percorso in una vulnerabilità o in un setup di interazione sistemica.
 
 ## Fuoco
 
@@ -52,3 +56,7 @@ La quota non dà un bonus numerico universale alla vista nella v0.1. È già imp
 - [[Acqua ed elettricità|Meccanica-acqua-e-elettricita]]
 - [[Fuoco e stati|Meccanica-fuoco-e-stati]]
 - [[Topologia dinamica|Meccanica-topologia-dinamica]]
+
+## Sinergie
+
+Le interazioni ambientali sono regole del sistema, non abilità di una coppia specifica. Vedi [[Sinergie e combinazioni|Sinergie-e-Combinazioni]].

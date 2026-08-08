@@ -3,7 +3,9 @@
 * [[Come si gioca|come-si-gioca]]
 * [[Regole fondamentali|regole-fondamentali]]
 * [[Struttura del round|struttura-del-round]]
+* [[Planning e coordinazione|planning-e-coordinazione]]
 * [[Meccaniche|Meccaniche]]
+* [[Sinergie e combinazioni|Sinergie-e-Combinazioni]]
 * [[Personaggi|Personaggi]]
 * [[FAQ|faq]]
 * [[Glossario|glossario]]
@@ -19,6 +21,16 @@
 * [[Facing|Meccanica-facing-e-direzionalita]]
 * [[Overwatch|Meccanica-overwatch]]
 * [[Obiettivi|Meccanica-obiettivi-dinamici]]
+
+### Tecnica
+* [[TurnLog e determinismo|turnlog-e-determinismo]]
+
+### Fazioni
+* [[Indice fazioni|Fazioni]]
+* [[Conflux|Fazione-Conflux]]
+* [[Constrine|Fazione-Constrine]]
+* [[Sentinel Directorate|Fazione-Sentinel-Directorate]]
+* [[Resonance|Fazione-Resonance]]
 
 ### Roster v0.1
 * [[Flux|Personaggio-flux]]

@@ -9,6 +9,20 @@
 > **Design status:** `IMPLEMENTED`  
 > **Roster status:** Release v0.1
 
+![Bastion — architetto tattico, difesa e controllo del campo](images/roster/28_bastion-card-v0.1.png)
+
+## Fazione
+
+| Campo | Valore |
+| --- | --- |
+| Fazione | [[Constrine|Fazione-Constrine]] |
+| FactionId | `Faction.Constrine` |
+| Faction Mark | `#D7A83E` |
+| Scenario dimostrativo | `Team.Constrine.BastionVektor.OnlyExit` |
+| Scenario status | `GATED` |
+
+Il colore di fazione è un accento identitario e non sostituisce la palette individuale o il colore runtime della squadra.
+
 ## Panoramica
 
 Guardian/architetto del campo: crea e riconfigura coperture, controlla gli spazi e si interpone per gli alleati.
@@ -139,6 +153,8 @@ Il controgioco è geometrico: aggirare le coperture, distruggere o rendere irril
 | Resource_ID | Nome | Cap | Start | Regen | Regen_Trigger | Spesa | Regola | Audience | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RES_BASTION_STRUCTURE | Integrità Strutturale | 4 | — | 1 | Cleanup | Abilità firma | Cap 4; start non specificato | Team-visible | CANONICAL_PARTIAL |
+
+> **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|Sinergie-e-Combinazioni]].
 
 ## Abilità
 

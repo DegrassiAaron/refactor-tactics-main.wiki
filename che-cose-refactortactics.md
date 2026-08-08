@@ -9,6 +9,12 @@
 
 Il cuore del gioco è quindi la **previsione**: non devi soltanto trovare una buona azione, ma capire cosa pensi che faranno avversari e alleati nello stesso round.
 
+![RefactorTactics in 60 secondi: pianifica, decidi, usa l'ambiente, vinci; roster v0.1 e pilastri di sistema](images/wiki/core/01_refactortactics-in-60-secondi.png)
+
+> La figura riassume i pilastri. L'etichetta «fog of war» va letta come genere, non come meccanica: il gioco
+> non nasconde la mappa, usa **conoscenza parziale** a livelli. Vedi
+> [[Visibilità, rumore e informazione|visibilita-rumore-e-informazione]].
+
 ## Le idee fondamentali
 
 ### Tutti decidono nello stesso momento

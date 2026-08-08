@@ -9,6 +9,20 @@
 > **Design status:** `IMPLEMENTED`  
 > **Roster status:** Release v0.1
 
+![Vektor — duellante predittivo, eliminazione e mobilità](images/roster/29_vektor-card-v0.1.png)
+
+## Fazione
+
+| Campo | Valore |
+| --- | --- |
+| Fazione | [[Constrine|Fazione-Constrine]] |
+| FactionId | `Faction.Constrine` |
+| Faction Mark | `#D7A83E` |
+| Scenario dimostrativo | `Team.Constrine.BastionVektor.OnlyExit` |
+| Scenario status | `GATED` |
+
+Il colore di fazione è un accento identitario e non sostituisce la palette individuale o il colore runtime della squadra.
+
 ## Panoramica
 
 Duellante predittivo: il più mobile del roster, punisce traiettorie e movimento con dash, intercetti e deviazioni.
@@ -139,6 +153,8 @@ Il controgioco consiste nel cambiare rotta, usare coperture e LOS per negare le 
 | Resource_ID | Nome | Cap | Start | Regen | Regen_Trigger | Spesa | Regola | Audience | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RES_VEKTOR_MOMENTUM | Slancio | 4 | — | 1 | Movimento eseguito | Abilità firma | Cap 4; start non specificato | Team-visible | CANONICAL_PARTIAL |
+
+> **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|Sinergie-e-Combinazioni]].
 
 ## Abilità
 

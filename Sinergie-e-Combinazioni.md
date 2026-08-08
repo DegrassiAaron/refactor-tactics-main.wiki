@@ -1,0 +1,110 @@
+# Sinergie e combinazioni
+
+Le **abilità appartengono ai singoli personaggi**. RefactorTactics non raggruppa le abilità in "combo di coppia", "kit di fazione" o pacchetti legati a una specifica composizione.
+
+La sinergia nasce quando **due o più definizioni indipendenti** interagiscono attraverso le normali regole del gioco: stati, superfici, geometria, movimento, cover, targeting, informazione e reaction.
+
+## Regola fondamentale
+
+```text
+Personaggio
+└── abilità proprie
+
+Sistema di gioco
+└── stati / superfici / tag / eventi / geometria
+
+Sinergia
+└── esempio derivato dall'interazione dei due livelli sopra
+```
+
+Quindi:
+
+- `Riva` può applicare `Wet` perché è una proprietà del suo kit;
+- `Flux.LinearDischarge` legge `Wet` perché è una proprietà della sua abilità;
+- **Riva + Flux** è un esempio di sinergia, non una nuova abilità e non un legame hard-coded fra i due eroi.
+
+## Tre livelli distinti
+
+### 1. Kit del personaggio
+
+È la fonte delle sue abilità, reaction, risorsa firma, varianti ed equipaggiamento specifico. Una pagina personaggio non possiede regole di un altro personaggio.
+
+### 2. Interazione sistemica
+
+È una regola che esiste indipendentemente da chi la produce. Esempi:
+
+| Interazione | Lettura |
+| --- | --- |
+| `Wet → Electric` | una sorgente applica Wet; un effetto elettrico può leggerlo |
+| `Push → Hazard` | uno spostamento forzato porta una unità in una cella pericolosa |
+| `Cover/Door → LOS` | una modifica topologica cambia tiro e visibilità |
+| `Route Control → Prediction` | restringere le rotte rende una Predictive Action più leggibile |
+| `Noise → Reaction` | un evento sonoro autorizzato può generare informazione/opportunity |
+
+La regola deve vivere nel sistema proprietario: terreno, status, movement, cover, perception, reaction, ecc.
+
+### 3. Sinergia tattica
+
+È un **esempio** di come personaggi indipendenti possono sfruttare una stessa interazione. Non crea automaticamente bonus di squadra, abilità condivise o nuove regole.
+
+## Esempi del roster
+
+![Quattro esempi di combinazione ambientale fra i personaggi del roster v0.1](images/wiki/core/06_combo-ambientali-v0.1.png)
+
+> **Come leggere la figura.** Le frecce non sono abilità di coppia: ogni riga è una **interazione sistemica**
+> (Wet, spinta, terreno pericoloso, copertura) che due kit indipendenti riescono a sfruttare. La stessa riga
+> funzionerebbe con qualunque altra sorgente valida dello stesso stato.
+>
+> Un nome è storico: la scarica elettrica di Flux si chiama `Flux.LinearDischarge` — *Scarica lineare* — non
+> «Arc Lance». Gli altri corrispondono al catalogo: `Riva.PressureJet`, `Riva.CircularTide`, `Bastion.Ram`,
+> `Flux.ConductiveNode`, `Bastion.KineticPanel`, `Vektor.InterceptShot`.
+
+### Flux + Riva — Wet → Electric
+
+Riva può creare `Wet`; Flux può sfruttarlo con `LinearDischarge`. La dipendenza è **dallo stato Wet**, non da `Hero.Riva`.
+
+### Bastion + Vektor — Route Control → Prediction
+
+Bastion può modificare linee e percorsi; Vektor beneficia quando il movimento avversario diventa più prevedibile. Vektor non riceve un'abilità speciale perché Bastion è in squadra.
+
+### Steel + Murdock — Protection → Fire Sector
+
+Steel protegge e stabilizza una zona; Murdock può investire tempo/risorse per controllare un settore di tiro. La cooperazione usa difesa, posizione e targeting ordinari.
+
+### Aurora + Kwang — Terrain Shaping → Anchor Geometry
+
+Aurora modifica il valore delle rotte; Kwang sceglie dove piazzare il proprio Anchor. Nessuna delle due abilità appartiene alla combinazione Aurora+Kwang.
+
+## Fazioni
+
+Le fazioni descrivono identità, filosofia, linguaggio visivo e affinità tattiche. **Non definiscono kit condivisi e non concedono `FactionSetBonus` impliciti.**
+
+Le pagine fazione mostrano quindi **esempi di sinergia**, non "abilità della fazione".
+
+## Scenari
+
+Uno scenario può dimostrare una combinazione specifica, per esempio `Team.Conflux.FluxRiva.ConductiveFlood`, ma lo scenario è soltanto una **fixture dimostrativa**:
+
+```text
+Scenario
+→ seleziona personaggi e intenti
+→ usa abilità già definite nei rispettivi kit
+→ attraversa le regole sistemiche normali
+→ produce TurnLog / esito
+```
+
+Lo scenario non deve contenere una seconda implementazione dell'abilità o una regola speciale `if Flux && Riva`.
+
+## Regola per la Wiki
+
+Quando una pagina cita una combinazione:
+
+1. nomina prima la **regola sistemica**;
+2. presenta i personaggi come **esempio**;
+3. collega alle singole pagine personaggio per i kit;
+4. non attribuisce un'abilità a una coppia o a una fazione;
+5. non inventa bonus di composizione.
+
+## Stato
+
+Questa pagina è una guida player-facing derivata dal modello dati e dalle decisioni di progetto. I valori competitivi restano nei cataloghi/versioni canoniche della repository.
