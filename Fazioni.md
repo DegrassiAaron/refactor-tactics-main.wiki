@@ -1,5 +1,26 @@
 # Fazioni
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-FACTION-SYSTEM -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-FACTION-SYSTEM` · Release: `v0.2` · Roadmap: `—`  
+> Stato: **DESIGNED** · Gate: `0/7`  
+> Scenario: `—`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-FACTION-SYSTEM -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-FACTION-SCENARIOS -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-FACTION-SCENARIOS` · Release: `v0.2` · Roadmap: `—`  
+> Stato: **DESIGNED** · Gate: `0/7`  
+> Scenario: `Team.Conflux.FluxRiva.ConductiveFlood (pianificato)`  
+> Gli scenari di fazione sono **dichiarati ma non esistono** in `Scenarios/`: non si possono ancora giocare.  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-FACTION-SCENARIOS -->
+
 ![RefactorTactics factions](images/factions/factions-overview.png)
 
 Le fazioni definiscono **identità narrativa, filosofia, dottrina tattica, linguaggio visivo e legami fra personaggi**. Non sono classi e non concedono bonus automatici.
@@ -39,7 +60,6 @@ Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 **Principio:** Potere e posizione hanno valore quando entrano in risonanza.  
 **Palette primaria:** `#725CF4`
 
-
 ## Mappa del roster
 
 | Fazione | FactionId | Release iniziale | Membri |
@@ -48,7 +68,6 @@ Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 | [[Constrine|Fazione-Constrine]] | `Faction.Constrine` | v0.1 | [[Bastion|Personaggio-bastion]], [[Vektor|Personaggio-vektor]] |
 | [[Sentinel Directorate|Fazione-Sentinel-Directorate]] | `Faction.Sentinel` | v0.2 | [[Steel|Personaggio-steel]], [[Murdock|Personaggio-murdock]] |
 | [[Resonance|Fazione-Resonance]] | `Faction.Resonance` | v0.2 | [[Aurora|Personaggio-aurora]], [[Kwang|Personaggio-kwang]] |
-
 
 ## Abilità e fazioni
 

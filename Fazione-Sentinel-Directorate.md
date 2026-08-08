@@ -1,5 +1,15 @@
 # Sentinel Directorate
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-FACTION-SYSTEM -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-FACTION-SYSTEM` · Release: `v0.2` · Roadmap: `—`  
+> Stato: **DESIGNED** · Gate: `0/7`  
+> Scenario: `—`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-FACTION-SYSTEM -->
+
 ![Sentinel Directorate faction icon](images/factions/sentinel-directorate.png)
 
 > **FactionId:** `Faction.Sentinel`  
@@ -52,7 +62,6 @@ Un esempio di sinergia coerente con la fazione è:
 
 Questa sinergia deve emergere dalle normali regole di movimento, terreno, targeting, reaction e simulazione; non da `FactionSetBonus` o modificatori nascosti.
 > **Ownership:** questo esempio non definisce abilità condivise. Ogni abilità resta nel kit del proprio personaggio; la sinergia emerge dalle regole sistemiche. Lo ScenarioId è una fixture dimostrativa, non una fonte di gameplay.
-
 
 ## Linguaggio visivo
 
