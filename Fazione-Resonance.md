@@ -1,0 +1,157 @@
+# Resonance
+
+![Resonance faction icon](images/factions/resonance.png)
+
+> **FactionId:** `Faction.Resonance`  
+> **Prima apparizione:** `v0.2`  
+> **Membri iniziali:** [[Aurora|Personaggio-aurora]] · [[Kwang|Personaggio-kwang]]  
+> **Stato Wiki:** identità filosofica/tattica e visual language definiti; lore storica dettagliata `TBD`
+
+## Sintesi
+
+Resonance tratta il combattimento come preparazione, allineamento e timing. Gli elementi non sono il fine: servono a costruire una geometria e un momento in cui posizione e potere entrano in risonanza.
+
+> **Principio:** Potere e posizione hanno valore quando entrano in risonanza.
+
+### Domanda tattica
+
+> Come preparo il campo e il momento giusto per entrare in sintonia?
+
+## Motto
+
+**Find the moment.**  
+*Trova il momento.*
+
+> Il motto è ancora **provvisorio**.
+
+## Identità e filosofia
+
+Le fazioni di RefactorTactics non sono classi e non impongono una composizione di squadra. Descrivono una filosofia, un linguaggio visivo e modi naturali di cooperare. Un team può mescolare liberamente fazioni diverse e **non esistono bonus automatici per una composizione mono-fazione**.
+
+## Valori
+
+- preparazione;
+- allineamento;
+- timing;
+- commitment;
+- controllo della geometria;
+
+## Dottrina tattica
+
+- terrain shaping;
+- controllo delle rotte;
+- ancore posizionali;
+- pressione su punti preparati;
+- esecuzione nel momento favorevole;
+
+Un esempio di sinergia coerente con la fazione è:
+
+> **Aurora trasforma il valore delle rotte con Frozen Domain; Kwang piazza Electric Anchor nel punto che quella trasformazione rende strategico.**
+
+Questa sinergia deve emergere dalle normali regole di movimento, terreno, targeting, reaction e simulazione; non da `FactionSetBonus` o modificatori nascosti.
+> **Ownership:** questo esempio non definisce abilità condivise. Ogni abilità resta nel kit del proprio personaggio; la sinergia emerge dalle regole sistemiche. Lo ScenarioId è una fixture dimostrativa, non una fonte di gameplay.
+
+
+## Linguaggio visivo
+
+- cerchi concentrici;
+- onde;
+- geometria radiale;
+- ancore;
+- nuclei;
+- pattern ritmici;
+- strutture concentriche;
+
+### Simbolo
+
+Due anelli interrotti attorno a un nucleo centrale.
+
+L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
+
+## Palette
+
+| Token | HEX |
+| --- | --- |
+| Primary | `#725CF4` |
+| Secondary | `#B8A9F7` |
+| Dark | `#292638` |
+| Light | `#DDDDEC` |
+
+### Palette dei membri
+
+| Personaggio | Primary | Secondary | Accent | Faction Mark |
+| --- | --- | --- | --- | --- |
+| Aurora | `#9CE5F5` | `#EEF8FA` | `#A38BEF` | `#725CF4` |
+| Kwang | `#6547D8` | `#292736` | `#E5B84B` | `#725CF4` |
+
+**Faction Mark** è un accento identitario secondario. Non sostituisce la palette personale del personaggio e non coincide con il colore runtime di squadra.
+
+## Membri
+
+| Personaggio | Signature | Faction Mark |
+| --- | --- | --- |
+| [[Aurora|Personaggio-aurora]] | Frozen Domain | `#725CF4` |
+| [[Kwang|Personaggio-kwang]] | Electric Anchor | `#725CF4` |
+
+## Esempio di sinergia
+
+### Frozen Anchor
+
+**ScenarioId:** `Team.Resonance.AuroraKwang.FrozenAnchor`  
+**Status:** `GATED / non trovato nel registry corrente`
+
+Aurora trasforma il valore delle rotte con Frozen Domain; Kwang piazza Electric Anchor nel punto che quella trasformazione rende strategico.
+
+La specifica di design richiede che lo scenario usi la normale pipeline:
+
+`Planning → Commit → Snapshot → Resolver → TurnLog`
+
+e che non introduca logica speciale per la fazione.
+
+## Scenario dimostrativo
+
+Al momento lo Stable Scenario ID è definito nella specifica delle fazioni, ma **non è stato trovato nel registry/codice corrente della repository**. Per questo la Wiki lo presenta come **Gated**, non come scenario già lanciabile.
+
+Quando diventa `Active`, questa sezione dovrà indicare anche:
+
+- path reale dello scenario;
+- MapId;
+- modalità Visual/Fast/Headless;
+- requisiti;
+- expected result;
+- StateHash / LogHash quando usati come golden.
+
+## Lore
+
+### Canon attuale
+
+Sono canoniche l'identità filosofica, la dottrina tattica, il roster iniziale e il linguaggio visivo descritti in questa pagina.
+
+### TBD
+
+Non sono ancora definiti in modo canonico:
+
+- origine geopolitica;
+- fondatori;
+- leadership;
+- territorio/pianeta;
+- cronologia storica;
+- guerre e alleanze.
+
+Questi elementi non vengono inventati nella Wiki.
+
+## Colore di fazione != colore squadra
+
+La fazione è identità narrativa e visiva. Il colore squadra dipende invece dal match. La baseline proposta per la leggibilità runtime resta separata (`Friendly` / `Enemy`) e non deve recolorare completamente il personaggio.
+
+## Collegamenti
+
+- [[Fazioni|Fazioni]]
+- [[Aurora|Personaggio-aurora]] · [[Kwang|Personaggio-kwang]]
+- [[Meccaniche|Meccaniche]]
+- [[Sinergie e combinazioni|Sinergie-e-Combinazioni]]
+- [[Come si gioca|come-si-gioca]]
+
+## Fonte
+
+Questa pagina deriva dalla specifica **RefactorTactics — Consolidamento fazioni, identità visiva, roster e scenari di cooperazione** del 2026-08-08.

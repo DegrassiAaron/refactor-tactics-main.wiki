@@ -11,6 +11,18 @@
 > **Design status:** `DATA_SPEC`  
 > **Roster status:** Release v0.2
 
+## Fazione
+
+| Campo | Valore |
+| --- | --- |
+| Fazione | [[Sentinel Directorate|Fazione-Sentinel-Directorate]] |
+| FactionId | `Faction.Sentinel` |
+| Faction Mark | `#356FF6` |
+| Scenario dimostrativo | `Team.Sentinel.SteelMurdock.HoldTheLine` |
+| Scenario status | `GATED` |
+
+Il colore di fazione è un accento identitario e non sostituisce la palette individuale o il colore runtime della squadra.
+
 ## Panoramica
 
 Marksman di controllo che domina linee di tiro e settori attraverso Focus, Overwatch, sensori e fuoco di soppressione. Premia disciplina di posizione, facing e lettura dei corridoi.
@@ -139,6 +151,8 @@ Il controgioco previsto è negare LOS con smoke, spostarlo, fiancheggiarlo o obb
 | Resource_ID | Nome | Cap | Start | Regen | Regen_Trigger | Spesa | Regola | Audience | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RES_AMMO | Munizioni Speciali | 4 | 4 | 1 | Wait/Reload | Rail/Tracer | Reload costs action | Team-visible | DESIGN_SPEC |
+
+> **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|Sinergie-e-Combinazioni]].
 
 ## Abilità
 

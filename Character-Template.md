@@ -42,6 +42,10 @@
 
 <valori o NOT DEFINED>
 
+## Ownership del kit
+
+> Le abilità sotto appartengono a questo personaggio. Eventuali sinergie con altri eroi devono essere descritte come esempi derivati dalle regole sistemiche e linkate a [[Sinergie e combinazioni|Sinergie-e-Combinazioni]].
+
 ## Abilità
 
 ### <Nome skill>

@@ -11,6 +11,18 @@
 > **Design status:** `DATA_SPEC`  
 > **Roster status:** Release v0.2
 
+## Fazione
+
+| Campo | Valore |
+| --- | --- |
+| Fazione | [[Sentinel Directorate|Fazione-Sentinel-Directorate]] |
+| FactionId | `Faction.Sentinel` |
+| Faction Mark | `#356FF6` |
+| Scenario dimostrativo | `Team.Sentinel.SteelMurdock.HoldTheLine` |
+| Scenario status | `GATED` |
+
+Il colore di fazione è un accento identitario e non sostituisce la palette individuale o il colore runtime della squadra.
+
 ## Panoramica
 
 Difensore frontale e controller che protegge gli alleati attraverso interposizione, coperture direzionali e reazioni. La sua identità ruota attorno alla scelta di chi proteggere e al momento in cui impegnare lo scudo.
@@ -139,6 +151,8 @@ Il controgioco previsto è separarlo dagli alleati, attaccare da più angoli, fo
 | Resource_ID | Nome | Cap | Start | Regen | Regen_Trigger | Spesa | Regola | Audience | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RES_SHIELD | Integrità Scudo | 100 | 100 | 15 | Cleanup | Difesa/interpose | Break a 0 | Team-visible | DESIGN_SPEC |
+
+> **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|Sinergie-e-Combinazioni]].
 
 ## Abilità
 

@@ -11,6 +11,18 @@
 > **Design status:** `DATA_SPEC`  
 > **Roster status:** Release v0.2
 
+## Fazione
+
+| Campo | Valore |
+| --- | --- |
+| Fazione | [[Resonance|Fazione-Resonance]] |
+| FactionId | `Faction.Resonance` |
+| Faction Mark | `#725CF4` |
+| Scenario dimostrativo | `Team.Resonance.AuroraKwang.FrozenAnchor` |
+| Scenario status | `GATED` |
+
+Il colore di fazione è un accento identitario e non sostituisce la palette individuale o il colore runtime della squadra.
+
 ## Panoramica
 
 Controller del terreno che trasforma il campo di battaglia tramite ghiaccio, ostacoli e fumo freddo. Il suo valore cresce quando riesce a costruire un Frozen Domain che modifica movimento, linee e opzioni tattiche.
@@ -139,6 +151,8 @@ Il controgioco previsto è usare fuoco o altre riconversioni ambientali, evitare
 | Resource_ID | Nome | Cap | Start | Regen | Regen_Trigger | Spesa | Regola | Audience | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RES_THERMAL | Cariche Termiche | 100 | 40 | 10 | Cold action | Freeze/terrain | Heat riduce | Team-visible | DESIGN_SPEC |
+
+> **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|Sinergie-e-Combinazioni]].
 
 ## Abilità
 

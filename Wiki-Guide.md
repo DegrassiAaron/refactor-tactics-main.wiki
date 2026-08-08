@@ -37,3 +37,7 @@ Per consultare una regola specifica durante una partita o un playtest:
 - [[Facing|Meccanica-facing-e-direzionalita]] · [[Overwatch|Meccanica-overwatch]]
 - [[Collisioni|Meccanica-collisioni]] · [[Obiettivi|Meccanica-obiettivi-dinamici]]
 
+
+## Sinergie
+
+- [[Sinergie e combinazioni|Sinergie-e-Combinazioni]] — separa kit, interazioni sistemiche ed esempi di cooperazione.

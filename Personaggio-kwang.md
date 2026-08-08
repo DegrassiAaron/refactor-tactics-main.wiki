@@ -11,6 +11,18 @@
 > **Design status:** `DATA_SPEC`  
 > **Roster status:** Release v0.2
 
+## Fazione
+
+| Campo | Valore |
+| --- | --- |
+| Fazione | [[Resonance|Fazione-Resonance]] |
+| FactionId | `Faction.Resonance` |
+| Faction Mark | `#725CF4` |
+| Scenario dimostrativo | `Team.Resonance.AuroraKwang.FrozenAnchor` |
+| Scenario status | `GATED` |
+
+Il colore di fazione è un accento identitario e non sostituisce la palette individuale o il colore runtime della squadra.
+
 ## Panoramica
 
 Duellante/controller elettrico che usa una spada-ancora persistente come punto di potere. L'Anchor modifica geometria, conduzione, ritorni e minaccia territoriale, soprattutto in combinazione con acqua e metallo.
@@ -139,6 +151,8 @@ Il controgioco previsto è disabilitare o rendere inutile l'Anchor, fare groundi
 | Resource_ID | Nome | Cap | Start | Regen | Regen_Trigger | Spesa | Regola | Audience | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RES_STORM | Carica Tempesta | 100 | 25 | 15 | Electric interaction | Chain/counter | Decay 10/turn | Team-visible | DESIGN_SPEC |
+
+> **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|Sinergie-e-Combinazioni]].
 
 ## Abilità
 
