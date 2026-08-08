@@ -1,10 +1,11 @@
 # Flux
 
-> **Asset base:** Flux  
+> **Asset base:** Paragon — Gadget  
 > **Hero_Key:** `ASSET_FLUX`  
 > **RT Character ID:** `Hero.Flux`  
 > **Release:** `v0.1`  
-> **Roster status:** Release v0.1
+> **Roster status:** Release v0.1  
+> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Gadget** (decisione **D-037**, tabella owner in [[Personaggi-Paragon]]). L'asset è la base visuale del prototipo, non l'identità di Flux.
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-ELECTRIC -->
 

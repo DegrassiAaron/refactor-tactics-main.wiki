@@ -1,10 +1,11 @@
 # Riva
 
-> **Asset base:** Riva  
+> **Asset base:** Paragon — Phase  
 > **Hero_Key:** `ASSET_RIVA`  
 > **RT Character ID:** `Hero.Riva`  
 > **Release:** `v0.1`  
-> **Roster status:** Release v0.1
+> **Roster status:** Release v0.1  
+> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Phase** (decisione **D-037**, tabella owner in [[Personaggi-Paragon]]). L'asset è la base visuale del prototipo, non l'identità di Riva.
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-WATER -->
 

@@ -5,6 +5,7 @@
 > 🧩 **Stato RefactorTactics:** `CANDIDATE / SIGNATURE_DEFINED`  
 > **Release:** `UNASSIGNED`  
 > **Roster ufficiale:** `NO`  
+> **Uso corrente:** base visuale di [[Vektor|Personaggio-vektor]] (v0.1, decisione **D-037**). L'asset è impegnato; il concept di Wraith resta un candidato senza release.  
 > **Asset base:** Paragon — Wraith  
 > **RT Character ID:** `TBD`
 

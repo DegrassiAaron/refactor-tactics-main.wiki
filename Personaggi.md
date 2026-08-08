@@ -26,10 +26,10 @@ La Wiki distingue il roster operativo dalle basi asset Paragon.
 
 ![Roster v0.1: Flux, Riva, Bastion e Vektor con ruolo e stile di gioco](images/wiki/core/09_roster-v0.1.png)
 
-- [[Flux|Personaggio-flux]]
-- [[Riva|Personaggio-riva]]
-- [[Bastion|Personaggio-bastion]]
-- [[Vektor|Personaggio-vektor]]
+- [[Flux|Personaggio-flux]] — base visuale: `Paragon.Gadget`
+- [[Riva|Personaggio-riva]] — base visuale: `Paragon.Phase`
+- [[Bastion|Personaggio-bastion]] — base visuale: `Paragon.Riktor`
+- [[Vektor|Personaggio-vektor]] — base visuale: `Paragon.Wraith`
 
 ## Roster v0.2 — asset base Paragon
 

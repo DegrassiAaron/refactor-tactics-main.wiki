@@ -2,9 +2,36 @@
 
 Questa sezione raccoglie **tutti i 38 hero asset slot** presenti nel Character Master Matrix di RefactorTactics.
 
-> **Attenzione:** soltanto **Steel, Aurora, Murdock e Kwang** sono attualmente assegnati alla **v0.2**. Gli altri **34** sono candidati `SIGNATURE_DEFINED` con release `UNASSIGNED`. Le quattro pagine v0.1 di Flux, Riva, Bastion e Vektor sono personaggi RefactorTactics separati e non fanno parte di questo elenco Paragon.
+> **Attenzione:** soltanto **Steel, Aurora, Murdock e Kwang** sono attualmente assegnati alla **v0.2**. Gli altri **34** sono candidati `SIGNATURE_DEFINED` con release `UNASSIGNED`. Le quattro pagine v0.1 di Flux, Riva, Bastion e Vektor sono personaggi RefactorTactics separati: hanno un asset Paragon come **base visuale** (tabella qui sotto), non un'identità Paragon.
 
 I nomi Paragon identificano la **base asset / slot di roster**. CharacterId, nome finale, lore, kit e bilanciamento RefactorTactics restano originali/TBD quando non già definiti.
+
+## Mapping visuale del roster
+
+Decisione **D-037** (2026-08-08). **Questa tabella è l'unica fonte del mapping**: le altre pagine la referenziano, non la copiano.
+
+| Identità RefactorTactics | `RT Character ID` | Slot asset Paragon | Release |
+|---|---|---|---|
+| [[Flux\|Personaggio-flux]] | `Hero.Flux` | [[Gadget\|Personaggio-gadget]] | v0.1 |
+| [[Riva\|Personaggio-riva]] | `Hero.Riva` | [[Phase\|Personaggio-phase]] | v0.1 |
+| [[Bastion\|Personaggio-bastion]] | `Hero.Bastion` | [[Riktor\|Personaggio-riktor]] | v0.1 |
+| [[Vektor\|Personaggio-vektor]] | `Hero.Vektor` | [[Wraith\|Personaggio-wraith]] | v0.1 |
+| Steel *(nome di lavoro)* | `TBD` | [[Steel\|Personaggio-steel]] | v0.2 |
+| Aurora *(nome di lavoro)* | `TBD` | [[Aurora\|Personaggio-aurora]] | v0.2 |
+| Murdock *(nome di lavoro)* | `TBD` | [[Murdock\|Personaggio-murdock]] | v0.2 |
+| Kwang *(nome di lavoro)* | `TBD` | [[Kwang\|Personaggio-kwang]] | v0.2 |
+
+Tre concetti, tre colonne, e restano separati:
+
+- **identità RefactorTactics** — nome, `CharacterId`, kit, lore, fazione;
+- **slot asset Paragon** — mesh, scheletro e animazioni usati come base visuale del prototipo;
+- **release** — quando l'eroe entra nel roster operativo.
+
+Per i quattro slot v0.2 il nome coincide con quello di lavoro. **Coincidere non è essere deciso**: il nome retail resta soggetto alla governance del roster.
+
+> **Si scrive `Paragon.Gadget`, mai `Gadget` nudo.** Nel progetto `Gadget` è già una categoria di equipaggiamento (voci `Gadget.Medkit`, `Gadget.Sensor` dei cataloghi): un mapping scritto senza qualificatore produrrebbe due significati per la stessa parola nella stessa pagina.
+
+Il mapping **non rinomina niente nel gameplay**: `Hero.Flux` resta `Hero.Flux`, e uno slot Paragon usato come base visuale non diventa un personaggio RefactorTactics.
 
 ## Immagini
 
@@ -23,15 +50,15 @@ Ogni pagina contiene una card grafica locale in `images/paragon/`. È un placeho
 | [[Grux|Personaggio-grux]] | Bruiser | Battle Momentum | 3/5 | Candidate |
 | [[Rampage|Personaggio-rampage]] | Bruiser / Tank | Fury | 3/5 | Candidate |
 | [[Sevarog|Personaggio-sevarog]] | Tank / Controller | Essence Harvest | 4/5 | Candidate |
-| [[Riktor|Personaggio-riktor]] | Controller | Tether | 4/5 | Candidate |
+| [[Riktor|Personaggio-riktor]] | Controller | Tether | 4/5 | **Base visuale di Bastion** (v0.1) |
 | [[Crunch|Personaggio-crunch]] | Combo Fighter | Combo State Machine | 5/5 | Candidate |
 | [[Boris|Personaggio-boris]] | Bruiser | Overdrive / Heat | 3/5 | Candidate |
 | [[TwinBlast|Personaggio-twinblast]] | Skirmisher | Alternating Rhythm | 4/5 | Candidate |
 | [[Drongo|Personaggio-drongo]] | Striker / Controller | Payload Mix | 4/5 | Candidate |
-| [[Wraith|Personaggio-wraith]] | Recon / Predicter | Insight | 5/5 | Candidate |
+| [[Wraith|Personaggio-wraith]] | Recon / Predicter | Insight | 5/5 | **Base visuale di Vektor** (v0.1) |
 | [[Lt. Belica|Personaggio-lt-belica]] | Counter / Control | Suppression Charge | 4/5 | Candidate |
 | [[GRIM.exe|Personaggio-grim-exe]] | Ranged / Utility | Core Modes | 4/5 | Candidate |
-| [[Gadget|Personaggio-gadget]] | Engineer | Device Network | 5/5 | Candidate |
+| [[Gadget|Personaggio-gadget]] | Engineer | Device Network | 5/5 | **Base visuale di Flux** (v0.1) |
 | [[Howitzer|Personaggio-howitzer]] | Artillery | Artillery Heat | 4/5 | Candidate |
 | [[Zinx|Personaggio-zinx]] | Sustain / Controller | Energy Debt | 5/5 | Candidate |
 | [[Muriel|Personaggio-muriel]] | Support | Guardian Link | 4/5 | Candidate |
@@ -47,7 +74,7 @@ Ogni pagina contiene una card grafica locale in `images/paragon/`. È un placeho
 | [[Gideon|Personaggio-gideon]] | Controller / Mobility | Rift Network | 5/5 | Candidate |
 | [[The Fey|Personaggio-the-fey]] | Terrain Controller | Growth | 5/5 | Candidate |
 | [[Morigesh|Personaggio-morigesh]] | Hexer / Hunter | Hex | 4/5 | Candidate |
-| [[Phase|Personaggio-phase]] | Support / Mobility | Phase Link | 5/5 | Candidate |
+| [[Phase|Personaggio-phase]] | Support / Mobility | Phase Link | 5/5 | **Base visuale di Riva** (v0.1) |
 | [[Narbash|Personaggio-narbash]] | Support / Rhythm | Beat | 4/5 | Candidate |
 | [[Iggy & Scorch|Personaggio-iggy-and-scorch]] | Terrain Controller / Duo | Combustion Field | 5/5 | Candidate |
 | [[Sparrow|Personaggio-sparrow]] | Marksman | Precision Chain | 3/5 | Candidate |

@@ -1,10 +1,11 @@
 # Vektor
 
-> **Asset base:** Vektor  
+> **Asset base:** Paragon — Wraith  
 > **Hero_Key:** `ASSET_VEKTOR`  
 > **RT Character ID:** `Hero.Vektor`  
 > **Release:** `v0.1`  
-> **Roster status:** Release v0.1
+> **Roster status:** Release v0.1  
+> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Wraith** (decisione **D-037**, tabella owner in [[Personaggi-Paragon]]). L'asset è la base visuale del prototipo, non l'identità di Vektor.
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PREDICTIVE -->
 
