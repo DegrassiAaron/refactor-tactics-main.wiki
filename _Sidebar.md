@@ -12,6 +12,7 @@
 * [[Stato delle feature|Stato-delle-feature]]
 
 ### Meccaniche
+* [[Griglia e geometria|Meccanica-griglia-e-geometria]]
 * [[Coperture|Meccanica-coperture]]
 * [[Porte|Meccanica-porte]]
 * [[Ponti|Meccanica-ponti]]
