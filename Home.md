@@ -15,7 +15,7 @@ RefactorTactics è un tattico a **turni simultanei** su griglia esagonale: tutti
 ## Manuale
 
 - [[Meccaniche|Meccaniche]]
-- [[Sinergie e combinazioni|Sinergie-e-Combinazioni]]
+- [[Sinergie e combinazioni|sinergie-e-combinazioni]]
 - [[Azioni e movimento|azioni-e-movimento]]
 - [[Combattimento e targeting|combattimento-e-targeting]]
 - [[Mappa, terreni e ambiente|mappa-terreni-e-ambiente]]
@@ -34,23 +34,23 @@ RefactorTactics è un tattico a **turni simultanei** su griglia esagonale: tutti
 ## Fazioni
 
 - [[Fazioni|Fazioni]]
-- [[Conflux|Fazione-Conflux]] · [[Constrine|Fazione-Constrine]] · [[Sentinel Directorate|Fazione-Sentinel-Directorate]] · [[Resonance|Fazione-Resonance]]
+- [[Conflux|conflux]] · [[Constrine|constrine]] · [[Sentinel Directorate|sentinel-directorate]] · [[Resonance|resonance]]
 
 ## Personaggi
 
 - [[Indice personaggi|Personaggi]]
-- [[Asset hero Paragon|Personaggi-Paragon]]
+- [[Asset hero Paragon|paragon]]
 
 ### v0.1
-- [[Flux|Personaggio-flux]]
-- [[Riva|Personaggio-riva]]
-- [[Bastion|Personaggio-bastion]]
-- [[Vektor|Personaggio-vektor]]
+- [[Flux|flux]]
+- [[Riva|riva]]
+- [[Bastion|bastion]]
+- [[Vektor|vektor]]
 
 ### v0.2
-- [[Steel|Personaggio-steel]]
-- [[Aurora|Personaggio-aurora]]
-- [[Murdock|Personaggio-murdock]]
-- [[Kwang|Personaggio-kwang]]
+- [[Steel|steel]]
+- [[Aurora|aurora]]
+- [[Murdock|murdock]]
+- [[Kwang|kwang]]
 
 > **Nota:** questa Wiki è documentazione orientata al giocatore. In caso di conflitto, la documentazione normativa resta nella repository principale (`docs/product`, `docs/decisions`, `docs/gameplay`, `docs/balance`, roadmap e codice).

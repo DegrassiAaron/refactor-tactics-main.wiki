@@ -27,7 +27,7 @@ Le fazioni definiscono **identità narrativa, filosofia, dottrina tattica, lingu
 
 Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 
-### [[Conflux|Fazione-Conflux]]
+### [[Conflux|conflux]]
 
 ![Conflux](images/factions/conflux.png)
 
@@ -35,7 +35,7 @@ Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 **Membri:** Flux + Riva  
 **Principio:** Tutto è collegato.  
 **Palette primaria:** `#16C7B7`
-### [[Constrine|Fazione-Constrine]]
+### [[Constrine|constrine]]
 
 ![Constrine](images/factions/constrine.png)
 
@@ -43,7 +43,7 @@ Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 **Membri:** Bastion + Vektor  
 **Principio:** Ciò che è delimitato può essere controllato.  
 **Palette primaria:** `#D7A83E`
-### [[Sentinel Directorate|Fazione-Sentinel-Directorate]]
+### [[Sentinel Directorate|sentinel-directorate]]
 
 ![Sentinel Directorate](images/factions/sentinel-directorate.png)
 
@@ -51,7 +51,7 @@ Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 **Membri:** Steel + Murdock  
 **Principio:** Una posizione controllata diventa una certezza.  
 **Palette primaria:** `#356FF6`
-### [[Resonance|Fazione-Resonance]]
+### [[Resonance|resonance]]
 
 ![Resonance](images/factions/resonance.png)
 
@@ -64,14 +64,14 @@ Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 
 | Fazione | FactionId | Release iniziale | Membri |
 | --- | --- | --- | --- |
-| [[Conflux|Fazione-Conflux]] | `Faction.Conflux` | v0.1 | [[Flux|Personaggio-flux]], [[Riva|Personaggio-riva]] |
-| [[Constrine|Fazione-Constrine]] | `Faction.Constrine` | v0.1 | [[Bastion|Personaggio-bastion]], [[Vektor|Personaggio-vektor]] |
-| [[Sentinel Directorate|Fazione-Sentinel-Directorate]] | `Faction.Sentinel` | v0.2 | [[Steel|Personaggio-steel]], [[Murdock|Personaggio-murdock]] |
-| [[Resonance|Fazione-Resonance]] | `Faction.Resonance` | v0.2 | [[Aurora|Personaggio-aurora]], [[Kwang|Personaggio-kwang]] |
+| [[Conflux|conflux]] | `Faction.Conflux` | v0.1 | [[Flux|flux]], [[Riva|riva]] |
+| [[Constrine|constrine]] | `Faction.Constrine` | v0.1 | [[Bastion|bastion]], [[Vektor|vektor]] |
+| [[Sentinel Directorate|sentinel-directorate]] | `Faction.Sentinel` | v0.2 | [[Steel|steel]], [[Murdock|murdock]] |
+| [[Resonance|resonance]] | `Faction.Resonance` | v0.2 | [[Aurora|aurora]], [[Kwang|kwang]] |
 
 ## Abilità e fazioni
 
-Le abilità **non** appartengono alle fazioni e non vengono raggruppate per coppia di personaggi. Ogni kit resta autonomo; le affinità di fazione aiutano a raccontare e scoprire sinergie che emergono dalle regole comuni. Vedi [[Sinergie e combinazioni|Sinergie-e-Combinazioni]].
+Le abilità **non** appartengono alle fazioni e non vengono raggruppate per coppia di personaggi. Ogni kit resta autonomo; le affinità di fazione aiutano a raccontare e scoprire sinergie che emergono dalle regole comuni. Vedi [[Sinergie e combinazioni|sinergie-e-combinazioni]].
 
 ## Regole importanti
 

@@ -26,21 +26,21 @@ La Wiki distingue il roster operativo dalle basi asset Paragon.
 
 ![Roster v0.1: Flux, Riva, Bastion e Vektor con ruolo e stile di gioco](images/wiki/core/09_roster-v0.1.png)
 
-- [[Flux|Personaggio-flux]] — base visuale: `Paragon.Gadget`
-- [[Riva|Personaggio-riva]] — base visuale: `Paragon.Phase`
-- [[Bastion|Personaggio-bastion]] — base visuale: `Paragon.Riktor`
-- [[Vektor|Personaggio-vektor]] — base visuale: `Paragon.Wraith`
+- [[Flux|flux]] — base visuale: `Paragon.Gadget`
+- [[Riva|riva]] — base visuale: `Paragon.Phase`
+- [[Bastion|bastion]] — base visuale: `Paragon.Riktor`
+- [[Vektor|vektor]] — base visuale: `Paragon.Wraith`
 
 ## Roster v0.2 — asset base Paragon
 
-- [[Steel|Personaggio-steel]]
-- [[Aurora|Personaggio-aurora]]
-- [[Murdock|Personaggio-murdock]]
-- [[Kwang|Personaggio-kwang]]
+- [[Steel|steel]]
+- [[Aurora|aurora]]
+- [[Murdock|murdock]]
+- [[Kwang|kwang]]
 
 ## Tutti gli asset Paragon
 
-➡️ **[[Indice completo dei 38 personaggi/asset hero Paragon|Personaggi-Paragon]]**
+➡️ **[[Indice completo dei 38 personaggi/asset hero Paragon|paragon]]**
 
 Gli altri 34 slot sono conservati in `candidates/`: hanno Signature e dipendenze tecniche definite, ma non una release, un kit o statistiche competitive approvate.
 
@@ -52,4 +52,4 @@ Gli altri 34 slot sono conservati in `candidates/`: hanno Signature e dipendenze
 
 ## Regola sui kit
 
-Le abilità sono organizzate per **personaggio**, non per combinazione di eroi. Le sinergie sono documentate separatamente in [[Sinergie e combinazioni|Sinergie-e-Combinazioni]].
+Le abilità sono organizzate per **personaggio**, non per combinazione di eroi. Le sinergie sono documentate separatamente in [[Sinergie e combinazioni|sinergie-e-combinazioni]].

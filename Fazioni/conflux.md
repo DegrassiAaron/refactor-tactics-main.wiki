@@ -1,0 +1,166 @@
+# Conflux
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-FACTION-SYSTEM -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-FACTION-SYSTEM` · Release: `v0.2` · Roadmap: `—`  
+> Stato: **DESIGNED** · Gate: `0/7`  
+> Scenario: `—`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-FACTION-SYSTEM -->
+
+![Conflux faction icon](images/factions/conflux.png)
+
+> **FactionId:** `Faction.Conflux`  
+> **Prima apparizione:** `v0.1`  
+> **Membri iniziali:** [[Flux|flux]] · [[Riva|riva]]  
+> **Stato Wiki:** identità filosofica/tattica e visual language definiti; lore storica dettagliata `TBD`
+
+## Sintesi
+
+Conflux legge il campo come un sistema dinamico di relazioni fra energia, ambiente e combattenti. Non cerca una configurazione immobile: costruisce connessioni e sfrutta le conseguenze che emergono.
+
+> **Principio:** Tutto è collegato.
+
+### Domanda tattica
+
+> Come posso collegare e trasformare ciò che esiste sulla mappa?
+
+## Motto
+
+**Nothing stands alone.**  
+*Nulla esiste isolato.*
+
+> Il motto è ancora **provvisorio**.
+
+## Identità e filosofia
+
+Le fazioni di RefactorTactics non sono classi e non impongono una composizione di squadra. Descrivono una filosofia, un linguaggio visivo e modi naturali di cooperare. Un team può mescolare liberamente fazioni diverse e **non esistono bonus automatici per una composizione mono-fazione**.
+
+## Valori
+
+- interdipendenza;
+- adattabilità;
+- feedback;
+- creatività sistemica;
+- trasformazione;
+
+## Dottrina tattica
+
+- combo ambientali;
+- propagazione di effetti;
+- mobilità reattiva;
+- controllo morbido;
+- connessioni fra unità e terreno;
+
+Un esempio di sinergia coerente con la fazione è:
+
+> **Riva modifica il terreno e prepara Wet Territory; Flux trasforma quella preparazione in rete conduttiva e payoff elettrico.**
+
+Questa sinergia deve emergere dalle normali regole di movimento, terreno, targeting, reaction e simulazione; non da `FactionSetBonus` o modificatori nascosti.
+> **Ownership:** questo esempio non definisce abilità condivise. Ogni abilità resta nel kit del proprio personaggio; la sinergia emerge dalle regole sistemiche. Lo ScenarioId è una fixture dimostrativa, non una fonte di gameplay.
+
+## Linguaggio visivo
+
+- curve;
+- connessioni;
+- nodi;
+- flussi;
+- circuiti organici;
+- geometria aperta;
+- transizioni;
+
+### Simbolo
+
+Tre nodi connessi da linee curve che convergono senza chiudere completamente la forma.
+
+L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
+
+## Palette
+
+| Token | HEX |
+| --- | --- |
+| Primary | `#16C7B7` |
+| Secondary | `#39BDF2` |
+| Dark | `#10272D` |
+| Light | `#DDF7F3` |
+
+### Palette dei membri
+
+| Personaggio | Primary | Secondary | Accent | Faction Mark |
+| --- | --- | --- | --- | --- |
+| Flux | `#12CDE3` | `#25313B` | `#8C6CFF` | `#16C7B7` |
+| Riva | `#36BFC5` | `#174B64` | `#DDF7F3` | `#16C7B7` |
+
+**Faction Mark** è un accento identitario secondario. Non sostituisce la palette personale del personaggio e non coincide con il colore runtime di squadra.
+
+## Membri
+
+| Personaggio | Signature | Faction Mark |
+| --- | --- | --- |
+| [[Flux|flux]] | Conductive Network | `#16C7B7` |
+| [[Riva|riva]] | Wet Territory | `#16C7B7` |
+
+## Esempio di sinergia
+
+### Conductive Flood
+
+**ScenarioId:** `Team.Conflux.FluxRiva.ConductiveFlood`  
+**Status:** `GATED / non trovato nel registry corrente`
+
+Riva modifica il terreno e prepara Wet Territory; Flux trasforma quella preparazione in rete conduttiva e payoff elettrico.
+
+La specifica di design richiede che lo scenario usi la normale pipeline:
+
+`Planning → Commit → Snapshot → Resolver → TurnLog`
+
+e che non introduca logica speciale per la fazione.
+
+## Scenario dimostrativo
+
+Al momento lo Stable Scenario ID è definito nella specifica delle fazioni, ma **non è stato trovato nel registry/codice corrente della repository**. Per questo la Wiki lo presenta come **Gated**, non come scenario già lanciabile.
+
+Quando diventa `Active`, questa sezione dovrà indicare anche:
+
+- path reale dello scenario;
+- MapId;
+- modalità Visual/Fast/Headless;
+- requisiti;
+- expected result;
+- StateHash / LogHash quando usati come golden.
+
+## Lore
+
+### Canon attuale
+
+Sono canoniche l'identità filosofica, la dottrina tattica, il roster iniziale e il linguaggio visivo descritti in questa pagina.
+
+### TBD
+
+Non sono ancora definiti in modo canonico:
+
+- origine geopolitica;
+- fondatori;
+- leadership;
+- territorio/pianeta;
+- cronologia storica;
+- guerre e alleanze.
+
+Questi elementi non vengono inventati nella Wiki.
+
+## Colore di fazione != colore squadra
+
+La fazione è identità narrativa e visiva. Il colore squadra dipende invece dal match. La baseline proposta per la leggibilità runtime resta separata (`Friendly` / `Enemy`) e non deve recolorare completamente il personaggio.
+
+## Collegamenti
+
+- [[Fazioni|Fazioni]]
+- [[Flux|flux]] · [[Riva|riva]]
+- [[Meccaniche|Meccaniche]]
+- [[Sinergie e combinazioni|sinergie-e-combinazioni]]
+- [[Come si gioca|come-si-gioca]]
+
+## Fonte
+
+Questa pagina deriva dalla specifica **RefactorTactics — Consolidamento fazioni, identità visiva, roster e scenari di cooperazione** del 2026-08-08.

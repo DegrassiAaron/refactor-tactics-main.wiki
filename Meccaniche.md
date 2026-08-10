@@ -6,22 +6,22 @@ Questa sezione è il **manuale di riferimento** della Wiki: una pagina per ogni 
 
 ## Campo di battaglia
 
-- [[Coperture|Meccanica-coperture]]
-- [[Porte|Meccanica-porte]]
-- [[Ponti e collegamenti tra layer|Meccanica-ponti]]
-- [[Topologia dinamica|Meccanica-topologia-dinamica]]
-- [[Collisioni e movimento simultaneo|Meccanica-collisioni]]
+- [[Coperture|coperture]]
+- [[Porte|porte]]
+- [[Ponti e collegamenti tra layer|ponti]]
+- [[Topologia dinamica|topologia-dinamica]]
+- [[Collisioni e movimento simultaneo|collisioni]]
 
 ## Ambiente
 
-- [[Acqua ed elettricità|Meccanica-acqua-e-elettricita]]
-- [[Fuoco, Burning e Wet|Meccanica-fuoco-e-stati]]
+- [[Acqua ed elettricità|acqua-e-elettricita]]
+- [[Fuoco, Burning e Wet|fuoco-e-stati]]
 
 ## Lettura e previsione
 
-- [[Facing e direzionalità|Meccanica-facing-e-direzionalita]]
-- [[Overwatch e Fast Reactions|Meccanica-overwatch]]
+- [[Facing e direzionalità|facing-e-direzionalita]]
+- [[Overwatch e Fast Reactions|overwatch]]
 
 ## Partita
 
-- [[Obiettivi dinamici|Meccanica-obiettivi-dinamici]]
+- [[Obiettivi dinamici|obiettivi-dinamici]]
