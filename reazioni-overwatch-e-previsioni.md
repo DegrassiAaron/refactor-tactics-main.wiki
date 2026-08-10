@@ -2,6 +2,39 @@
 
 > **Tipo:** guida giocatore, non normativa
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-DECISION-TIME-BANK -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CORE-DECISION-TIME-BANK` · Release: `v0.1` · Roadmap: `E14.8`  
+> Stato: **SPECIFIED** · Gate: `1/9`  
+> Scenario: `Spec.TimeBank.GraceDoesNotDrain (pianificato)`  
+> Le **regole** sono decise (2026-08-09); i **valori** restano baseline di playtest. La Wiki non deve pubblicarli come definitivi finché §3.2 non li promuove.  
+> Verificato il `2026-08-09` su `75eb0f3`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-DECISION-TIME-BANK -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-REACTION-PROFILE -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-REACTION-PROFILE` · Release: `v0.1` · Roadmap: `E14.7`  
+> Stato: **IMPLEMENTING** · Gate: `1/8`  
+> Scenario: `Visual.Combat.BraceReducesEveryHit`  
+> `Hold Ground` — la risposta base — funziona gia' in partita; i profili d'eroe che ne dichiarano altre no.  
+> Verificato il `2026-08-09` su `ea26c0f`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-PROFILE -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-REACTION-CLASH -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-REACTION-CLASH` · Release: `v0.1` · Roadmap: `E14.7`  
+> Stato: **SPECIFIED** · Gate: `1/9`  
+> Scenario: `Spec.Clash.ReadBeatsStand`  
+> Decisa nella forma (D-048), **non implementata** e con la grammatica ancora in playtest.  
+> Verificato il `2026-08-09` su `ea26c0f`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-CLASH -->
+
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-DECISION-BOUNDARY -->
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
@@ -14,11 +47,11 @@
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PREDICTIVE -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-PREDICTIVE` · Release: `v0.1` · Roadmap: `E18.1, E18.2`  
-> Stato: **SPECIFIED** · Gate: `1/8`  
+> Stato: **INTEGRATED** · Gate: `6/8`  
 > Scenario: `Spec.Predictive.WhiffOnEmptyCell`  
-> Verificato il `2026-08-08` su `2094b86`
+> Verificato il `2026-08-10` su `800b83a`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-PREDICTIVE -->
 

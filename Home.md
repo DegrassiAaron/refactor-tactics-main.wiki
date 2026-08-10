@@ -23,6 +23,7 @@ RefactorTactics è un tattico a **turni simultanei** su griglia esagonale: tutti
 - [[Planning e coordinazione|planning-e-coordinazione]]
 - [[Visibilità, rumore e informazione|visibilita-rumore-e-informazione]]
 - [[Obiettivi e fine partita|obiettivi-e-fine-partita]]
+- [[L'avversario controllato dal gioco|avversario-bot]]
 - [[FAQ|faq]]
 - [[Glossario|glossario]]
 

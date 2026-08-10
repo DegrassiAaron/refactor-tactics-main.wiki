@@ -4,6 +4,7 @@
 * [[Regole fondamentali|regole-fondamentali]]
 * [[Struttura del round|struttura-del-round]]
 * [[Planning e coordinazione|planning-e-coordinazione]]
+* [[L'avversario (bot)|avversario-bot]]
 * [[Meccaniche|Meccaniche]]
 * [[Sinergie e combinazioni|Sinergie-e-Combinazioni]]
 * [[Personaggi|Personaggi]]
