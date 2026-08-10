@@ -68,7 +68,13 @@ Un ponte spento o distrutto interrompe la catena.
 
 ## Stato reale del roster
 
-Il motore della propagazione è implementato e verificato, ma nessuno dei quattro eroi v0.1 possiede normalmente `Action.Electrify` nel proprio kit. L'interazione **`Wet → Flux.LinearDischarge`** è già una meccanica del roster. Riva è una possibile sorgente di `Wet`, ma Flux non dipende da `Hero.Riva`: qualunque sorgente valida dello stato può abilitare il payoff.
+Dal **2026-08-09** la scarica ha un owner nel roster: `Flux.ConductiveNode` **è** `Action.Electrify`
+(**D-046**). Fino a quel giorno il motore era implementato, verificato e **non innescabile in partita** —
+nessun eroe possedeva l'azione, quindi la propagazione arrivava solo dall'ambiente.
+
+L'altra via resta e non è cambiata: **`Wet → Flux.LinearDischarge`**, che ottiene `+8` contro un bersaglio
+bagnato. Riva è una possibile sorgente di `Wet`, ma il bonus dipende dallo **stato della cella**, non
+dall'identità di chi l'ha applicato — è la proprietà registrata da **D-029**.
 
 ## Cosa deve ricordare il giocatore
 

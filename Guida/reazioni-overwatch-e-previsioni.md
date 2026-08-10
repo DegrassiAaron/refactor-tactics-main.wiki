@@ -125,6 +125,17 @@ Esempio: un'interposizione che devia un attacco verso il difensore.
 
 Esempio tipico: Overwatch con `FIRE` oppure `HOLD`.
 
+### Reaction Clash
+
+È una Fast Reaction in cui **entrambi** avete una scelta che conta. Scegliete **in cieco**, nello stesso
+istante, e il gioco rivela le due scelte insieme.
+
+Serve a rendere giocabili bluff, lettura dell'avversario e bait: non «chi ha i numeri più alti», ma chi legge
+meglio l'altro.
+
+> Non ogni attacco apre un confronto. Se una delle due risposte è di fatto obbligata, non c'è niente da
+> leggere e la reazione si risolve da sola.
+
 ### Predictive Action
 
 È decisa **interamente nel Planning** e risolve più tardi. Non ricevi nuova informazione quando arriva il momento di risolverla.
@@ -165,6 +176,72 @@ Per la baseline di Overwatch:
 - trigger simultanei dello stesso micro-step vengono aggregati in una sola opportunity;
 - niente interrupt annidati nella v0.1.
 
+## La tua riserva di tempo
+
+Le decisioni live sono brevi, ma sono tante: una catena di finestre può allungare la partita più di quanto
+valga. Per questo ogni giocatore ha una **riserva di tempo** che vale per tutto il match e che tutte le
+finestre condividono.
+
+Funziona così:
+
+- **rispondi subito** e non consumi nulla: c'è un margine iniziale, pensato per accorgerti che la finestra si
+  è aperta e leggere le opzioni;
+- **ci pensi più a lungo** e consumi il tempo oltre quel margine;
+- **lasci scadere** e paghi la finestra intera — è il costo più alto possibile.
+
+L'ultima riga è la più importante da capire: se vuoi tenere l'Overwatch armato, **premi `HOLD`**. Lasciar
+scadere dà lo stesso risultato ma ti costa tutta la finestra, perché il gioco non distingue chi ha scelto di
+aspettare da chi non c'era. Il fallback è sempre preselezionato: confermarlo è un tasto solo.
+
+Quando la riserva finisce non perdi le tue opzioni — restano tutte legali. Perdi il tempo *in più*: le
+finestre successive ti lasciano solo un margine molto breve, poi si applica la risposta di default.
+
+> La riserva è **tua e privata**: non vedi quella degli avversari e loro non vedono la tua. Non è una svista —
+> vedere quanto tempo ha speso un altro giocatore direbbe quando ha deciso, e quello è esattamente ciò che le
+> scelte in cieco esistono per nascondere.
+
+> ⏳ I valori — quanto dura la riserva, quanto è ampio il margine iniziale — sono **baseline di playtest**, non
+> numeri definitivi. La riserva iniziale non è un numero fisso: si ricava dalla lunghezza del formato, quindi
+> una partita più lunga ne ha di più.
+
+## Irrigidirsi prepara una reazione
+
+`Brace` non è solo «incasso meglio». Prepara il personaggio a **reagire**, e *come* reagisce dipende da lui.
+
+La risposta che hanno tutti è **tenere la posizione**: resti dove sei, incassi meglio e non ti spostano.
+Personaggi con un profilo più ricco convertono la stessa preparazione in qualcos'altro — parare, scartare di
+lato, far scattare un dispositivo.
+
+> Oggi in partita esiste la risposta base. I profili che ne aggiungono altre arrivano con le finestre di
+> reazione.
+
+## Quando due scelte si incontrano
+
+Nel confronto ogni risposta esprime una di tre intenzioni:
+
+| | Cosa fai |
+|---|---|
+| **Tieni** | mantieni posizione, linea, spazio |
+| **Leggi** | anticipi la mossa dell'altro |
+| **Sposti** | cambi angolo, geometria, vettore |
+
+E si battono in cerchio, come una morra:
+
+```text
+Leggi  batte  Tieni
+Tieni  batte  Sposti
+Sposti batte  Leggi
+```
+
+Il confronto dice solo **chi ha il vantaggio**. *Quanto* vale quel vantaggio lo decide la mossa che hai
+scelto: un difensore regge male una sconfitta ma vince poco, un duellante vince molto e perde male.
+
+> ⚠️ Questa grammatica è **in prova**: decisa come proposta da playtestare, non come regola definitiva.
+> I nomi delle mosse dei singoli personaggi non sono ancora stabiliti.
+
+Il reveal avviene **allo scadere del tempo**, sempre: nessuno dei due può capire dall'attesa quando l'altro
+ha deciso.
+
 ## Automatic, Conditional, FastSelect
 
 Non sono tre sistemi diversi:
@@ -178,3 +255,5 @@ Non sono tre sistemi diversi:
 - `docs/gameplay/spec-sequenza-turno.md`
 - `docs/gameplay/brief-azioni-generiche-overwatch.md`
 - `docs/decisions/adr-0004-finestre-di-reazione.md`
+- `docs/gameplay/spec-reaction-clash-e14.md`
+- `docs/gameplay/spec-decision-time-bank.md`

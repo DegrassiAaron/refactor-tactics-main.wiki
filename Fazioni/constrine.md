@@ -46,6 +46,12 @@ Le fazioni di RefactorTactics non sono classi e non impongono una composizione d
 - affidabilità;
 - previsione;
 
+## Affinità sistemica
+
+**Route Control → Prediction**
+
+Questa è un'affinità fra **sistemi**, non un'abilità della fazione. Ogni abilità resta nel kit del proprio personaggio.
+
 ## Dottrina tattica
 
 - coperture;

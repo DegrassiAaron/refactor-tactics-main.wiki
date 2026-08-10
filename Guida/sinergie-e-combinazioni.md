@@ -1,5 +1,8 @@
 # Sinergie e combinazioni
 
+> **Tipo:** guida giocatore, non normativa  
+> **Owner normativo:** `docs/gameplay/spec-ownership-abilita-interazioni-sinergie.md`
+
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-SYSTEMIC-COMBOS -->
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
@@ -38,6 +41,8 @@ Quindi:
 ### 1. Kit del personaggio
 
 È la fonte delle sue abilità, reaction, risorsa firma, varianti ed equipaggiamento specifico. Una pagina personaggio non possiede regole di un altro personaggio.
+
+Ogni abilità ha il proprio `AbilityId`/Action ID, owner, targeting, fase, costo, cooldown ed effetti: la pagina di un personaggio documenta **solo il suo kit**.
 
 ### 2. Interazione sistemica
 
@@ -102,6 +107,9 @@ Scenario
 → attraversa le regole sistemiche normali
 → produce TurnLog / esito
 ```
+
+Il percorso è quello normale — `Planning → Commit → Snapshot → Resolver → TurnLog` — senza scorciatoie
+riservate allo scenario.
 
 Lo scenario non deve contenere una seconda implementazione dell'abilità o una regola speciale `if Flux && Riva`.
 

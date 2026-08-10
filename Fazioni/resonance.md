@@ -46,6 +46,12 @@ Le fazioni di RefactorTactics non sono classi e non impongono una composizione d
 - commitment;
 - controllo della geometria;
 
+## Affinità sistemica
+
+**Terrain Shaping → Anchor Geometry**
+
+Questa è un'affinità fra **sistemi**, non un'abilità della fazione. Ogni abilità resta nel kit del proprio personaggio.
+
 ## Dottrina tattica
 
 - terrain shaping;

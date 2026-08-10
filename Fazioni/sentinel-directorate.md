@@ -47,6 +47,12 @@ Le fazioni di RefactorTactics non sono classi e non impongono una composizione d
 - sorveglianza;
 - risposta preparata;
 
+## Affinità sistemica
+
+**Protection → Fire Sector**
+
+Questa è un'affinità fra **sistemi**, non un'abilità della fazione. Ogni abilità resta nel kit del proprio personaggio.
+
 ## Dottrina tattica
 
 - protezione ravvicinata;
