@@ -107,8 +107,8 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 
 | Personaggio | Signature | Faction Mark |
 | --- | --- | --- |
-| [[Steel|steel]] | Guard Meter | `#356FF6` |
-| [[Murdock|murdock]] | Focus + Fire Sector | `#356FF6` |
+| [[Steel\|steel]] | Guard Meter | `#356FF6` |
+| [[Murdock\|murdock]] | Focus + Fire Sector | `#356FF6` |
 
 ## Esempio di sinergia
 

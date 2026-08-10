@@ -44,7 +44,7 @@
 
 | Campo | Valore |
 | --- | --- |
-| Fazione | [[Conflux|conflux]] |
+| Fazione | [[Conflux\|conflux]] |
 | FactionId | `Faction.Conflux` |
 | Faction Mark | `#16C7B7` |
 | Scenario dimostrativo | `Team.Conflux.FluxRiva.ConductiveFlood` |

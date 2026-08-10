@@ -105,8 +105,8 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 
 | Personaggio | Signature | Faction Mark |
 | --- | --- | --- |
-| [[Aurora|aurora]] | Frozen Domain | `#725CF4` |
-| [[Kwang|kwang]] | Electric Anchor | `#725CF4` |
+| [[Aurora\|aurora]] | Frozen Domain | `#725CF4` |
+| [[Kwang\|kwang]] | Electric Anchor | `#725CF4` |
 
 ## Esempio di sinergia
 

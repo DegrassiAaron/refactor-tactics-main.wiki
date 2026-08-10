@@ -26,7 +26,7 @@
 
 | Campo | Valore |
 | --- | --- |
-| Fazione | [[Sentinel Directorate|sentinel-directorate]] |
+| Fazione | [[Sentinel Directorate\|sentinel-directorate]] |
 | FactionId | `Faction.Sentinel` |
 | Faction Mark | `#356FF6` |
 | Scenario dimostrativo | `Team.Sentinel.SteelMurdock.HoldTheLine` |

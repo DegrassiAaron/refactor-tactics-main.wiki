@@ -44,7 +44,7 @@
 
 | Campo | Valore |
 | --- | --- |
-| Fazione | [[Constrine|constrine]] |
+| Fazione | [[Constrine\|constrine]] |
 | FactionId | `Faction.Constrine` |
 | Faction Mark | `#D7A83E` |
 | Scenario dimostrativo | `Team.Constrine.BastionVektor.OnlyExit` |

@@ -26,7 +26,7 @@
 
 | Campo | Valore |
 | --- | --- |
-| Fazione | [[Resonance|resonance]] |
+| Fazione | [[Resonance\|resonance]] |
 | FactionId | `Faction.Resonance` |
 | Faction Mark | `#725CF4` |
 | Scenario dimostrativo | `Team.Resonance.AuroraKwang.FrozenAnchor` |

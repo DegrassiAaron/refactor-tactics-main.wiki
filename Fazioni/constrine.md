@@ -106,8 +106,8 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 
 | Personaggio | Signature | Faction Mark |
 | --- | --- | --- |
-| [[Bastion|bastion]] | Directional Structures | `#D7A83E` |
-| [[Vektor|vektor]] | Prediction / Interception | `#D7A83E` |
+| [[Bastion\|bastion]] | Directional Structures | `#D7A83E` |
+| [[Vektor\|vektor]] | Prediction / Interception | `#D7A83E` |
 
 ## Esempio di sinergia
 

@@ -105,8 +105,8 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 
 | Personaggio | Signature | Faction Mark |
 | --- | --- | --- |
-| [[Flux|flux]] | Conductive Network | `#16C7B7` |
-| [[Riva|riva]] | Wet Territory | `#16C7B7` |
+| [[Flux\|flux]] | Conductive Network | `#16C7B7` |
+| [[Riva\|riva]] | Wet Territory | `#16C7B7` |
 
 ## Esempio di sinergia
 
