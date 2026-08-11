@@ -2,11 +2,11 @@
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-FAIRNESS -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-BOT-FAIRNESS` · Release: `v0.1` · Roadmap: `E13.5`  
-> Stato: **SPECIFIED** · Gate: `1/7`  
+> Stato: **TESTABLE** · Gate: `3/7`  
 > Scenario: `Spec.Bot.HiddenEnemyFairness (pianificato)`  
-> Verificato il `2026-08-11` su `eb3cc42`
+> Verificato il `2026-08-11` su `55de13e`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-FAIRNESS -->
 
