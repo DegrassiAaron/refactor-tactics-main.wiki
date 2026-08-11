@@ -6,7 +6,7 @@
 > Feature: `RT-FEAT-BOT-FAIRNESS` · Release: `v0.1` · Roadmap: `E13.5`  
 > Stato: **SPECIFIED** · Gate: `1/7`  
 > Scenario: `Spec.Bot.HiddenEnemyFairness (pianificato)`  
-> Verificato il `2026-08-11` su `1f1dc24`
+> Verificato il `2026-08-11` su `eb3cc42`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-FAIRNESS -->
 
@@ -16,7 +16,7 @@
 > Feature: `RT-FEAT-BOT-BELIEF` · Release: `future` · Roadmap: `fuori scope`  
 > Stato: **DESIGNED** · Gate: `0/8`  
 > Scenario: `Spec.Bot.BeliefDoesNotBecomeKnowledge (pianificato)`  
-> Verificato il `2026-08-11` su `1f1dc24`
+> Verificato il `2026-08-11` su `eb3cc42`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-BELIEF -->
 
@@ -26,7 +26,7 @@
 > Feature: `RT-FEAT-BOT-PREDICTIVE` · Release: `future` · Roadmap: `fuori scope`  
 > Stato: **DESIGNED** · Gate: `0/8`  
 > Scenario: `Spec.Bot.RobustPlanSurvivesFlank (pianificato)`  
-> Verificato il `2026-08-11` su `1f1dc24`
+> Verificato il `2026-08-11` su `eb3cc42`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-PREDICTIVE -->
 
@@ -46,7 +46,7 @@
 > Feature: `RT-FEAT-BOT-TACTICAL` · Release: `v0.2` · Roadmap: `fuori scope`  
 > Stato: **DESIGNED** · Gate: `0/8`  
 > Scenario: `Spec.Bot.TeamPlanRejectsHardConflict (pianificato)`  
-> Verificato il `2026-08-11` su `1f1dc24`
+> Verificato il `2026-08-11` su `eb3cc42`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-TACTICAL -->
 
