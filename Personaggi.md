@@ -22,6 +22,9 @@
 
 La Wiki distingue il roster operativo dalle basi asset Paragon.
 
+Per confrontare due eroi senza confrontare numeri che parlano lingue diverse, vedi
+[[Profilo tattico|Profilo-tattico]]: le sei dimensioni con cui si legge un personaggio.
+
 ## Roster v0.1 — RefactorTactics
 
 ![Roster v0.1: Flux, Riva, Bastion e Vektor con ruolo e stile di gioco](images/wiki/core/09_roster-v0.1.png)

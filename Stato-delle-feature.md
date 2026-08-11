@@ -2,7 +2,7 @@
 
 > `GENERATO` · Vista del **Feature Registry** (`docs/roadmap/feature-registry.yaml` nel repository del gioco).
 > Non modificare a mano: si rigenera con `python scripts/feature_registry.py wiki`.
-> Feature tracciate: **95** · Ultimo audit completo: **2026-08-08** su `2094b86`.
+> Feature tracciate: **98** · Ultimo audit completo: **2026-08-08** su `2094b86`.
 
 Questa pagina dice **cosa esiste davvero**. Una meccanica descritta altrove nella Wiki e
 marcata qui come `SPECIFIED` o `DESIGNED` e' progettata, non giocabile: la Wiki racconta
@@ -141,7 +141,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-BOT-BASE` | Bot a utility scoring deterministico | E2.6 | **RELEASE_READY** | 7/8 | `RT_Showcase_Relay_v01` |
-| `RT-FEAT-BOT-FAIRNESS` | Il bot pianifica sulla conoscenza della sua squadra | E13.5 | **SPECIFIED** | 1/7 | _pianificato_ |
+| `RT-FEAT-BOT-FAIRNESS` | Il bot pianifica sulla conoscenza della sua squadra | E13.5 | **TESTABLE** | 3/7 | _pianificato_ |
 | `RT-FEAT-TEST-GOLDEN` | Golden replay e showcase «Il Relè» | E15.1, E15.2, E15.4, E15.5 | **IMPLEMENTING** | 3/8 | `RT_Showcase_Relay_v01` |
 | `RT-FEAT-TEST-SCENARIO-HARNESS` | Scenario Test Harness automatizzato | E15.3 | **INTEGRATED** | 6/8 | `Movement.Basic` · `Movement.BasicFailsOnPurpose` |
 | `RT-FEAT-TOOL-BALANCE-GROUND` | Banco di prova del bilanciamento | E1.2 | **IMPLEMENTING** | 3/6 | — |
@@ -220,6 +220,13 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-ACTION-DELAYED` | Delayed Action ai boundary di fase | — | **DESIGNED** | 0/8 | `Spec.Movement.AntiDashTriggerIgnoresMove` · `Spec.Movement.TripwireOnCrossEdge` |
 | `RT-FEAT-ACTION-TRAPS` | Trappole e gambit tattici | — | **IDEA** | 0/8 | — |
 
+### Characters
+
+| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
+|---|---|---|---|---:|---|
+| `RT-FEAT-CHAR-RADAR-MODEL` | Modello dei radar di profilo — Profile e Balance | — | **SPECIFIED** | 1/4 | — |
+| `RT-FEAT-CHAR-RADAR-RATINGS-V01` | Rating canonici del roster v0.1 | — | **BLOCKED** | 1/4 | — |
+
 ### Gameplay
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
@@ -249,3 +256,4 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-BOT-BELIEF` | Belief — celle plausibili, decadimento e minaccia proiettata | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
 | `RT-FEAT-BOT-PREDICTIVE` | Scenari nemici plausibili e piano robusto | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
 | `RT-FEAT-TOOL-CONTROL-CENTER` | Project Control Center — la UI web del registry | — | **IMPLEMENTING** | 2/6 | — |
+| `RT-FEAT-WIKI-CHART-GENERATOR` | Generatore SVG deterministico dei radar | — | **DESIGNED** | 0/6 | — |

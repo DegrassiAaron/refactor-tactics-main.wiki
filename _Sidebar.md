@@ -8,6 +8,7 @@
 * [[Meccaniche|Meccaniche]]
 * [[Sinergie e combinazioni|sinergie-e-combinazioni]]
 * [[Personaggi|Personaggi]]
+* [[Profilo tattico|Profilo-tattico]]
 * [[FAQ|faq]]
 * [[Glossario|glossario]]
 * [[Stato delle feature|Stato-delle-feature]]
