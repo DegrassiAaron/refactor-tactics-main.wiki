@@ -225,7 +225,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-CHAR-RADAR-MODEL` | Modello dei radar di profilo — Profile e Balance | — | **SPECIFIED** | 1/4 | — |
-| `RT-FEAT-CHAR-RADAR-RATINGS-V01` | Rating canonici del roster v0.1 | — | **BLOCKED** | 1/4 | — |
+| `RT-FEAT-CHAR-RADAR-RATINGS-V01` | Rubrica — i rating derivati dal catalogo eroi | — | **SPECIFIED** | 1/4 | — |
 
 ### Gameplay
 
@@ -256,4 +256,4 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-BOT-BELIEF` | Belief — celle plausibili, decadimento e minaccia proiettata | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
 | `RT-FEAT-BOT-PREDICTIVE` | Scenari nemici plausibili e piano robusto | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
 | `RT-FEAT-TOOL-CONTROL-CENTER` | Project Control Center — la UI web del registry | — | **IMPLEMENTING** | 2/6 | — |
-| `RT-FEAT-WIKI-CHART-GENERATOR` | Generatore SVG deterministico dei radar | — | **DESIGNED** | 0/6 | — |
+| `RT-FEAT-WIKI-CHART-GENERATOR` | Generatore SVG deterministico dei radar | — | **SPECIFIED** | 1/6 | — |
