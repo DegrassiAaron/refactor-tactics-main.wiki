@@ -6,7 +6,7 @@
 > Feature: `RT-FEAT-CHAR-RADAR-MODEL` · Release: `future` · Roadmap: `—`  
 > Stato: **SPECIFIED** · Gate: `1/4`  
 > Scenario: `—`  
-> Verificato il `2026-08-12` su `f17cc0b`
+> Verificato il `2026-08-11` su `f17cc0b`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-RADAR-MODEL -->
 
