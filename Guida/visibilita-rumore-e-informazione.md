@@ -6,9 +6,9 @@
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-PERCEPTION-TEAM-KNOWLEDGE` · Release: `v0.1` · Roadmap: `E13.1`  
-> Stato: **IMPLEMENTING** · Gate: `3/9`  
-> Scenario: `—`  
-> Modello deciso per la v0.1; l'implementazione (E13, dopo E16) **non e' iniziata**: oggi la vista non decide nulla.  
+> Stato: **TESTABLE** · Gate: `5/9`  
+> Scenario: `Spec.Perception.CannotShootWhatYouCannotSee`  
+> Modello deciso per la v0.1 e **implementato** con CP 13.2: la conoscenza di squadra decide chi si puo' bersagliare. La coppia di scenari e' la specifica eseguibile del gate.  
 > Verificato il `2026-08-08` su `2094b86`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-PERCEPTION-TEAM-KNOWLEDGE -->
@@ -27,7 +27,7 @@
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-PERCEPTION-NOISE` · Release: `v0.1` · Roadmap: `E13.3`  
-> Stato: **SPECIFIED** · Gate: `1/9`  
+> Stato: **SPECIFIED** · Gate: `3/9`  
 > Scenario: `Spec.Perception.HeardNotSeen`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -35,9 +35,9 @@
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-PERCEPTION-MEMORY -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-PERCEPTION-MEMORY` · Release: `v0.1` · Roadmap: `E13.2`  
-> Stato: **SPECIFIED** · Gate: `1/9`  
+> Stato: **TESTABLE** · Gate: `4/9`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 

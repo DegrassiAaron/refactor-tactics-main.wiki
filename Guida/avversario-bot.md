@@ -1,5 +1,35 @@
 # L'avversario controllato dal gioco
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-FAIRNESS -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-BOT-FAIRNESS` · Release: `v0.1` · Roadmap: `E13.5`  
+> Stato: **SPECIFIED** · Gate: `1/7`  
+> Scenario: `Spec.Bot.HiddenEnemyFairness (pianificato)`  
+> Verificato il `2026-08-11` su `1f1dc24`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-FAIRNESS -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-BELIEF -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-BOT-BELIEF` · Release: `future` · Roadmap: `fuori scope`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `Spec.Bot.BeliefDoesNotBecomeKnowledge (pianificato)`  
+> Verificato il `2026-08-11` su `1f1dc24`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-BELIEF -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-PREDICTIVE -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-BOT-PREDICTIVE` · Release: `future` · Roadmap: `fuori scope`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `Spec.Bot.RobustPlanSurvivesFlank (pianificato)`  
+> Verificato il `2026-08-11` su `1f1dc24`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-PREDICTIVE -->
+
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-BASE -->
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
@@ -13,10 +43,10 @@
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-TACTICAL -->
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-BOT-TACTICAL` · Release: `v0.2` · Roadmap: `—`  
-> Stato: **IDEA** · Gate: `0/8`  
-> Scenario: `—`  
-> Verificato il `2026-08-08` su `2094b86`
+> Feature: `RT-FEAT-BOT-TACTICAL` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `Spec.Bot.TeamPlanRejectsHardConflict (pianificato)`  
+> Verificato il `2026-08-11` su `1f1dc24`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-TACTICAL -->
 
@@ -51,8 +81,9 @@ Due conseguenze pratiche:
 
 - **È prevedibile, e va bene così.** Se capisci cosa premia, puoi ingannarlo: lasciare una via apparentemente
   conveniente che porta in un campo di tiro funziona.
-- **A parità di situazione fa la stessa cosa.** Il gioco è deterministico: stesso stato e stesso seed
-  producono la stessa partita. Se ripeti un turno e l'esito cambia, è un difetto — vale la pena segnalarlo.
+- **A parità di situazione fa la stessa cosa.** Il gioco è deterministico, e in un senso più forte di quanto
+  si dica di solito: non c'è un generatore di numeri casuali da tenere a bada con un seme. Non ci sono dadi.
+  Stesso stato, stessa partita. Se ripeti un turno e l'esito cambia, è un difetto — vale la pena segnalarlo.
 
 ## Cosa non fa ancora
 
@@ -61,6 +92,11 @@ giocate a due come faresti tu con un compagno umano. Non tiene una mappa di prob
 essere, e non adatta il proprio stile al tuo.
 
 Sono cose previste per le versioni successive, non promesse mancate della v0.1.
+
+E quando arriveranno i livelli di difficoltà, arriveranno con un vincolo già deciso: **un bot più difficile
+ragiona di più, non sa di più.** Valuta più opzioni, guarda più avanti, rischia in modo diverso. Non riceve
+salute o danno in regalo, e soprattutto non riceve informazioni che tu non hai — perché sarebbe il modo più
+economico di rendere un avversario «forte», e renderebbe falsa la prima frase di questa pagina.
 
 ## Se il bot fa una mossa che non capisci
 

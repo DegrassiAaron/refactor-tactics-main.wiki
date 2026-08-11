@@ -4,12 +4,12 @@
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-REACTION-OVERWATCH -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-OVERWATCH` · Release: `v0.1` · Roadmap: `E14.4`  
-> Stato: **SPECIFIED** · Gate: `1/9`  
+> Stato: **IMPLEMENTING** · Gate: `2/9`  
 > Scenario: `Spec.Overwatch.HoldThenFire`  
-> Le reazioni **preparate** esistono e funzionano in partita; l'**Overwatch interattivo** di questa pagina non e' implementato.  
-> Verificato il `2026-08-08` su `2094b86`
+> Le reazioni **preparate** esistono e funzionano in partita; l'**Overwatch interattivo** di questa pagina non e' ancora deciso in una finestra live.  
+> Verificato il `2026-08-10` su `c6b56b9`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-OVERWATCH -->
 

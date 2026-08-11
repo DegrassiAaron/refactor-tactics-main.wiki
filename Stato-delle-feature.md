@@ -2,7 +2,7 @@
 
 > `GENERATO` · Vista del **Feature Registry** (`docs/roadmap/feature-registry.yaml` nel repository del gioco).
 > Non modificare a mano: si rigenera con `python scripts/feature_registry.py wiki`.
-> Feature tracciate: **91** · Ultimo audit completo: **2026-08-08** su `2094b86`.
+> Feature tracciate: **95** · Ultimo audit completo: **2026-08-08** su `2094b86`.
 
 Questa pagina dice **cosa esiste davvero**. Una meccanica descritta altrove nella Wiki e
 marcata qui come `SPECIFIED` o `DESIGNED` e' progettata, non giocabile: la Wiki racconta
@@ -30,11 +30,11 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-ACTION-BASIC-ATTACK-PROFILES` | Profili di attacco base per eroe | E4 | **IMPLEMENTING** | 6/8 | `Combat.BasicAttack` · `Combat.BastionImpactShotSlows` |
+| `RT-FEAT-ACTION-BASIC-ATTACK-PROFILES` | Profili di attacco base per eroe | E4 | **RELEASE_READY** | 7/8 | `Combat.BasicAttack` · `Combat.BastionImpactShotSlows` |
 | `RT-FEAT-ACTION-COOLDOWNS` | Cooldown ed economia delle risorse | E4.4 | **TESTABLE** | 5/8 | — |
 | `RT-FEAT-ACTION-DASH-DISPLACEMENT` | Dash e spostamento forzato | E2.5, E2.5 | **RELEASE_READY** | 7/8 | `Visual.Combat.PushResistance` |
 | `RT-FEAT-ACTION-ENGINE` | Motore delle azioni a priorità intera | E4.1, E4.3, E4.8 | **RELEASE_READY** | 7/8 | `Movement.Collision` · `Movement.SwapRejectedByPlanning` |
-| `RT-FEAT-ACTION-EQUIPMENT` | Equipaggiamento e loadout | E7.1, E7.2, E7.3, E7.4 | **IMPLEMENTING** | 1/8 | — |
+| `RT-FEAT-ACTION-EQUIPMENT` | Equipaggiamento e loadout | E7.1, E7.2, E7.3, E7.4, E7.5 | **IMPLEMENTING** | 1/8 | — |
 | `RT-FEAT-ACTION-GENERIC` | Azioni generiche del catalogo | E4.4, E4.6, E4.7 | **IMPLEMENTING** | 3/8 | `Combat.BasicAttack` · `Movement.Basic` |
 | `RT-FEAT-ACTION-MOVE-PROFILES` | Profili di movimento (Move, Sprint, Charge) | E4.2, E4.5 | **RELEASE_READY** | 7/8 | `Visual.Movement.Charge` · `Visual.Movement.RoughRefusesCharge` |
 | `RT-FEAT-ACTION-PREDICTIVE` | Predictive Action, thin slice | E18.1, E18.2 | **INTEGRATED** | 6/8 | `Spec.Predictive.WhiffOnEmptyCell` |
@@ -106,15 +106,15 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-MATCH-FORMAT` | Formato di partita e classe di mappa | E19.1, E19.2 | **TESTABLE** | 5/8 | — |
 | `RT-FEAT-MATCH-PACING` | Pacing del turno e del match | E12.4 | **TESTABLE** | 5/8 | — |
 | `RT-FEAT-OBJECTIVE-SYSTEM` | Obiettivi dinamici in mappa | E10.1, E10.2 | **IMPLEMENTING** | 2/8 | `Spec.Objective.PointSurvivesKO` |
-| `RT-FEAT-STRESS-4V4` | Validazione di stress 4v4 | E17.1, E17.2, E17.3 | **SPECIFIED** | 1/7 | _pianificato_ |
+| `RT-FEAT-STRESS-4V4` | Validazione di stress 4v4 | E17.1, E17.2, E17.3 | **IMPLEMENTING** | 1/7 | _pianificato_ |
 
 ### Perception
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-PERCEPTION-MEMORY` | Memoria del contatto e ultima posizione nota | E13.2 | **SPECIFIED** | 1/9 | — |
-| `RT-FEAT-PERCEPTION-NOISE` | Rumore e percezione acustica | E13.3 | **SPECIFIED** | 1/9 | `Spec.Perception.HeardNotSeen` |
-| `RT-FEAT-PERCEPTION-TEAM-KNOWLEDGE` | TeamKnowledge e informazione parziale | E13.1 | **IMPLEMENTING** | 3/9 | — |
+| `RT-FEAT-PERCEPTION-MEMORY` | Memoria del contatto e ultima posizione nota | E13.2 | **TESTABLE** | 4/9 | — |
+| `RT-FEAT-PERCEPTION-NOISE` | Rumore e percezione acustica | E13.3 | **SPECIFIED** | 3/9 | `Spec.Perception.HeardNotSeen` |
+| `RT-FEAT-PERCEPTION-TEAM-KNOWLEDGE` | TeamKnowledge e informazione parziale | E13.1 | **TESTABLE** | 5/9 | `Spec.Perception.CannotShootWhatYouCannotSee` · `Spec.Perception.AllySpottingLetsYouShoot` |
 | `RT-FEAT-PERCEPTION-VISION` | Vista, facing e livelli di consapevolezza | E13.1, E13.2 | **IMPLEMENTING** | 3/9 | — |
 
 ### Production
@@ -131,8 +131,8 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-REACTION-CLASH` | Reaction Clash (opportunity contested) | E14.7 | **SPECIFIED** | 1/9 | `Spec.Clash.ReadBeatsStand` · `Spec.Clash.StandBeatsShift` |
 | `RT-FEAT-REACTION-FAST` | Fast Reaction con finestra limitata | E14.5, E14.6 | **SPECIFIED** | 1/9 | — |
 | `RT-FEAT-REACTION-FAST-ACTION` | Fast Action come continuazione della propria azione | E14.6 | **DESIGNED** | 0/9 | — |
-| `RT-FEAT-REACTION-OPPORTUNITY` | Modello Opportunity → Commit | E14.3 | **SPECIFIED** | 1/8 | — |
-| `RT-FEAT-REACTION-OVERWATCH` | Overwatch universale profilabile | E14.4 | **SPECIFIED** | 1/9 | `Spec.Overwatch.HoldThenFire` |
+| `RT-FEAT-REACTION-OPPORTUNITY` | Modello Opportunity → Commit | E14.3 | **IMPLEMENTING** | 3/9 | — |
+| `RT-FEAT-REACTION-OVERWATCH` | Overwatch universale profilabile | E14.4 | **IMPLEMENTING** | 2/9 | `Spec.Overwatch.HoldThenFire` |
 | `RT-FEAT-REACTION-PREPARED` | Reazioni preparate in planning | E5.1, E5.2, E5.3, E5.4, E5.5 | **INTEGRATED** | 6/8 | `Combat.CounterStrikesBack` · `Combat.NoCounterWhenUnarmed` |
 | `RT-FEAT-REACTION-PROFILE` | Reaction Profile armato da Brace | E14.7 | **IMPLEMENTING** | 1/8 | `Visual.Combat.BraceReducesEveryHit` · `Spec.Facing.BraceHoldsFromBehind` |
 
@@ -141,6 +141,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-BOT-BASE` | Bot a utility scoring deterministico | E2.6 | **RELEASE_READY** | 7/8 | `RT_Showcase_Relay_v01` |
+| `RT-FEAT-BOT-FAIRNESS` | Il bot pianifica sulla conoscenza della sua squadra | E13.5 | **SPECIFIED** | 1/7 | _pianificato_ |
 | `RT-FEAT-TEST-GOLDEN` | Golden replay e showcase «Il Relè» | E15.1, E15.2, E15.4, E15.5 | **IMPLEMENTING** | 3/8 | `RT_Showcase_Relay_v01` |
 | `RT-FEAT-TEST-SCENARIO-HARNESS` | Scenario Test Harness automatizzato | E15.3 | **INTEGRATED** | 6/8 | `Movement.Basic` · `Movement.BasicFailsOnPurpose` |
 | `RT-FEAT-TOOL-BALANCE-GROUND` | Banco di prova del bilanciamento | E1.2 | **IMPLEMENTING** | 3/6 | — |
@@ -178,6 +179,12 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-CHAR-TRANSFORMATION` | Stati di personaggio, stance e trasformazioni | — | **IDEA** | 0/8 | — |
 | `RT-FEAT-CHAR-V02-ROSTER` | Roster v0.2 — Steel, Aurora, Murdock, Kwang | — | **DESIGNED** | 0/8 | — |
 
+### Core
+
+| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
+|---|---|---|---|---:|---|
+| `RT-FEAT-REPLAY-ARCHIVE` | Replay Archive — recorder, Player e indice delle partite | E12 | **INTEGRATED** | 4/6 | — |
+
 ### Environment
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
@@ -202,7 +209,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-BOT-TACTICAL` | Bot tattico con conoscenza e reazioni | — | **IDEA** | 0/8 | — |
+| `RT-FEAT-BOT-TACTICAL` | Team Planner — piano di squadra, ruoli dinamici e sinergie | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
 
 ## Oltre la v0.2
 
@@ -239,4 +246,6 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
+| `RT-FEAT-BOT-BELIEF` | Belief — celle plausibili, decadimento e minaccia proiettata | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
+| `RT-FEAT-BOT-PREDICTIVE` | Scenari nemici plausibili e piano robusto | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
 | `RT-FEAT-TOOL-CONTROL-CENTER` | Project Control Center — la UI web del registry | — | **IMPLEMENTING** | 2/6 | — |
