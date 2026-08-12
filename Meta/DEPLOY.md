@@ -26,6 +26,21 @@ Il deploy trasporta i **blocchi di stato generati** (`RT_FEATURE_STATUS`) e la p
 **manca**, mentre aggiorna sul posto quelli che esistono. Una feature appena mappata comparirà
 quindi in cima: va spostata a mano una volta, e poi resta.
 
+## L'altra cosa generata: il testo alternativo dei radar
+
+L'`alt` delle immagini dei radar **non si scrive a mano**. Ripete il nome accessibile dell'SVG e i
+sei valori disegnati sui raggi, e i valori si ricalcolano dai cataloghi di bilanciamento a ogni
+generazione: scriverlo a mano significa che al primo rebalance il grafico dice una cosa e la
+descrizione un'altra, senza che nessuno se ne accorga.
+
+```bash
+node tools/radar/wiki-alt.ts --wiki-root <path-del-clone> --check   # exit 1 se un alt e' rimasto indietro
+node tools/radar/wiki-alt.ts --wiki-root <path-del-clone> --write   # lo riallinea
+```
+
+Vale per ogni pagina che incorpori un radar, oggi [[Personaggi|Personaggi]],
+[[Profilo tattico|Profilo-tattico]] e le quattro schede del roster v0.1.
+
 ## Struttura
 
 | Cartella | Contenuto |

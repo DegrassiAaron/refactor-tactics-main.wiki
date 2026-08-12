@@ -13,7 +13,7 @@
 
 ## Profilo tattico
 
-![Profilo tattico di Flux, Controller: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg)
+![Flux — Controller — Profile Radar: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg)
 
 La forma conta più dei singoli valori: dice **come si gioca**, non quanto è forte. I punteggi si
 calcolano dal catalogo eroi a ogni generazione e non si correggono a mano — si corregge il catalogo,

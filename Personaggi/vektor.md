@@ -13,7 +13,7 @@
 
 ## Profilo tattico
 
-![Profilo tattico di Vektor, Striker: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg)
+![Vektor — Striker — Profile Radar: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg)
 
 La forma conta più dei singoli valori: dice **come si gioca**, non quanto è forte. I punteggi si
 calcolano dal catalogo eroi a ogni generazione e non si correggono a mano — si corregge il catalogo,

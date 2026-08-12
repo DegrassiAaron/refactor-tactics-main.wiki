@@ -71,9 +71,9 @@ Vedi anche: [[Personaggi|Personaggi]] · [[Sinergie e combinazioni|sinergie-e-co
 
 | | |
 |:--:|:--:|
-| ![Profile Radar di Flux](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg) | ![Profile Radar di Riva](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg) |
+| ![Flux — Controller — Profile Radar: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg) | ![Riva — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg) |
 | **Flux** — Controller | **Riva** — Support |
-| ![Profile Radar di Bastion](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-profile.svg) | ![Profile Radar di Vektor](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg) |
+| ![Bastion — Guardian — Profile Radar: Offesa 3, Durabilità 8, Mobilità 6, Controllo 9, Supporto 2, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-profile.svg) | ![Vektor — Striker — Profile Radar: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg) |
 | **Bastion** — Guardian | **Vektor** — Striker |
 
 | Eroe | Offesa | Durabilità | Mobilità | Controllo | Supporto | Informazione |
@@ -105,9 +105,9 @@ e **Potenza**, e mobilità e informazione non compaiono.
 
 | | |
 |:--:|:--:|
-| ![Balance Radar di Flux](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-balance.svg) | ![Balance Radar di Riva](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-balance.svg) |
+| ![Flux — Controller — Balance Radar: Precisione 7, Potenza 6, Controllo 2, Supporto 1, Durabilità 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-balance.svg) | ![Riva — Support — Balance Radar: Precisione 4, Potenza 2, Controllo 7, Supporto 8, Durabilità 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-balance.svg) |
 | **Flux** | **Riva** |
-| ![Balance Radar di Bastion](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-balance.svg) | ![Balance Radar di Vektor](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-balance.svg) |
+| ![Bastion — Guardian — Balance Radar: Precisione 10, Potenza 3, Controllo 9, Supporto 2, Durabilità 8](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-balance.svg) | ![Vektor — Striker — Balance Radar: Precisione 8, Potenza 4, Controllo 4, Supporto 1, Durabilità 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-balance.svg) |
 | **Bastion** | **Vektor** |
 
 I tre assi che le due viste condividono — Controllo, Supporto, Durabilità — sono **lo stesso calcolo**,
