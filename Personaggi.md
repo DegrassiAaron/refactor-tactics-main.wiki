@@ -16,6 +16,20 @@ Per confrontare due eroi senza confrontare numeri che parlano lingue diverse, ve
 - [[Bastion|bastion]] — base visuale: `Paragon.Riktor`
 - [[Vektor|vektor]] — base visuale: `Paragon.Wraith`
 
+### I quattro profili, a confronto
+
+Quattro forme diverse, non quattro livelli di forza: ogni eroe fa una cosa meglio degli altri e
+paga altrove. Un profilo ampio e regolare qui sarebbe un difetto di design, non un obiettivo.
+
+| | |
+|:--:|:--:|
+| ![Profilo tattico di Flux, Controller: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg) | ![Profilo tattico di Riva, Support: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg) |
+| **[[Flux\|flux]]** — Controller | **[[Riva\|riva]]** — Support |
+| ![Profilo tattico di Bastion, Guardian: Offesa 3, Durabilità 8, Mobilità 6, Controllo 9, Supporto 2, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-profile.svg) | ![Profilo tattico di Vektor, Striker: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg) |
+| **[[Bastion\|bastion]]** — Guardian | **[[Vektor\|vektor]]** — Striker |
+
+Le sei dimensioni, cosa misurano e cosa **non** misurano ancora: [[Profilo tattico|Profilo-tattico]].
+
 ## Roster v0.2 — asset base Paragon
 
 - [[Steel|steel]]
