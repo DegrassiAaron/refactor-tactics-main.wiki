@@ -146,7 +146,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-TEST-SCENARIO-HARNESS` | Scenario Test Harness automatizzato | E15.3 | **INTEGRATED** | 6/8 | `Movement.Basic` · `Movement.BasicFailsOnPurpose` |
 | `RT-FEAT-TOOL-BALANCE-GROUND` | Banco di prova del bilanciamento | E1.2 | **IMPLEMENTING** | 3/6 | — |
 | `RT-FEAT-TOOL-DEBUG-CONSOLE` | Comandi console rt.Debug e rt.Test | E11.4 | **IMPLEMENTING** | 3/6 | — |
-| `RT-FEAT-TOOL-MAP-EDITOR` | Editor mode della mappa esagonale | M9 | **TESTABLE** | 4/6 | — |
+| `RT-FEAT-TOOL-MAP-EDITOR` | Editor mode della mappa esagonale | M9 | **INTEGRATED** | 5/6 | — |
 | `RT-FEAT-TOOL-MAP-GEOMETRY` | Geometria architettonica quantizzata e cottura in dati di cella | M9 | **IMPLEMENTING** | 3/7 | `Spec.Map.ConstrainedCellCostsMore` |
 | `RT-FEAT-TOOL-VALIDATION` | Validator di dati, mappe e documenti | E1.4 | **DONE** | 5/5 | — |
 
