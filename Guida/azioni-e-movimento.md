@@ -14,9 +14,9 @@
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-MOVEMENT-COMPAT -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-MOVEMENT-COMPAT` · Release: `v0.2` · Roadmap: `fuori scope`  
-> Stato: **BLOCKED** · Gate: `0/9`  
+> Stato: **SPECIFIED** · Gate: `1/9`  
 > Scenario: `Spec.ActionEconomy.MoveImpairsPrecision (pianificato)`  
 > Verificato il `—` su `—`
 
@@ -223,7 +223,7 @@ sull'azione, e lo vedi prima di sceglierla.
 | Se scegli | Guadagni | Paghi |
 |---|---|---|
 | attacco pesante invece che di precisione | più danno | resta a ricaricarsi più a lungo |
-| **Sprint** invece di **Move** | più distanza | resti esposto, e rinunci alla reazione |
+| **Sprint** invece di **Move** | più distanza | resti esposto, rinunci alla reazione — e **non potrai usare le azioni che chiedono di stare fermi** |
 | **Brace** | tieni da ogni lato, a ogni colpo | ti pianti: quel turno non ti muovi |
 | **Charge** | arrivi addosso al bersaglio | è il tuo attacco, non il tuo movimento |
 
@@ -240,7 +240,7 @@ stesso momento.
 
 - **Sneak** — meno distanza, meno rumore ed esposizione;
 - **Normal** — il profilo di riferimento;
-- **Sprint** — più distanza, più rumore, ti lascia esposto e ti toglie la reazione;
+- **Sprint** — più distanza, più rumore, ti lascia esposto e ti toglie la reazione. 🚧 In arrivo: gli attacchi di precisione, le preparazioni e le azioni pesanti **non si potranno più pianificare** insieme a uno Sprint. Non perché spari correndo — non lo fai mai — ma perché hai speso il turno a coprire distanza;
 - **Withdraw** — il ripiegamento breve dopo una sorveglianza. **Non si sceglie**: te lo impone l'Overwatch,
   ed è la ragione per cui chi sorveglia non può anche scattare — il posto del movimento è già preso.
 
@@ -287,6 +287,14 @@ turno.
 
 > **Sprint non è Dash.** Sprint è un profilo del Move e risolve **dopo** il Blast: non ti fa sparare da
 > un'altra parte. Dash è uno spostamento speciale pre-Blast.
+
+🚧 **Questa regola è decisa ma non ancora nel gioco.** Al 12 agosto 2026 lo Sprint risolve ancora *prima* del
+Blast, quindi in partita ti fa sparare da dove arrivi — cioè fa ciò che questa pagina dice sia del Dash. È un
+arretrato riconosciuto, non un'incertezza di design: la regola qui sopra è quella che vale, e il codice la
+raggiungerà.
+
+Quando ci arriverà, lo Sprint cambierà mestiere: oggi è «corri e spara da lì», domani sarà «spara e poi corri
+via». Se stai imparando adesso, tieni presente che il secondo è il gioco vero.
 
 ## Da che parte guardi quando arrivi
 
