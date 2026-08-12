@@ -176,6 +176,23 @@ Per la baseline di Overwatch:
 - trigger simultanei dello stesso micro-step vengono aggregati in una sola opportunity;
 - niente interrupt annidati nella v0.1.
 
+### Decidere prima, per non decidere dopo
+
+Puoi porre una **condizione** alla reazione mentre pianifichi: *«spara solo se il bersaglio è al 50% di salute
+o meno»*. Non è un'impostazione a parte, ed è la ragione per cui vale la pena conoscerla: la condizione
+**toglie risposte** dall'elenco di quelle legali prima che ti venga chiesto qualcosa.
+
+Se dopo averla applicata resta una sola risposta possibile, la finestra **non si apre affatto** — il gioco
+committa da solo e la partita non si ferma. Chi dichiara bene le proprie condizioni viene interrotto meno, e
+non perde nulla in potere: le stesse cose sarebbero successe, senza la pausa.
+
+La v0.1 ammette una sola condizione — la soglia di salute del bersaglio — ed è una scelta deliberata: poche e
+leggibili. Un elenco lungo trasformerebbe la pianificazione in programmazione, e la finestra di reazione
+tornerebbe a essere il posto dove si decide davvero, solo con più passaggi.
+
+> Come per il resto di questa pagina, la condizione fa parte del modello ma non è ancora esercitabile in una
+> partita: arriva con la finestra live.
+
 ## La tua riserva di tempo
 
 Le decisioni live sono brevi, ma sono tante: una catena di finestre può allungare la partita più di quanto
