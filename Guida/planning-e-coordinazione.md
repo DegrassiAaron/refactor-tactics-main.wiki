@@ -1,7 +1,16 @@
 # Planning e coordinazione
 
-> **Stato nel gioco:** modello deciso; anteprima e strumenti di coordinazione in sviluppo (epic E11)
 > **Tipo:** guida giocatore, non normativa
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PLAN-VALIDATION -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-PLAN-VALIDATION` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Stato: **DESIGNED** · Gate: `0/10`  
+> Scenario: `Spec.ActionEconomy.OverwatchReservesMovementSlot (pianificato)`  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-PLAN-VALIDATION -->
 
 ![Planning e coordinazione di squadra: ghost path, label e ping, Ready, stato del piano](images/wiki/core/08_planning-coordinazione.png)
 

@@ -2,6 +2,26 @@
 
 > **Tipo:** guida giocatore, non normativa
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-BUDGET -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-BUDGET` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Stato: **BLOCKED** · Gate: `0/9`  
+> Scenario: `—`  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-BUDGET -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-MOVEMENT-COMPAT -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-MOVEMENT-COMPAT` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Stato: **BLOCKED** · Gate: `0/9`  
+> Scenario: `Spec.ActionEconomy.MoveImpairsPrecision (pianificato)`  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-MOVEMENT-COMPAT -->
+
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-BASIC-ATTACK-PROFILES -->
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
@@ -165,15 +185,49 @@ Il movimento normale segue un percorso e risolve **dopo il Blast**.
 
 Rinunci all'azione offensiva immediata per sorvegliare un'area o un trigger e reagire se la previsione si verifica.
 
+## Quanto puoi fare in un turno
+
+Ogni unità ha **un movimento, un'azione principale e una reazione**. Non è un punteggio da spendere: è una
+domanda di *posti occupati*. Guardia e attacco non stanno insieme perché sono la stessa cosa — l'azione
+principale — non perché il totale sfori.
+
+Quello che scegli davvero è **quando** ti muovi:
+
+- **schivo e sparo** — mobilità rapida prima, colpo dopo;
+- **sparo e muovo** — colpo prima, movimento normale dopo, per ripararti.
+
+Nessuna delle due domina l'altra. Ed è il motivo per cui uno scatto **non** ti toglie l'azione: ti toglie il
+movimento.
+
+Accanto a questo ci sono tre limiti che rispondono a domande diverse, e non si convertono l'uno nell'altro:
+
+| Limite | Domanda |
+|---|---|
+| slot | *cosa posso fare?* |
+| punti movimento | *fin dove arrivo?* |
+| capacità di rotazione | *con quale orientamento ci arrivo?* |
+| ricarica e risorsa | *ogni quanto posso ripeterlo?* |
+
+Se un'azione ti è vietata, il gioco deve dirti **quale** dei quattro te la sta vietando: «slot occupato» e
+«non ancora ricaricata» portano a due mosse diverse.
+
 ## Move ha profili
 
-La direzione di design consolidata tratta:
+Sono modi di percorrere lo stesso movimento, non azioni diverse: occupano lo stesso posto e risolvono nello
+stesso momento.
 
-- **Sneak:** meno distanza, meno rumore/esposizione;
-- **Normal:** profilo di riferimento;
-- **Sprint:** più distanza, più rumore/esposizione.
+- **Sneak** — meno distanza, meno rumore ed esposizione;
+- **Normal** — il profilo di riferimento;
+- **Sprint** — più distanza, più rumore, ti lascia esposto e ti toglie la reazione;
+- **Withdraw** — il ripiegamento breve dopo una sorveglianza. **Non si sceglie**: te lo impone l'Overwatch,
+  ed è la ragione per cui chi sorveglia non può anche scattare — il posto del movimento è già preso.
 
-I valori numerici definitivi sono ancora da playtestare e la migrazione dal vecchio `Action.Sprint` non è completata.
+Oggi il profilo cambia **distanza, rumore ed esposizione**, e nient'altro: puoi sprintare e sparare con la
+stessa precisione con cui spari da fermo. Se debba cambiare anche *quali abilità restano disponibili* è una
+domanda aperta, non una regola in attesa di essere implementata.
+
+I numeri sono ancora da playtestare, e quelli di **Sneak** non esistono affatto: il profilo ha un nome e non
+ha un budget.
 
 ## Non tutti eseguono la stessa azione allo stesso modo
 
@@ -197,21 +251,33 @@ varianti, dove non esistono scelte gratuitamente migliori.
 
 Queste non sono varianti del Move normale:
 
-- Dash
-- Charge
-- Leap
-- Blink
-- Reposition
-- displacement forzato
+- **Dash** — scatto lineare, non attraversa muri né coperture alte;
+- **Charge** — è **un attacco** che ti porta addosso al bersaglio: occupa la principale, e il movimento ti
+  resta;
+- **Leap** — scavalca unità e coperture basse, conta solo dove atterri;
+- **Reposition** — due celle, tattico, non ti espone;
+- **displacement forzato** — non lo scegli tu: sei spinto, tirato o trascinato.
 
-Possono risolvere prima del Blast perché appartengono alla mobilità speciale della relativa fase.
+Risolvono prima del Blast, ed è precisamente ciò che permette di sparare da un'altra posizione nello stesso
+turno.
 
 ## Regola fondamentale
 
-> **Sprint non è Dash.** Sprint è un profilo del Move; Dash è uno spostamento speciale pre-Blast.
+> **Sprint non è Dash.** Sprint è un profilo del Move e risolve **dopo** il Blast: non ti fa sparare da
+> un'altra parte. Dash è uno spostamento speciale pre-Blast.
+
+## Da che parte guardi quando arrivi
+
+Alla fine di un movimento sei orientato **verso l'ultimo passo che hai compiuto**. Quanto puoi correggerlo
+dipende dal personaggio: alcuni si girano liberamente, altri arrivano guardando dove sono andati e basta.
+
+Da questo segue una cosa che vale la pena tenere a mente: **la stessa cella vale diversamente a seconda del
+lato da cui la raggiungi**, e un percorso più lungo può essere la mossa migliore perché ti fa arrivare
+guardando dalla parte giusta. Un movimento bloccato non ti regala una rotazione.
 
 ## Fonti normative
 
-- `docs/gameplay/brief-azioni-generiche-overwatch.md`
-- `docs/gameplay/spec-sequenza-turno.md`
-- `docs/balance/RT_ActionCatalog_v0.1.md`
+- catalogo azioni v0.1 — i numeri
+- specifica dell'economia del turno — come i limiti si tengono insieme
+- specifica della sequenza del turno — l'ordine delle fasi
+- brief delle azioni generiche e dell'Overwatch
