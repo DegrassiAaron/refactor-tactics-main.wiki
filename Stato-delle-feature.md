@@ -2,7 +2,7 @@
 
 > `GENERATO` · Vista del **Feature Registry** (`docs/roadmap/feature-registry.yaml` nel repository del gioco).
 > Non modificare a mano: si rigenera con `python scripts/feature_registry.py wiki`.
-> Feature tracciate: **103** · Ultimo audit completo: **2026-08-08** su `2094b86`.
+> Feature tracciate: **104** · Ultimo audit completo: **2026-08-08** su `2094b86`.
 
 Questa pagina dice **cosa esiste davvero**. Una meccanica descritta altrove nella Wiki e
 marcata qui come `SPECIFIED` o `DESIGNED` e' progettata, non giocabile: la Wiki racconta
@@ -113,7 +113,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-PERCEPTION-MEMORY` | Memoria del contatto e ultima posizione nota | E13.2 | **TESTABLE** | 4/9 | — |
-| `RT-FEAT-PERCEPTION-NOISE` | Rumore e percezione acustica | E13.3 | **SPECIFIED** | 3/9 | `Spec.Perception.HeardNotSeen` |
+| `RT-FEAT-PERCEPTION-NOISE` | Rumore e percezione acustica | E13.3, E13.4 | **SPECIFIED** | 3/9 | `Spec.Perception.HeardNotSeen` |
 | `RT-FEAT-PERCEPTION-TEAM-KNOWLEDGE` | TeamKnowledge e informazione parziale | E13.1 | **TESTABLE** | 5/9 | `Spec.Perception.CannotShootWhatYouCannotSee` · `Spec.Perception.AllySpottingLetsYouShoot` |
 | `RT-FEAT-PERCEPTION-VISION` | Vista, facing e livelli di consapevolezza | E13.1, E13.2 | **IMPLEMENTING** | 3/9 | — |
 
@@ -173,6 +173,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-ACTION-BUDGET` | Capacita' d'azione del turno: slot o budget numerico | fuori scope | **DEFERRED** | 0/9 | — |
 | `RT-FEAT-ACTION-MOVEMENT-COMPAT` | Compatibilita' abilita' <-> movimento: normale, ridotta, potenziata, bloccata | fuori scope | **SPECIFIED** | 1/9 | _pianificato_ |
 | `RT-FEAT-ACTION-PLAN-VALIDATION` | Validazione del piano in Planning, con reason code deterministico | fuori scope | **DESIGNED** | 0/10 | _pianificato_ |
+| `RT-FEAT-ACTION-SPATIAL-TRANSFER` | Spatial Transfer — cambiare posizione senza percorrere lo spazio | fuori scope | **SPECIFIED** | 1/10 | `Spec.Movement.TeleportSkipsIntermediateCells` |
 | `RT-FEAT-ACTION-SUPERS` | Ultimate e azioni ad alto impegno | — | **IMPLEMENTING** | 0/9 | — |
 | `RT-FEAT-STATUS-FRAMEWORK` | Framework degli status — categorie, severity e primitive | fuori scope | **DESIGNED** | 0/9 | — |
 
