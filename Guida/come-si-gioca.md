@@ -130,7 +130,7 @@ barra sopra ciascuna unità.
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-UI-SCREEN-HUD` · Release: `v0.1` · Roadmap: `E11.7`  
-> Stato: **SPECIFIED** · Gate: `1/6`  
+> Stato: **SPECIFIED** · Gate: `1/7`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `9bb782d`
 

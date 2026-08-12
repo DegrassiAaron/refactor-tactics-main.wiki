@@ -5,8 +5,8 @@
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-BOT-FAIRNESS` · Release: `v0.1` · Roadmap: `E13.5`  
 > Stato: **TESTABLE** · Gate: `3/7`  
-> Scenario: `Spec.Bot.HiddenEnemyFairness (pianificato)`  
-> Verificato il `2026-08-11` su `55de13e`
+> Scenario: `Spec.Bot.HiddenEnemyFairness`  
+> Verificato il `2026-08-12` su `f963a689`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-FAIRNESS -->
 

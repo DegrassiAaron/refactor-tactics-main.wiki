@@ -2,7 +2,7 @@
 
 > `GENERATO` · Vista del **Feature Registry** (`docs/roadmap/feature-registry.yaml` nel repository del gioco).
 > Non modificare a mano: si rigenera con `python scripts/feature_registry.py wiki`.
-> Feature tracciate: **101** · Ultimo audit completo: **2026-08-08** su `2094b86`.
+> Feature tracciate: **102** · Ultimo audit completo: **2026-08-08** su `2094b86`.
 
 Questa pagina dice **cosa esiste davvero**. Una meccanica descritta altrove nella Wiki e
 marcata qui come `SPECIFIED` o `DESIGNED` e' progettata, non giocabile: la Wiki racconta
@@ -141,7 +141,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-BOT-BASE` | Bot a utility scoring deterministico | E2.6 | **RELEASE_READY** | 7/8 | `RT_Showcase_Relay_v01` |
-| `RT-FEAT-BOT-FAIRNESS` | Il bot pianifica sulla conoscenza della sua squadra | E13.5 | **TESTABLE** | 3/7 | _pianificato_ |
+| `RT-FEAT-BOT-FAIRNESS` | Il bot pianifica sulla conoscenza della sua squadra | E13.5 | **TESTABLE** | 3/7 | `Spec.Bot.HiddenEnemyFairness` · `Spec.Bot.PlansOnPartialKnowledge` |
 | `RT-FEAT-TEST-GOLDEN` | Golden replay e showcase «Il Relè» | E15.1, E15.2, E15.4, E15.5 | **IMPLEMENTING** | 3/8 | `RT_Showcase_Relay_v01` |
 | `RT-FEAT-TEST-SCENARIO-HARNESS` | Scenario Test Harness automatizzato | E15.3 | **INTEGRATED** | 6/8 | `Movement.Basic` · `Movement.BasicFailsOnPurpose` |
 | `RT-FEAT-TOOL-BALANCE-GROUND` | Banco di prova del bilanciamento | E1.2 | **IMPLEMENTING** | 3/6 | — |
@@ -159,6 +159,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-UI-ICON-LANGUAGE` | HUD Icon Language | E20.1, E20.2, E20.3 | **IMPLEMENTING** | 1/7 | — |
 | `RT-FEAT-UI-PLANNING` | HUD di planning, selezione e preview | E11.1 | **RELEASE_READY** | 6/7 | `Movement.SwapRejectedByPlanning` · `Visual.Core.PhaseOrder` |
 | `RT-FEAT-UI-SCENARIO-BROWSER` | Selettore e indice degli scenari | fuori scope | **INTEGRATED** | 6/8 | `Movement.Basic` |
+| `RT-FEAT-UI-SCREEN-HUD` | Screen HUD in UMG (layer §4.1) | E11.7 | **SPECIFIED** | 1/7 | — |
 | `RT-FEAT-UI-TACTICAL-CAMERA` | Camera tattica | E11.1 | **IMPLEMENTING** | 1/6 | — |
 | `RT-FEAT-UI-WARNINGS` | Avvisi di collisione, fuoco amico e risorse | E11.1, E11.2 | **IMPLEMENTING** | 3/7 | `Combat.FriendlyFire` · `Combat.SplashHitsAlliesNotSelf` |
 
