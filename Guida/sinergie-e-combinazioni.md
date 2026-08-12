@@ -3,15 +3,7 @@
 > **Tipo:** guida giocatore, non normativa  
 > **Owner normativo:** `docs/gameplay/spec-ownership-abilita-interazioni-sinergie.md`
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-SYSTEMIC-COMBOS -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ENV-SYSTEMIC-COMBOS` · Release: `v0.1` · Roadmap: `E8.5`  
-> Stato: **INTEGRATED** · Gate: `7/9`  
-> Scenario: `Visual.Combat.WaterElectric`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-SYSTEMIC-COMBOS -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 Le **abilità appartengono ai singoli personaggi**. RefactorTactics non raggruppa le abilità in "combo di coppia", "kit di fazione" o pacchetti legati a una specifica composizione.
 
@@ -126,3 +118,17 @@ Quando una pagina cita una combinazione:
 ## Stato
 
 Questa pagina è una guida player-facing derivata dal modello dati e dalle decisioni di progetto. I valori competitivi restano nei cataloghi/versioni canoniche della repository.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-SYSTEMIC-COMBOS -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ENV-SYSTEMIC-COMBOS` · Release: `v0.1` · Roadmap: `E8.5`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
+> Scenario: `Visual.Combat.WaterElectric`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-SYSTEMIC-COMBOS -->

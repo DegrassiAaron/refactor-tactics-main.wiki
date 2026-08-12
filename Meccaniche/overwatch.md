@@ -2,16 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-REACTION-OVERWATCH -->
-
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-REACTION-OVERWATCH` · Release: `v0.1` · Roadmap: `E14.4`  
-> Stato: **IMPLEMENTING** · Gate: `2/10`  
-> Scenario: `Spec.Overwatch.HoldThenFire`  
-> Le reazioni **preparate** esistono e funzionano in partita; l'**Overwatch interattivo** di questa pagina non e' ancora deciso in una finestra live.  
-> Verificato il `2026-08-10` su `c6b56b9`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-OVERWATCH -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ## Il concetto
 
@@ -76,6 +67,21 @@ Una Fast Reaction invece chiede una decisione live, ma solo nel punto previsto d
 ## Facing
 
 Il modello deciso fa derivare la zona di Overwatch dal facing. Questa dipendenza entra con E16/E13/E14 ed è ancora da implementare.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-REACTION-OVERWATCH -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-REACTION-OVERWATCH` · Release: `v0.1` · Roadmap: `E14.4`  
+> Stato: **IMPLEMENTING** · Gate: `2/10`  
+> Scenario: `Spec.Overwatch.HoldThenFire`  
+> Le reazioni **preparate** esistono e funzionano in partita; l'**Overwatch interattivo** di questa pagina non e' ancora deciso in una finestra live.  
+> Verificato il `2026-08-10` su `c6b56b9`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-OVERWATCH -->
 
 ## Fonti normative
 

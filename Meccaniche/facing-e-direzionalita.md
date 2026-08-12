@@ -2,17 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-FACING -->
-
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-MAP-FACING` · Release: `v0.1` · Roadmap: `E16.1, E16.2`  
-> Stato: **IMPLEMENTING** · Gate: `6/10`  
-> Scenario: `Spec.Facing.RearHitOnCoverIsTraced`  
-> I pezzi che mancano li porta: `RT-FEAT-UI-PLANNING`  
-> Decisione accettata (ADR-0005) ma **non implementata**: quello che leggi qui descrive come funzionera', non come funziona oggi.  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-FACING -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ## Che cos'è il facing
 
@@ -156,6 +146,22 @@ Alcune domande sono aperte e questa pagina non deve inventarne la risposta:
 ## Perché è ancora marcato “non implementato”
 
 L'ADR è stato accettato, ma la roadmap indica ancora la catena **E16 → E13 → E14**. La Wiki non deve far credere che il backstab/facing sia già attivo nella build corrente.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-FACING -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MAP-FACING` · Release: `v0.1` · Roadmap: `E16.1, E16.2`  
+> Stato: **IMPLEMENTING** · Gate: `6/10`  
+> Scenario: `Spec.Facing.RearHitOnCoverIsTraced`  
+> I pezzi che mancano li porta: `RT-FEAT-UI-PLANNING`  
+> Decisione accettata (ADR-0005) ma **non implementata**: quello che leggi qui descrive come funzionera', non come funziona oggi.  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-FACING -->
 
 ## Fonti normative
 

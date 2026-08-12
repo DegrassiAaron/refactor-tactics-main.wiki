@@ -2,27 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-LOS -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-MAP-LOS` · Release: `v0.1` · Roadmap: `E2.4`  
-> Stato: **RELEASE_READY** · Gate: `6/7`  
-> Scenario: `Combat.BlockedByWall`  
-> Vista e targeting esistono; la **percezione** completa (chi sa cosa, E13) e' un altro sistema e non c'e' ancora.  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-LOS -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-WARNINGS -->
-
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-UI-WARNINGS` · Release: `v0.1` · Roadmap: `E11.1, E11.2`  
-> Stato: **IMPLEMENTING** · Gate: `3/7`  
-> Scenario: `Combat.FriendlyFire`  
-> I pezzi che mancano li porta: `RT-FEAT-UI-CERTAINTY`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-WARNINGS -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ## Il combattimento è legato alla fase
 
@@ -60,6 +40,32 @@ Esempi di risultato possibile:
 ## Ordine dentro una fase
 
 Le azioni sono ordinate in modo deterministico usando macro-fase, priorità intera, ID dell'azione, unità sorgente e sequenza evento. Il risultato non deve dipendere dall'ordine casuale di un container.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-LOS -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MAP-LOS` · Release: `v0.1` · Roadmap: `E2.4`  
+> Stato: **RELEASE_READY** · Gate: `6/7`  
+> Scenario: `Combat.BlockedByWall`  
+> Vista e targeting esistono; la **percezione** completa (chi sa cosa, E13) e' un altro sistema e non c'e' ancora.  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-LOS -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-WARNINGS -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-UI-WARNINGS` · Release: `v0.1` · Roadmap: `E11.1, E11.2`  
+> Stato: **IMPLEMENTING** · Gate: `3/7`  
+> Scenario: `Combat.FriendlyFire`  
+> I pezzi che mancano li porta: `RT-FEAT-UI-CERTAINTY`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-WARNINGS -->
 
 ## Fonti normative
 

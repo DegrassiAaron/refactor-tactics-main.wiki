@@ -2,27 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-STANDABILITY -->
-
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-MAP-STANDABILITY` · Release: `v0.2` · Roadmap: `—`  
-> Stato: **DESIGNED** · Gate: `0/8`  
-> Scenario: `Spec.Map.WallCrossesCellStillStandable (pianificato)`  
-> La pagina Wiki spiega il **principio** (la griglia non vincola i muri); il dato cotto e la pipeline di cottura non esistono ancora.  
-> Verificato il `—` su `—`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-STANDABILITY -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-TRANSITION-CLEARANCE -->
-
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-MAP-TRANSITION-CLEARANCE` · Release: `v0.2` · Roadmap: `—`  
-> Stato: **DESIGNED** · Gate: `0/8`  
-> Scenario: `Spec.Map.ValidCellsBlockedTransition (pianificato)`  
-> Il caso «due celle valide, passaggio chiuso» è già spiegabile; il dato che lo esprime senza passare da una copertura non esiste ancora.  
-> Verificato il `—` su `—`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-TRANSITION-CLEARANCE -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ## In breve
 
@@ -158,3 +138,29 @@ Oggi le mappe si costruiscono dichiarando a mano quali celle sono bloccate e qua
 - [[Topologia dinamica|topologia-dinamica]]
 - [[Facing e direzionalità|facing-e-direzionalita]]
 - [[Ponti|ponti]]
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-STANDABILITY -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MAP-STANDABILITY` · Release: `v0.2` · Roadmap: `—`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `Spec.Map.WallCrossesCellStillStandable (pianificato)`  
+> La pagina Wiki spiega il **principio** (la griglia non vincola i muri); il dato cotto e la pipeline di cottura non esistono ancora.  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-STANDABILITY -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-TRANSITION-CLEARANCE -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MAP-TRANSITION-CLEARANCE` · Release: `v0.2` · Roadmap: `—`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `Spec.Map.ValidCellsBlockedTransition (pianificato)`  
+> Il caso «due celle valide, passaggio chiuso» è già spiegabile; il dato che lo esprime senza passare da una copertura non esiste ancora.  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-TRANSITION-CLEARANCE -->

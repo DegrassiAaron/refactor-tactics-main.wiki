@@ -2,16 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-OBJECTIVE-SYSTEM -->
-
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-OBJECTIVE-SYSTEM` · Release: `v0.1` · Roadmap: `E10.1, E10.2`  
-> Stato: **IMPLEMENTING** · Gate: `2/9`  
-> Scenario: `Spec.Objective.PointSurvivesKO`  
-> La partita **puo' finire** per obiettivo, ma in mappa **non esiste ancora un oggetto da attivare**: manca il consumatore, non la regola.  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-OBJECTIVE-SYSTEM -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ## Perché servono
 
@@ -71,6 +62,21 @@ Cambiare il formato non deve richiedere di ricompilare il gioco.
 ## Stato reale
 
 La roadmap corrente marca E10 come **assente**: non ci sono ancora test `Objectives.*`/l'implementazione completa degli oggetti contestabili. Questa pagina documenta il comportamento pianificato, non una feature già pronta.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-OBJECTIVE-SYSTEM -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-OBJECTIVE-SYSTEM` · Release: `v0.1` · Roadmap: `E10.1, E10.2`  
+> Stato: **IMPLEMENTING** · Gate: `2/9`  
+> Scenario: `Spec.Objective.PointSurvivesKO`  
+> La partita **puo' finire** per obiettivo, ma in mappa **non esiste ancora un oggetto da attivare**: manca il consumatore, non la regola.  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-OBJECTIVE-SYSTEM -->
 
 ## Fonti normative
 

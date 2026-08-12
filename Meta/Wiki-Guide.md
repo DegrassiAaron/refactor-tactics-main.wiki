@@ -26,7 +26,14 @@ Questa cartella contiene la **documentazione orientata al giocatore** di Refacto
 
 ## Stato della Wiki
 
-La v0.1 corrente è un **vertical slice 2v2 offline contro bot** su griglia esagonale. Alcuni sistemi descritti qui sono già implementati, altri sono regole decise ma ancora in costruzione. Ogni pagina lo dichiara esplicitamente.
+La v0.1 corrente è un **vertical slice 2v2 offline contro bot** su griglia esagonale. Alcuni sistemi descritti qui sono già implementati, altri sono regole decise ma ancora in costruzione.
+
+Ogni pagina lo dichiara, **in fondo**, sotto `## Stato di sviluppo`: blocchi generati dal Feature
+Registry con id feature, gate superati e scenario di test che la dimostra. La vista complessiva è
+[[Stato delle feature|Stato-delle-feature]].
+
+Il giocatore legge dall'alto, lo sviluppatore dal fondo: è il contratto di
+[[Page-Template|Page-Template]], e vale per tutte le pagine.
 ## Manuale delle meccaniche
 
 Per consultare una regola specifica durante una partita o un playtest:

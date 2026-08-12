@@ -7,35 +7,7 @@
 > **Roster status:** Release v0.1  
 > **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Wraith** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità di Vektor.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PREDICTIVE -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-PREDICTIVE` · Release: `v0.1` · Roadmap: `E18.1, E18.2`  
-> Stato: **INTEGRATED** · Gate: `7/9`  
-> Scenario: `Spec.Predictive.WhiffOnEmptyCell`  
-> Verificato il `2026-08-10` su `800b83a`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-PREDICTIVE -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-REACTION-PREPARED -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-REACTION-PREPARED` · Release: `v0.1` · Roadmap: `E5.1, E5.2, E5.3, E5.4, E5.5`  
-> Stato: **INTEGRATED** · Gate: `7/9`  
-> Scenario: `Combat.CounterStrikesBack`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-PREPARED -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-V01-ROSTER -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CHAR-V01-ROSTER` · Release: `v0.1` · Roadmap: `E6.1, E6.2, E6.3, E6.4, E6.5, E6.6, E6.7`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
-> Scenario: `Combat.BasicAttack`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-V01-ROSTER -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ![Vektor — duellante predittivo, eliminazione e mobilità](images/roster/29_vektor-card-v0.1.png)
 
@@ -419,3 +391,37 @@ Questa pagina è **operativa per la v0.1**: numeri e semantiche competitive deri
 - I campi `—` / `TBD` sono intenzionali: indicano che la fonte non definisce quel valore.
 - La Wiki è una vista documentale; il runtime non deve usare Markdown come fonte competitiva.
 - Per la v0.1, i valori competitivi canonici restano i cataloghi versionati sotto `docs/balance/` e l'implementazione C++ verificata dai test.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PREDICTIVE -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-PREDICTIVE` · Release: `v0.1` · Roadmap: `E18.1, E18.2`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
+> Scenario: `Spec.Predictive.WhiffOnEmptyCell`  
+> Verificato il `2026-08-10` su `800b83a`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-PREDICTIVE -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-REACTION-PREPARED -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-REACTION-PREPARED` · Release: `v0.1` · Roadmap: `E5.1, E5.2, E5.3, E5.4, E5.5`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
+> Scenario: `Combat.CounterStrikesBack`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-PREPARED -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-V01-ROSTER -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CHAR-V01-ROSTER` · Release: `v0.1` · Roadmap: `E6.1, E6.2, E6.3, E6.4, E6.5, E6.6, E6.7`  
+> Stato: **INTEGRATED** · Gate: `6/8`  
+> Scenario: `Combat.BasicAttack`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-V01-ROSTER -->

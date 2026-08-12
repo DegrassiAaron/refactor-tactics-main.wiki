@@ -1,15 +1,6 @@
 # Steel
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-V02-ROSTER -->
-
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CHAR-V02-ROSTER` · Release: `v0.2` · Roadmap: `—`  
-> Stato: **DESIGNED** · Gate: `0/8`  
-> Scenario: `—`  
-> Pagina di **progetto**: nessun dato di gioco e nessuna epic aperta per questo personaggio.  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-V02-ROSTER -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ![Steel — Paragon asset base](images/paragon/steel.png)
 
@@ -354,3 +345,18 @@ Questa pagina descrive un personaggio **pianificato per la v0.2**. Meccanica, sk
 - I campi `—` / `TBD` sono intenzionali: indicano che la fonte non definisce quel valore.
 - La Wiki è una vista documentale; il runtime non deve usare Markdown come fonte competitiva.
 - Per la v0.2, questi dati devono passare da review, validator, implementazione e test prima di diventare canone runtime.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-V02-ROSTER -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CHAR-V02-ROSTER` · Release: `v0.2` · Roadmap: `—`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `—`  
+> Pagina di **progetto**: nessun dato di gioco e nessuna epic aperta per questo personaggio.  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-V02-ROSTER -->

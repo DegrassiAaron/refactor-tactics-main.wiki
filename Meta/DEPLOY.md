@@ -1,11 +1,16 @@
 # Deploy della GitHub Wiki
 
-Questo repository è l'**artefatto pubblicato**, non la sorgente. La sorgente vive nel repository
-principale, in `docs/wiki/` e `docs/characters/`.
+Questo repository è **la sorgente**, ed è anche l'artefatto che il giocatore legge: una copia sola
+(**D-076**, 2026-08-10). Prima ce n'erano due e divergevano su 37 pagine su 43, perché il deploy
+sincronizzava solo i blocchi di stato e mai il corpo.
+
+> Fino al 2026-08-10 questa pagina diceva l'opposto — «la sorgente vive in `docs/wiki/game/`,
+> `docs/wiki/meccaniche/`, `docs/wiki/fazioni/`». Quelle cartelle **non esistono più**: chi
+> seguiva l'istruzione cercava una sorgente assente, o ne ricreava una.
 
 ## Come si aggiorna
 
-Non si edita una pagina qui: si edita la sorgente e si esegue il deploy.
+**La prosa si edita qui.** Il deploy serve solo per i blocchi generati.
 
 ```bash
 python scripts/feature_registry.py deploy --wiki-root <path-del-clone>          # elenca
@@ -14,20 +19,30 @@ python scripts/feature_registry.py deploy --wiki-root <path-del-clone> --write  
 ```
 
 Il deploy trasporta i **blocchi di stato generati** (`RT_FEATURE_STATUS`) e la pagina
-`Stato-delle-feature`; la prosa si copia a mano sul file corrispondente. Una modifica fatta solo qui
-non torna a monte: rimane finché nessuno la nota.
+`Stato-delle-feature`, e non tocca nient'altro.
+
+**I blocchi vanno in fondo alla pagina**, sotto `## Stato di sviluppo` — vedi
+[[Page-Template|Page-Template]]. Il deploy lo rispetta: inserisce in cima solo un blocco che
+**manca**, mentre aggiorna sul posto quelli che esistono. Una feature appena mappata comparirà
+quindi in cima: va spostata a mano una volta, e poi resta.
 
 ## Struttura
 
-| Cartella | Contenuto | Sorgente |
-|---|---|---|
-| `Guida/` | pagine di gioco | `docs/wiki/game/` |
-| `Meccaniche/` | manuale delle meccaniche | `docs/wiki/meccaniche/` |
-| `Fazioni/` | pagine fazione | `docs/wiki/fazioni/` |
-| `Personaggi/` | schede eroe e roster Paragon | `docs/characters/` |
-| `Tecnica/` | pagine tecniche | *solo clone* |
-| `Meta/` | template, guide di redazione, manifest | *solo clone* |
-| `images/` | asset pubblicati | |
+| Cartella | Contenuto |
+|---|---|
+| `Guida/` | pagine di gioco |
+| `Meccaniche/` | manuale delle meccaniche |
+| `Fazioni/` | pagine fazione |
+| `Personaggi/` | schede eroe e roster Paragon |
+| `Tecnica/` | pagine tecniche |
+| `Meta/` | template, guide di redazione, manifest |
+| `images/` | asset pubblicati |
+
+Nel repository del gioco restano solo materiali che **non** sono pagine: gli asset in
+`docs/wiki/` (infografiche v0.1, manifest) e in `docs/characters/` i dati, i radar generati e i
+34 candidati Paragon. Questi ultimi esistono anche qui come `Personaggi/<slug>.md`: oggi il
+testo coincide e differisce solo per l'adattamento dei link, ma **nessun gate lo verifica**.
+Se ne modifichi uno, modifica l'altro.
 
 In root restano solo gli **hub**: `Home`, `_Sidebar`, `_Footer`, `Meccaniche`, `Fazioni`,
 `Personaggi`, `Stato-delle-feature`.

@@ -1,34 +1,6 @@
 # Profilo tattico
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-RATINGS-V01 -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CHAR-RADAR-RATINGS-V01` · Release: `future` · Roadmap: `—`  
-> Stato: **DONE** · Gate: `4/4`  
-> Scenario: `—`  
-> Verificato il `2026-08-12` su `78453953`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-RADAR-RATINGS-V01 -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-WIKI-CHART-GENERATOR -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-WIKI-CHART-GENERATOR` · Release: `future` · Roadmap: `—`  
-> Stato: **DONE** · Gate: `4/4`  
-> Scenario: `—`  
-> Verificato il `2026-08-12` su `78453953`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-WIKI-CHART-GENERATOR -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-MODEL -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CHAR-RADAR-MODEL` · Release: `future` · Roadmap: `—`  
-> Stato: **DONE** · Gate: `4/4`  
-> Scenario: `—`  
-> Verificato il `2026-08-12` su `78453953`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-RADAR-MODEL -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 Ogni personaggio di RefactorTactics si legge lungo **sei dimensioni**. Non sono statistiche del gioco:
 sono il vocabolario con cui confrontare due eroi senza mettere a confronto numeri che parlano lingue
@@ -140,3 +112,37 @@ e **Potenza**, e mobilità e informazione non compaiono.
 
 I tre assi che le due viste condividono — Controllo, Supporto, Durabilità — sono **lo stesso calcolo**,
 non due derivazioni parallele: sarebbe il modo per farle divergere sullo stesso eroe.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-RATINGS-V01 -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CHAR-RADAR-RATINGS-V01` · Release: `future` · Roadmap: `—`  
+> Stato: **DONE** · Gate: `4/4`  
+> Scenario: `—`  
+> Verificato il `2026-08-12` su `78453953`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-RADAR-RATINGS-V01 -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-WIKI-CHART-GENERATOR -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-WIKI-CHART-GENERATOR` · Release: `future` · Roadmap: `—`  
+> Stato: **DONE** · Gate: `4/4`  
+> Scenario: `—`  
+> Verificato il `2026-08-12` su `78453953`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-WIKI-CHART-GENERATOR -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-MODEL -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CHAR-RADAR-MODEL` · Release: `future` · Roadmap: `—`  
+> Stato: **DONE** · Gate: `4/4`  
+> Scenario: `—`  
+> Verificato il `2026-08-12` su `78453953`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-RADAR-MODEL -->

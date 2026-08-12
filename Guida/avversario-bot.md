@@ -1,54 +1,6 @@
 # L'avversario controllato dal gioco
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-FAIRNESS -->
-
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-BOT-FAIRNESS` · Release: `v0.1` · Roadmap: `E13.5`  
-> Stato: **TESTABLE** · Gate: `3/7`  
-> Scenario: `Spec.Bot.HiddenEnemyFairness`  
-> Verificato il `2026-08-12` su `f963a689`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-FAIRNESS -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-BELIEF -->
-
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-BOT-BELIEF` · Release: `future` · Roadmap: `fuori scope`  
-> Stato: **DESIGNED** · Gate: `0/8`  
-> Scenario: `Spec.Bot.BeliefDoesNotBecomeKnowledge (pianificato)`  
-> Verificato il `2026-08-11` su `eb3cc42`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-BELIEF -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-PREDICTIVE -->
-
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-BOT-PREDICTIVE` · Release: `future` · Roadmap: `fuori scope`  
-> Stato: **DESIGNED** · Gate: `0/8`  
-> Scenario: `Spec.Bot.RobustPlanSurvivesFlank (pianificato)`  
-> Verificato il `2026-08-11` su `eb3cc42`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-PREDICTIVE -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-BASE -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-BOT-BASE` · Release: `v0.1` · Roadmap: `E2.6`  
-> Stato: **RELEASE_READY** · Gate: `7/8`  
-> Scenario: `RT_Showcase_Relay_v01`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-BASE -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-TACTICAL -->
-
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-BOT-TACTICAL` · Release: `v0.2` · Roadmap: `fuori scope`  
-> Stato: **DESIGNED** · Gate: `0/8`  
-> Scenario: `Spec.Bot.TeamPlanRejectsHardConflict (pianificato)`  
-> Verificato il `2026-08-11` su `eb3cc42`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-TACTICAL -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 Nella v0.1 giochi **contro il bot**: non c'è multiplayer. Vale la pena sapere come ragiona, perché il gioco è a
 informazione incompleta e la prima domanda di ogni giocatore è sempre la stessa — *sta barando?*
@@ -117,3 +69,57 @@ strumento che usiamo per verificare che non stia barando.
 
 Vedi anche: [[Visibilità, rumore e informazione|visibilita-rumore-e-informazione]] ·
 [[Obiettivi e fine partita|obiettivi-e-fine-partita]] · [[Come si gioca|come-si-gioca]]
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-FAIRNESS -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-BOT-FAIRNESS` · Release: `v0.1` · Roadmap: `E13.5`  
+> Stato: **TESTABLE** · Gate: `3/7`  
+> Scenario: `Spec.Bot.HiddenEnemyFairness`  
+> Verificato il `2026-08-12` su `f963a689`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-FAIRNESS -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-BELIEF -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-BOT-BELIEF` · Release: `future` · Roadmap: `fuori scope`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `Spec.Bot.BeliefDoesNotBecomeKnowledge (pianificato)`  
+> Verificato il `2026-08-11` su `eb3cc42`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-BELIEF -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-PREDICTIVE -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-BOT-PREDICTIVE` · Release: `future` · Roadmap: `fuori scope`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `Spec.Bot.RobustPlanSurvivesFlank (pianificato)`  
+> Verificato il `2026-08-11` su `eb3cc42`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-PREDICTIVE -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-BASE -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-BOT-BASE` · Release: `v0.1` · Roadmap: `E2.6`  
+> Stato: **RELEASE_READY** · Gate: `7/8`  
+> Scenario: `RT_Showcase_Relay_v01`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-BASE -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-TACTICAL -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-BOT-TACTICAL` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `Spec.Bot.TeamPlanRejectsHardConflict (pianificato)`  
+> Verificato il `2026-08-11` su `eb3cc42`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-BOT-TACTICAL -->

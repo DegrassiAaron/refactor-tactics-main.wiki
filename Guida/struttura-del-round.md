@@ -2,15 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-TURN -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CORE-TURN` · Release: `v0.1` · Roadmap: `E2.2, E2.1`  
-> Stato: **RELEASE_READY** · Gate: `8/9`  
-> Scenario: `Visual.Core.PhaseOrder`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-TURN -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ## Sequenza completa
 
@@ -79,6 +71,20 @@ Il boundary non è una nuova fase e non trasforma la Resolution in un secondo Pl
 
 - **Phase boundary:** passaggio automatico fra macro-fasi; nessun input.
 - **Decision boundary:** punto previsto dalle regole in cui può essere richiesta una scelta limitata.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-TURN -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CORE-TURN` · Release: `v0.1` · Roadmap: `E2.2, E2.1`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
+> Scenario: `Visual.Core.PhaseOrder`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-TURN -->
 
 ## Fonti normative
 

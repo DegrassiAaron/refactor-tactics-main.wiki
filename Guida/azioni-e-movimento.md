@@ -2,107 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-BUDGET -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-BUDGET` · Release: `v0.2` · Roadmap: `fuori scope`  
-> Stato: **DEFERRED** · Gate: `0/9`  
-> Scenario: `—`  
-> Verificato il `—` su `—`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-BUDGET -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-MOVEMENT-COMPAT -->
-
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-MOVEMENT-COMPAT` · Release: `v0.2` · Roadmap: `fuori scope`  
-> Stato: **SPECIFIED** · Gate: `1/9`  
-> Scenario: `Spec.ActionEconomy.MoveImpairsPrecision (pianificato)`  
-> Verificato il `—` su `—`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-MOVEMENT-COMPAT -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-BASIC-ATTACK-PROFILES -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-BASIC-ATTACK-PROFILES` · Release: `v0.1` · Roadmap: `E4`  
-> Stato: **RELEASE_READY** · Gate: `7/9`  
-> Scenario: `Combat.BasicAttack`  
-> Verificato il `2026-08-09` su `8a43866`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-BASIC-ATTACK-PROFILES -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-PATHFINDING -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-MAP-PATHFINDING` · Release: `v0.1` · Roadmap: `E2.2`  
-> Stato: **RELEASE_READY** · Gate: `6/7`  
-> Scenario: `Movement.Basic`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-PATHFINDING -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-ENGINE -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-ENGINE` · Release: `v0.1` · Roadmap: `E4.1, E4.3, E4.8`  
-> Stato: **RELEASE_READY** · Gate: `8/9`  
-> Scenario: `Movement.Collision`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-ENGINE -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-GENERIC -->
-
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-GENERIC` · Release: `v0.1` · Roadmap: `E4.4, E4.6, E4.7`  
-> Stato: **IMPLEMENTING** · Gate: `3/9`  
-> Scenario: `Combat.BasicAttack`  
-> I pezzi che mancano li porta: `RT-FEAT-REACTION-OVERWATCH` · `RT-FEAT-OBJECTIVE-SYSTEM`  
-> Quattro azioni generiche su sette sono complete: `Wait`, `Move`, `BasicAttack`, `Guard`. `Brace` funziona ma come reazione; `Interact` è a catalogo **senza effetto**; `Overwatch` non esiste ancora.  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-GENERIC -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-MOVE-PROFILES -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-MOVE-PROFILES` · Release: `v0.1` · Roadmap: `E4.2, E4.5`  
-> Stato: **RELEASE_READY** · Gate: `8/9`  
-> Scenario: `Visual.Movement.Charge`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-MOVE-PROFILES -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-DASH-DISPLACEMENT -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-DASH-DISPLACEMENT` · Release: `v0.1` · Roadmap: `E2.5, E2.5`  
-> Stato: **RELEASE_READY** · Gate: `8/9`  
-> Scenario: `Visual.Combat.PushResistance`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-DASH-DISPLACEMENT -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-COOLDOWNS -->
-
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-COOLDOWNS` · Release: `v0.1` · Roadmap: `E4.4`  
-> Stato: **TESTABLE** · Gate: `6/9`  
-> Scenario: `Spec.ActionEconomy.CooldownBlocksWithSlotFree`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-COOLDOWNS -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-SUPERS -->
-
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-SUPERS` · Release: `v0.2` · Roadmap: `—`  
-> Stato: **IMPLEMENTING** · Gate: `0/9`  
-> Scenario: `—`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-SUPERS -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ![Le azioni di base disponibili a ogni eroe, con la relativa fase di risoluzione](images/wiki/core/03_azioni-universali-dash.png)
 
@@ -316,6 +216,112 @@ dipende dal personaggio: alcuni si girano liberamente, altri arrivano guardando 
 Da questo segue una cosa che vale la pena tenere a mente: **la stessa cella vale diversamente a seconda del
 lato da cui la raggiungi**, e un percorso più lungo può essere la mossa migliore perché ti fa arrivare
 guardando dalla parte giusta. Un movimento bloccato non ti regala una rotazione.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-BUDGET -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-BUDGET` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Stato: **DEFERRED** · Gate: `0/9`  
+> Scenario: `—`  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-BUDGET -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-MOVEMENT-COMPAT -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-MOVEMENT-COMPAT` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Stato: **SPECIFIED** · Gate: `1/9`  
+> Scenario: `Spec.ActionEconomy.MoveImpairsPrecision (pianificato)`  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-MOVEMENT-COMPAT -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-BASIC-ATTACK-PROFILES -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-BASIC-ATTACK-PROFILES` · Release: `v0.1` · Roadmap: `E4`  
+> Stato: **RELEASE_READY** · Gate: `7/9`  
+> Scenario: `Combat.BasicAttack`  
+> Verificato il `2026-08-09` su `8a43866`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-BASIC-ATTACK-PROFILES -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-PATHFINDING -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MAP-PATHFINDING` · Release: `v0.1` · Roadmap: `E2.2`  
+> Stato: **RELEASE_READY** · Gate: `6/7`  
+> Scenario: `Movement.Basic`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-PATHFINDING -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-ENGINE -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-ENGINE` · Release: `v0.1` · Roadmap: `E4.1, E4.3, E4.8`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
+> Scenario: `Movement.Collision`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-ENGINE -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-GENERIC -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-GENERIC` · Release: `v0.1` · Roadmap: `E4.4, E4.6, E4.7`  
+> Stato: **IMPLEMENTING** · Gate: `3/9`  
+> Scenario: `Combat.BasicAttack`  
+> I pezzi che mancano li porta: `RT-FEAT-REACTION-OVERWATCH` · `RT-FEAT-OBJECTIVE-SYSTEM`  
+> Quattro azioni generiche su sette sono complete: `Wait`, `Move`, `BasicAttack`, `Guard`. `Brace` funziona ma come reazione; `Interact` è a catalogo **senza effetto**; `Overwatch` non esiste ancora.  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-GENERIC -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-MOVE-PROFILES -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-MOVE-PROFILES` · Release: `v0.1` · Roadmap: `E4.2, E4.5`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
+> Scenario: `Visual.Movement.Charge`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-MOVE-PROFILES -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-DASH-DISPLACEMENT -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-DASH-DISPLACEMENT` · Release: `v0.1` · Roadmap: `E2.5, E2.5`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
+> Scenario: `Visual.Combat.PushResistance`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-DASH-DISPLACEMENT -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-COOLDOWNS -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-COOLDOWNS` · Release: `v0.1` · Roadmap: `E4.4`  
+> Stato: **TESTABLE** · Gate: `6/9`  
+> Scenario: `Spec.ActionEconomy.CooldownBlocksWithSlotFree`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-COOLDOWNS -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-SUPERS -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-SUPERS` · Release: `v0.2` · Roadmap: `—`  
+> Stato: **IMPLEMENTING** · Gate: `0/9`  
+> Scenario: `—`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-SUPERS -->
 
 ## Fonti normative
 

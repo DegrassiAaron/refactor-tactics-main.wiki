@@ -2,25 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-STATUS -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ENV-STATUS` · Release: `v0.1` · Roadmap: `E8.2`  
-> Stato: **INTEGRATED** · Gate: `6/9`  
-> Scenario: `Visual.Environment.FireOnEnter`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-STATUS -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-FIRE -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ENV-FIRE` · Release: `v0.1` · Roadmap: `E8.1, E8.4`  
-> Stato: **INTEGRATED** · Gate: `6/9`  
-> Scenario: `Visual.Environment.FireOnEnter`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-FIRE -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ## Entrare nel fuoco
 
@@ -71,6 +53,30 @@ In forma semplificata:
 ## Cosa deve ricordare il giocatore
 
 > Il fuoco non è soltanto danno immediato: crea un problema che può seguirti fino al Cleanup, ma l'acqua può risolverlo.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-STATUS -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ENV-STATUS` · Release: `v0.1` · Roadmap: `E8.2`  
+> Stato: **INTEGRATED** · Gate: `6/9`  
+> Scenario: `Visual.Environment.FireOnEnter`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-STATUS -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-FIRE -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ENV-FIRE` · Release: `v0.1` · Roadmap: `E8.1, E8.4`  
+> Stato: **INTEGRATED** · Gate: `6/9`  
+> Scenario: `Visual.Environment.FireOnEnter`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-FIRE -->
 
 ## Fonti normative
 

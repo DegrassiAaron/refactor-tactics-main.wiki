@@ -2,35 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-TURN -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CORE-TURN` · Release: `v0.1` · Roadmap: `E2.2, E2.1`  
-> Stato: **RELEASE_READY** · Gate: `8/9`  
-> Scenario: `Visual.Core.PhaseOrder`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-TURN -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-PLAYBACK -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CORE-PLAYBACK` · Release: `v0.1` · Roadmap: `E11.1`  
-> Stato: **INTEGRATED** · Gate: `5/7`  
-> Scenario: `Visual.Core.PhaseOrder`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-PLAYBACK -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-COMBAT-LOG -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-UI-COMBAT-LOG` · Release: `v0.1` · Roadmap: `E11.3`  
-> Stato: **RELEASE_READY** · Gate: `6/7`  
-> Scenario: `Visual.Core.PhaseOrder`  
-> Verificato il `2026-08-10` su `c634c50`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-COMBAT-LOG -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 Immagina quattro unità. Non serve conoscere tutte le abilità: l'esempio serve a capire **quando** accadono le cose.
 
@@ -75,6 +47,40 @@ Il gioco aggiorna gli effetti di fine round e passa al Planning successivo.
 - Pianificare un Move non permette di schivare automaticamente un attacco del Blast.
 - Una mobilità speciale pre-Blast può invece cambiare la situazione prima degli attacchi.
 - Il valore tattico nasce dal prevedere **la fase**, non soltanto la destinazione finale.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-TURN -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CORE-TURN` · Release: `v0.1` · Roadmap: `E2.2, E2.1`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
+> Scenario: `Visual.Core.PhaseOrder`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-TURN -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-PLAYBACK -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CORE-PLAYBACK` · Release: `v0.1` · Roadmap: `E11.1`  
+> Stato: **INTEGRATED** · Gate: `5/7`  
+> Scenario: `Visual.Core.PhaseOrder`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-PLAYBACK -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-COMBAT-LOG -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-UI-COMBAT-LOG` · Release: `v0.1` · Roadmap: `E11.3`  
+> Stato: **RELEASE_READY** · Gate: `6/7`  
+> Scenario: `Visual.Core.PhaseOrder`  
+> Verificato il `2026-08-10` su `c634c50`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-COMBAT-LOG -->
 
 ## Fonti normative
 

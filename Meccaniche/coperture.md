@@ -2,26 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-COVER -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-MAP-COVER` · Release: `v0.1` · Roadmap: `E9.1, E9.2`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
-> Scenario: `Visual.Map.LowCoverEdge`  
-> Verificato il `2026-08-09` su `3353266`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-COVER -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-DYNAMIC-COVER -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-MAP-DYNAMIC-COVER` · Release: `v0.1` · Roadmap: `E9.5`  
-> Stato: **INTEGRATED** · Gate: `7/9`  
-> Scenario: `Spec.Cover.TemporaryCoverExpires`  
-> Le coperture si **erigono, si spostano e scadono** in partita (CP 9.5). Resta da riscrivere la pagina wiki delle coperture, che descrive solo il dato di mappa.  
-> Verificato il `2026-08-09` su `b5e295a`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-DYNAMIC-COVER -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ## In breve
 
@@ -80,6 +61,31 @@ Se un attacco viene rediretto da una reazione come `Intercept`, la geometria dif
 - High Cover = **barriera vera**.
 - Girarsi non sposta una copertura.
 - Distruggere una barriera può cambiare LOS e pathfinding per le fasi successive.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-COVER -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MAP-COVER` · Release: `v0.1` · Roadmap: `E9.1, E9.2`  
+> Stato: **INTEGRATED** · Gate: `6/8`  
+> Scenario: `Visual.Map.LowCoverEdge`  
+> Verificato il `2026-08-09` su `3353266`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-COVER -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-DYNAMIC-COVER -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MAP-DYNAMIC-COVER` · Release: `v0.1` · Roadmap: `E9.5`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
+> Scenario: `Spec.Cover.TemporaryCoverExpires`  
+> Le coperture si **erigono, si spostano e scadono** in partita (CP 9.5). Resta da riscrivere la pagina wiki delle coperture, che descrive solo il dato di mappa.  
+> Verificato il `2026-08-09` su `b5e295a`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-DYNAMIC-COVER -->
 
 ## Fonti normative
 

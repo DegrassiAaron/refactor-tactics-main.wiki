@@ -2,15 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-SPECIAL-TRANSITIONS -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-MAP-SPECIAL-TRANSITIONS` · Release: `v0.1` · Roadmap: `E9.4`  
-> Stato: **INTEGRATED** · Gate: `7/9`  
-> Scenario: `Visual.Map.MultiLevel`  
-> Verificato il `2026-08-09` su `4a3fd20`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-SPECIAL-TRANSITIONS -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ## In breve
 
@@ -64,6 +56,20 @@ Questo crea una scelta interessante: una scorciatoia verticale può diventare an
 - Ponte = crea una strada che altrimenti non c'è.
 - Rompere un ponte può eliminare completamente una rotta.
 - Un ponte conduttivo collega anche il rischio elettrico tra livelli.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-SPECIAL-TRANSITIONS -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MAP-SPECIAL-TRANSITIONS` · Release: `v0.1` · Roadmap: `E9.4`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
+> Scenario: `Visual.Map.MultiLevel`  
+> Verificato il `2026-08-09` su `4a3fd20`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-SPECIAL-TRANSITIONS -->
 
 ## Fonti normative
 

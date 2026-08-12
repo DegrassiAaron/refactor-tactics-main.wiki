@@ -2,26 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-WATER -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ENV-WATER` · Release: `v0.1` · Roadmap: `E8.1, E8.4`  
-> Stato: **INTEGRATED** · Gate: `6/9`  
-> Scenario: `Visual.Environment.WetExtinguishesFire`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-WATER -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-ELECTRIC -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ENV-ELECTRIC` · Release: `v0.1` · Roadmap: `E8.3`  
-> Stato: **INTEGRATED** · Gate: `6/9`  
-> Scenario: `Visual.Combat.WaterElectric`  
-> Dal 2026-08-09 la scarica ha un **owner nel roster**: `Flux.ConductiveNode` **e'** `Action.Electrify` (D-046, nata come D-039). Prima nessun eroe la possedeva e il motore era verde ma non innescabile in partita.  
-> Verificato il `2026-08-09` su `f1f85b1`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-ELECTRIC -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ## Due meccaniche collegate ma diverse
 
@@ -82,6 +63,31 @@ dall'identità di chi l'ha applicato — è la proprietà registrata da **D-029*
 - L'elettricità segue **l'acqua collegata**, non la distanza in linea d'aria.
 - Un ponte conduttivo può trasformare una scorciatoia in un rischio.
 - Flux premia il setup Wet anche senza usare la propagazione ambientale.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-WATER -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ENV-WATER` · Release: `v0.1` · Roadmap: `E8.1, E8.4`  
+> Stato: **INTEGRATED** · Gate: `6/9`  
+> Scenario: `Visual.Environment.WetExtinguishesFire`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-WATER -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-ELECTRIC -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ENV-ELECTRIC` · Release: `v0.1` · Roadmap: `E8.3`  
+> Stato: **INTEGRATED** · Gate: `6/9`  
+> Scenario: `Visual.Combat.WaterElectric`  
+> Dal 2026-08-09 la scarica ha un **owner nel roster**: `Flux.ConductiveNode` **e'** `Action.Electrify` (D-046, nata come D-039). Prima nessun eroe la possedeva e il motore era verde ma non innescabile in partita.  
+> Verificato il `2026-08-09` su `f1f85b1`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-ELECTRIC -->
 
 ## Fonti normative
 

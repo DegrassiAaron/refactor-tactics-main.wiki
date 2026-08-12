@@ -4,6 +4,16 @@ Benvenuto nella Wiki di **RefactorTactics**.
 
 RefactorTactics è un tattico a **turni simultanei** su griglia esagonale: tutti pianificano nello stesso momento, poi la Resolution applica le azioni secondo una sequenza deterministica.
 
+**Da dove entrare:**
+
+| Se vuoi… | Vai a |
+|---|---|
+| capire in cinque minuti di cosa si tratta | [[Che cos'è RefactorTactics\|che-cose-refactortactics]] |
+| imparare a giocare un round | [[Come si gioca\|come-si-gioca]] → [[Esempio di un round\|esempio-di-round]] |
+| cercare **una regola** durante una partita | [[Indice delle meccaniche\|Meccaniche]] · [[Glossario\|glossario]] · [[FAQ\|faq]] |
+| confrontare due personaggi | [[Profilo tattico\|Profilo-tattico]] |
+| sapere **cosa esiste davvero oggi** | [[Stato delle feature\|Stato-delle-feature]] |
+
 ## Inizia qui
 
 - [[Che cos'è RefactorTactics|che-cose-refactortactics]]

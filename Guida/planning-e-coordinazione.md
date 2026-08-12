@@ -2,15 +2,7 @@
 
 > **Tipo:** guida giocatore, non normativa
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PLAN-VALIDATION -->
-
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-PLAN-VALIDATION` · Release: `v0.2` · Roadmap: `fuori scope`  
-> Stato: **DESIGNED** · Gate: `0/10`  
-> Scenario: `Spec.ActionEconomy.OverwatchReservesMovementSlot (pianificato)`  
-> Verificato il `—` su `—`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-PLAN-VALIDATION -->
+> **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 ![Planning e coordinazione di squadra: ghost path, label e ping, Ready, stato del piano](images/wiki/core/08_planning-coordinazione.png)
 
@@ -76,6 +68,20 @@ conoscenza parziale arriva con la sua epic dedicata.
 - [[Struttura del round|struttura-del-round]]
 - [[Reazioni, Overwatch e predizione|reazioni-overwatch-e-previsioni]]
 - [[Visibilità, rumore e informazione|visibilita-rumore-e-informazione]]
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PLAN-VALIDATION -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-PLAN-VALIDATION` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Stato: **DESIGNED** · Gate: `0/10`  
+> Scenario: `Spec.ActionEconomy.OverwatchReservesMovementSlot (pianificato)`  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-PLAN-VALIDATION -->
 
 ## Fonti normative
 
