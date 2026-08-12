@@ -2,11 +2,11 @@
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-MODEL -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-CHAR-RADAR-MODEL` · Release: `future` · Roadmap: `—`  
-> Stato: **SPECIFIED** · Gate: `1/4`  
+> Stato: **INTEGRATED** · Gate: `3/4`  
 > Scenario: `—`  
-> Verificato il `2026-08-11` su `f17cc0b`
+> Verificato il `2026-08-12` su `78453953`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-RADAR-MODEL -->
 
@@ -74,3 +74,34 @@ scelta. L'obiettivo è mostrare che una build **cambia la forma** — sposta il 
 stile diverso — invece di renderlo semplicemente più forte su tutta la linea.
 
 Vedi anche: [[Personaggi|Personaggi]] · [[Sinergie e combinazioni|sinergie-e-combinazioni]]
+
+## I quattro profili della v0.1
+
+| | |
+|:--:|:--:|
+| ![Profile Radar di Flux](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg) | ![Profile Radar di Riva](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg) |
+| **Flux** — Controller | **Riva** — Support |
+| ![Profile Radar di Bastion](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-profile.svg) | ![Profile Radar di Vektor](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg) |
+| **Bastion** — Guardian | **Vektor** — Striker |
+
+| Eroe | Offesa | Durabilità | Mobilità | Controllo | Supporto | Informazione |
+|---|---:|---:|---:|---:|---:|---:|
+| Flux | 5 | 7 | 7 | 2 | 1 | **7** |
+| Vektor | 4 | 7 | **9** | 4 | 1 | 6 |
+| Bastion | 3 | **8** | 6 | **9** | 2 | 5 |
+| Riva | 1 | 7 | 8 | 7 | **8** | 5 |
+
+### Da dove vengono questi numeri
+
+**Non sono scritti da nessuna parte: si calcolano.** Una rubrica legge il catalogo eroi e quello delle
+azioni, applica formule identiche per tutti e produce i rating a ogni generazione. Cambiare la salute di
+un eroe cambia il suo radar da solo, e un gate impedisce che i due si separino.
+
+Ne segue che **questi valori non si correggono a mano**: si corregge il catalogo, o la formula.
+
+> ⚠️ **Informazione misura solo quanto lontano vede.** Stealth, rilevamento e rumore non entrano ancora:
+> l'unico ingrediente per eroe è la Vista. Si arricchirà derivando il rumore dal kit — quali azioni un
+> eroe possiede e quanto rumore fanno — non ripescando fogli di calcolo.
+
+> ⚠️ **I profili descrivono il kit base**, senza varianti né equipaggiamento: il radar racconta il
+> **personaggio**, non una build. È ciò che rende due eroi confrontabili.

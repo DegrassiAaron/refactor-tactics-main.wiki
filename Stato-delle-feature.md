@@ -84,7 +84,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 |---|---|---|---|---:|---|
 | `RT-FEAT-MAP-COVER` | Copertura direzionale per bordo | E9.1, E9.2 | **INTEGRATED** | 6/8 | `Visual.Map.LowCoverEdge` · `Visual.Map.HighCoverBlocks` |
 | `RT-FEAT-MAP-DYNAMIC-COVER` | Copertura modificabile e pannello cinetico | E9.5 | **INTEGRATED** | 7/9 | `Spec.Cover.TemporaryCoverExpires` |
-| `RT-FEAT-MAP-FACING` | Facing come stato di gioco autorevole | E16.1, E16.2 | **IMPLEMENTING** | 6/10 | `Spec.Facing.DerivesFromMove` · `Spec.Facing.DashReorients` |
+| `RT-FEAT-MAP-FACING` | Facing come stato di gioco autorevole | E16.1, E16.2 | **IMPLEMENTING** | 6/10 | `Spec.Facing.RearHitOnCoverIsTraced` · `Spec.Facing.FrontHitOnCoverIsSilent` |
 | `RT-FEAT-MAP-HEXGRAPH` | FRTCellId e grafo esagonale multilivello | E2.1 | **RELEASE_READY** | 8/9 | `Visual.Map.MultiLevel` |
 | `RT-FEAT-MAP-HIGH-GROUND` | Altura senza bonus numerico alla vista | E9.1 | **INTEGRATED** | 6/8 | `Visual.Map.HighGroundNoBonus` |
 | `RT-FEAT-MAP-INTERACTIVE-EDGES` | Porte e bordi commutabili | E9.3 | **INTEGRATED** | 7/9 | `Visual.Map.ClosedDoor` |
@@ -147,7 +147,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-TOOL-BALANCE-GROUND` | Banco di prova del bilanciamento | E1.2 | **IMPLEMENTING** | 3/6 | — |
 | `RT-FEAT-TOOL-DEBUG-CONSOLE` | Comandi console rt.Debug e rt.Test | E11.4 | **IMPLEMENTING** | 3/6 | — |
 | `RT-FEAT-TOOL-MAP-EDITOR` | Editor mode della mappa esagonale | M9 | **TESTABLE** | 4/6 | — |
-| `RT-FEAT-TOOL-MAP-GEOMETRY` | Geometria architettonica quantizzata e cottura in dati di cella | M9 | **DESIGNED** | 0/7 | _pianificato_ |
+| `RT-FEAT-TOOL-MAP-GEOMETRY` | Geometria architettonica quantizzata e cottura in dati di cella | M9 | **IMPLEMENTING** | 3/7 | `Spec.Map.ConstrainedCellCostsMore` |
 | `RT-FEAT-TOOL-VALIDATION` | Validator di dati, mappe e documenti | E1.4 | **DONE** | 5/5 | — |
 
 ### UI
@@ -160,7 +160,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-UI-ICON-LANGUAGE` | HUD Icon Language | E20.1, E20.2, E20.3 | **IMPLEMENTING** | 1/7 | — |
 | `RT-FEAT-UI-PLANNING` | HUD di planning, selezione e preview | E11.1 | **RELEASE_READY** | 6/7 | `Movement.SwapRejectedByPlanning` · `Visual.Core.PhaseOrder` |
 | `RT-FEAT-UI-SCENARIO-BROWSER` | Selettore e indice degli scenari | fuori scope | **INTEGRATED** | 6/8 | `Movement.Basic` |
-| `RT-FEAT-UI-SCREEN-HUD` | Screen HUD in UMG (layer §4.1) | E11.7 | **SPECIFIED** | 1/7 | — |
+| `RT-FEAT-UI-SCREEN-HUD` | Screen HUD in UMG (layer §4.1) | E11.7 | **IMPLEMENTING** | 1/7 | — |
 | `RT-FEAT-UI-TACTICAL-CAMERA` | Camera tattica | E11.1 | **IMPLEMENTING** | 1/6 | — |
 | `RT-FEAT-UI-WARNINGS` | Avvisi di collisione, fuoco amico e risorse | E11.1, E11.2 | **IMPLEMENTING** | 3/7 | `Combat.FriendlyFire` · `Combat.SplashHitsAlliesNotSelf` |
 
@@ -229,8 +229,8 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-CHAR-RADAR-MODEL` | Modello dei radar di profilo — Profile e Balance | — | **SPECIFIED** | 1/4 | — |
-| `RT-FEAT-CHAR-RADAR-RATINGS-V01` | Rubrica — i rating derivati dal catalogo eroi | — | **SPECIFIED** | 1/4 | — |
+| `RT-FEAT-CHAR-RADAR-MODEL` | Modello dei radar di profilo — Profile e Balance | — | **INTEGRATED** | 3/4 | — |
+| `RT-FEAT-CHAR-RADAR-RATINGS-V01` | Rubrica — i rating derivati dal catalogo eroi | — | **INTEGRATED** | 3/4 | — |
 
 ### Gameplay
 
@@ -261,4 +261,4 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-BOT-BELIEF` | Belief — celle plausibili, decadimento e minaccia proiettata | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
 | `RT-FEAT-BOT-PREDICTIVE` | Scenari nemici plausibili e piano robusto | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
 | `RT-FEAT-TOOL-CONTROL-CENTER` | Project Control Center — la UI web del registry | — | **IMPLEMENTING** | 2/6 | — |
-| `RT-FEAT-WIKI-CHART-GENERATOR` | Generatore SVG deterministico dei radar | — | **SPECIFIED** | 1/6 | — |
+| `RT-FEAT-WIKI-CHART-GENERATOR` | Generatore SVG deterministico dei radar | — | **INTEGRATED** | 3/4 | — |
