@@ -6,7 +6,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ENV-STATUS` · Release: `v0.1` · Roadmap: `E8.2`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
+> Stato: **INTEGRATED** · Gate: `6/9`  
 > Scenario: `Visual.Environment.FireOnEnter`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -16,7 +16,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ENV-FIRE` · Release: `v0.1` · Roadmap: `E8.1, E8.4`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
+> Stato: **INTEGRATED** · Gate: `6/9`  
 > Scenario: `Visual.Environment.FireOnEnter`  
 > Verificato il `2026-08-08` su `2094b86`
 

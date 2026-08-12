@@ -6,7 +6,7 @@
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-CORE-DECISION-TIME-BANK` · Release: `v0.1` · Roadmap: `E14.8`  
-> Stato: **SPECIFIED** · Gate: `1/9`  
+> Stato: **SPECIFIED** · Gate: `1/10`  
 > Scenario: `Spec.TimeBank.GraceDoesNotDrain (pianificato)`  
 > Le **regole** sono decise (2026-08-09); i **valori** restano baseline di playtest. La Wiki non deve pubblicarli come definitivi finché §3.2 non li promuove.  
 > Verificato il `2026-08-09` su `75eb0f3`
@@ -17,7 +17,7 @@
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-PROFILE` · Release: `v0.1` · Roadmap: `E14.7`  
-> Stato: **IMPLEMENTING** · Gate: `1/8`  
+> Stato: **IMPLEMENTING** · Gate: `1/9`  
 > Scenario: `Visual.Combat.BraceReducesEveryHit`  
 > `Hold Ground` — la risposta base — funziona gia' in partita; i profili d'eroe che ne dichiarano altre no.  
 > Verificato il `2026-08-09` su `ea26c0f`
@@ -28,7 +28,7 @@
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-CLASH` · Release: `v0.1` · Roadmap: `E14.7`  
-> Stato: **SPECIFIED** · Gate: `1/9`  
+> Stato: **SPECIFIED** · Gate: `1/10`  
 > Scenario: `Spec.Clash.ReadBeatsStand`  
 > Decisa nella forma (D-048), **non implementata** e con la grammatica ancora in playtest.  
 > Verificato il `2026-08-09` su `ea26c0f`
@@ -39,7 +39,7 @@
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-CORE-DECISION-BOUNDARY` · Release: `v0.1` · Roadmap: `E14.1, E14.2, E14.3`  
-> Stato: **SPECIFIED** · Gate: `1/8`  
+> Stato: **SPECIFIED** · Gate: `1/9`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -49,7 +49,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-PREDICTIVE` · Release: `v0.1` · Roadmap: `E18.1, E18.2`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
 > Scenario: `Spec.Predictive.WhiffOnEmptyCell`  
 > Verificato il `2026-08-10` su `800b83a`
 
@@ -59,7 +59,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-PREPARED` · Release: `v0.1` · Roadmap: `E5.1, E5.2, E5.3, E5.4, E5.5`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
 > Scenario: `Combat.CounterStrikesBack`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -69,7 +69,7 @@
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-OPPORTUNITY` · Release: `v0.1` · Roadmap: `E14.3`  
-> Stato: **IMPLEMENTING** · Gate: `3/9`  
+> Stato: **IMPLEMENTING** · Gate: `3/10`  
 > Scenario: `—`  
 > Verificato il `2026-08-10` su `822ed35`
 
@@ -79,7 +79,7 @@
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-FAST` · Release: `v0.1` · Roadmap: `E14.5, E14.6`  
-> Stato: **SPECIFIED** · Gate: `1/9`  
+> Stato: **SPECIFIED** · Gate: `1/10`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -89,7 +89,7 @@
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-OVERWATCH` · Release: `v0.1` · Roadmap: `E14.4`  
-> Stato: **IMPLEMENTING** · Gate: `2/9`  
+> Stato: **IMPLEMENTING** · Gate: `2/10`  
 > Scenario: `Spec.Overwatch.HoldThenFire`  
 > Le reazioni **preparate** esistono e funzionano in partita; l'**Overwatch interattivo** di questa pagina non e' ancora deciso in una finestra live.  
 > Verificato il `2026-08-10` su `c6b56b9`
@@ -100,7 +100,7 @@
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-FAST-ACTION` · Release: `v0.1` · Roadmap: `E14.6`  
-> Stato: **DESIGNED** · Gate: `0/9`  
+> Stato: **DESIGNED** · Gate: `0/10`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 

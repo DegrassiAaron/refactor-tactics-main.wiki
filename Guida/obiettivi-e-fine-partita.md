@@ -6,7 +6,7 @@
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-OBJECTIVE-SYSTEM` · Release: `v0.1` · Roadmap: `E10.1, E10.2`  
-> Stato: **IMPLEMENTING** · Gate: `2/8`  
+> Stato: **IMPLEMENTING** · Gate: `2/9`  
 > Scenario: `Spec.Objective.PointSurvivesKO`  
 > La partita **puo' finire** per obiettivo, ma in mappa **non esiste ancora un oggetto da attivare**: manca il consumatore, non la regola.  
 > Verificato il `2026-08-08` su `2094b86`
@@ -17,7 +17,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-MATCH-END-CONDITIONS` · Release: `v0.1` · Roadmap: `E10.3`  
-> Stato: **RELEASE_READY** · Gate: `7/8`  
+> Stato: **RELEASE_READY** · Gate: `7/9`  
 > Scenario: `Visual.Combat.Defeat`  
 > Verificato il `2026-08-08` su `2094b86`
 

@@ -6,7 +6,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-MAP-HEXGRAPH` · Release: `v0.1` · Roadmap: `E2.1`  
-> Stato: **RELEASE_READY** · Gate: `7/8`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
 > Scenario: `Visual.Map.MultiLevel`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -26,7 +26,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ENV-TERRAIN` · Release: `v0.1` · Roadmap: `E8.1`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
+> Stato: **INTEGRATED** · Gate: `6/9`  
 > Scenario: `Visual.Movement.RoughRefusesCharge`  
 > Gli otto terreni sono implementati e testati; strutture e interazioni continuano a essere estese.  
 > Verificato il `2026-08-08` su `2094b86`
@@ -37,7 +37,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ENV-STEAM` · Release: `v0.1` · Roadmap: `E8.1`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
+> Stato: **INTEGRATED** · Gate: `6/9`  
 > Scenario: `Visual.Combat.SmokeCapsTargeting`  
 > Verificato il `2026-08-09` su `4c50c07`
 
@@ -47,7 +47,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ENV-ICE` · Release: `v0.1` · Roadmap: `E8.1`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
+> Stato: **INTEGRATED** · Gate: `6/9`  
 > Scenario: `Visual.Environment.IceSlide`  
 > Verificato il `2026-08-08` su `2094b86`
 

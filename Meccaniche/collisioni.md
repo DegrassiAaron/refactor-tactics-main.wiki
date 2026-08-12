@@ -6,7 +6,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-ENGINE` · Release: `v0.1` · Roadmap: `E4.1, E4.3, E4.8`  
-> Stato: **RELEASE_READY** · Gate: `7/8`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
 > Scenario: `Movement.Collision`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -16,7 +16,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-DASH-DISPLACEMENT` · Release: `v0.1` · Roadmap: `E2.5, E2.5`  
-> Stato: **RELEASE_READY** · Gate: `7/8`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
 > Scenario: `Visual.Combat.PushResistance`  
 > Verificato il `2026-08-08` su `2094b86`
 

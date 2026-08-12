@@ -6,7 +6,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-CORE-TURN` · Release: `v0.1` · Roadmap: `E2.2, E2.1`  
-> Stato: **RELEASE_READY** · Gate: `7/8`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
 > Scenario: `Visual.Core.PhaseOrder`  
 > Verificato il `2026-08-08` su `2094b86`
 

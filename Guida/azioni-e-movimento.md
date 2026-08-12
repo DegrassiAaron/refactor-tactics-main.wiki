@@ -6,7 +6,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-BASIC-ATTACK-PROFILES` · Release: `v0.1` · Roadmap: `E4`  
-> Stato: **RELEASE_READY** · Gate: `7/8`  
+> Stato: **RELEASE_READY** · Gate: `7/9`  
 > Scenario: `Combat.BasicAttack`  
 > Verificato il `2026-08-09` su `8a43866`
 
@@ -26,7 +26,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-ENGINE` · Release: `v0.1` · Roadmap: `E4.1, E4.3, E4.8`  
-> Stato: **RELEASE_READY** · Gate: `7/8`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
 > Scenario: `Movement.Collision`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -36,7 +36,7 @@
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-GENERIC` · Release: `v0.1` · Roadmap: `E4.4, E4.6, E4.7`  
-> Stato: **IMPLEMENTING** · Gate: `3/8`  
+> Stato: **IMPLEMENTING** · Gate: `3/9`  
 > Scenario: `Combat.BasicAttack`  
 > I pezzi che mancano li porta: `RT-FEAT-REACTION-OVERWATCH` · `RT-FEAT-OBJECTIVE-SYSTEM`  
 > Quattro azioni generiche su sette sono complete: `Wait`, `Move`, `BasicAttack`, `Guard`. `Brace` funziona ma come reazione; `Interact` è a catalogo **senza effetto**; `Overwatch` non esiste ancora.  
@@ -48,7 +48,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-MOVE-PROFILES` · Release: `v0.1` · Roadmap: `E4.2, E4.5`  
-> Stato: **RELEASE_READY** · Gate: `7/8`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
 > Scenario: `Visual.Movement.Charge`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -58,7 +58,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-DASH-DISPLACEMENT` · Release: `v0.1` · Roadmap: `E2.5, E2.5`  
-> Stato: **RELEASE_READY** · Gate: `7/8`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
 > Scenario: `Visual.Combat.PushResistance`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -68,7 +68,7 @@
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-COOLDOWNS` · Release: `v0.1` · Roadmap: `E4.4`  
-> Stato: **TESTABLE** · Gate: `5/8`  
+> Stato: **TESTABLE** · Gate: `5/9`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 
@@ -78,7 +78,7 @@
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-SUPERS` · Release: `v0.2` · Roadmap: `—`  
-> Stato: **IMPLEMENTING** · Gate: `0/8`  
+> Stato: **IMPLEMENTING** · Gate: `0/9`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 

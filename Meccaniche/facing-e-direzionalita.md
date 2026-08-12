@@ -6,7 +6,7 @@
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-MAP-FACING` · Release: `v0.1` · Roadmap: `E16.1, E16.2`  
-> Stato: **IMPLEMENTING** · Gate: `5/9`  
+> Stato: **IMPLEMENTING** · Gate: `6/10`  
 > Scenario: `Spec.Facing.DerivesFromMove`  
 > I pezzi che mancano li porta: `RT-FEAT-UI-PLANNING`  
 > Decisione accettata (ADR-0005) ma **non implementata**: quello che leggi qui descrive come funzionera', non come funziona oggi.  
