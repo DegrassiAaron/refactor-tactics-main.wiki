@@ -4,7 +4,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-CHAR-RADAR-RATINGS-V01` · Release: `future` · Roadmap: `—`  
-> Stato: **INTEGRATED** · Gate: `3/4`  
+> Stato: **DONE** · Gate: `4/4`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `78453953`
 
@@ -14,7 +14,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-WIKI-CHART-GENERATOR` · Release: `future` · Roadmap: `—`  
-> Stato: **INTEGRATED** · Gate: `3/4`  
+> Stato: **DONE** · Gate: `4/4`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `78453953`
 
@@ -24,7 +24,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-CHAR-RADAR-MODEL` · Release: `future` · Roadmap: `—`  
-> Stato: **INTEGRATED** · Gate: `3/4`  
+> Stato: **DONE** · Gate: `4/4`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `78453953`
 
