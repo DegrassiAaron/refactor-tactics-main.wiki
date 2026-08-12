@@ -71,8 +71,17 @@ Quando il bot sembra «indovinare» dove sei, di solito ha fatto una di queste c
 ## Come decide
 
 Il bot valuta le opzioni legali che ha e assegna a ciascuna un punteggio: quanto avvicina a un obiettivo,
-quanta copertura offre la cella d'arrivo, quanto espone a una minaccia nota, se un bersaglio è eliminabile
-adesso. Poi sceglie il punteggio più alto.
+quanto espone a una minaccia nota, se un bersaglio è eliminabile adesso. Poi sceglie il punteggio più alto.
+
+Dal 12 agosto guarda anche **da che parte si guarda**, e la conseguenza si vede al tavolo: se gli offri il
+fianco o le spalle, la tua copertura non ti protegge da lì — e lui lo sa, quindi preferisce colpirti da quel
+lato. Vale in tutte e due le direzioni: evita anche di raggiungere una cella coperta *arrivandoci* di spalle,
+perché la copertura che quella cella gli offrirebbe la butterebbe via voltandosi.
+
+Una cosa che non fa, e conviene saperla: non prevede che tu ti giri. Legge l'orientamento come è all'inizio
+del turno, lo stesso che vedi tu. Se attacchi qualcuno ti volti verso di lui, e il fianco che il bot aveva
+puntato può non esserci più quando il colpo parte. Il vantaggio gli resta soprattutto quando sei impegnato
+con un altro.
 
 Non simula la partita in avanti e non costruisce un modello di te come giocatore. Fa una valutazione della
 situazione presente, con criteri dichiarati.
