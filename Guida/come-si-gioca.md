@@ -106,6 +106,39 @@ Una partita può terminare per:
 - condizione dell'obiettivo;
 - raggiungimento del `RoundLimit` previsto dal formato/scenario.
 
+## Cosa vedi a schermo
+
+L'interfaccia è divisa in due strati, e la divisione conta perché rispondono a domande diverse.
+
+**Sopra la mappa** — ancorato alle unità e alle celle: la barra di salute, scudo ed energia sopra ogni unità
+viva, il percorso che stai tracciando, la traiettoria del Dash, l'area colpita da un attacco, l'avviso
+quando un **alleato** finisce dentro quell'area, e l'intento dichiarato dei tuoi compagni. Risponde a
+«cosa succede *lì*».
+
+**Ai bordi dello schermo** — il round corrente sul limite del formato, la fase, il timer di Planning e, in
+Resolution, quale fase si sta riproducendo. Risponde a «a che punto siamo».
+
+Il **centro resta libero**: la mappa è la vista principale e nessun pannello la copre.
+
+### Quello che manca
+
+Oggi non c'è un pannello che riassuma il **piano dell'unità selezionata** nei suoi tre slot — movimento,
+azione principale, reazione — e non c'è un elenco laterale della squadra: la salute si legge solo dalla
+barra sopra ciascuna unità.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-SCREEN-HUD -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-UI-SCREEN-HUD` · Release: `v0.1` · Roadmap: `E11.7`  
+> Stato: **SPECIFIED** · Gate: `1/6`  
+> Scenario: `—`  
+> Verificato il `2026-08-12` su `9bb782d`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-SCREEN-HUD -->
+
+> Il blocco qui sopra riguarda **solo** questo paragrafo: lo Screen HUD è CP 11.7, la terna degli slot è
+> CP 11.1. Tutto ciò che è descritto sopra il paragrafo **esiste già**.
+
 ## La regola mentale più importante
 
 Non chiederti soltanto:
