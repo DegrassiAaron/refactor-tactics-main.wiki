@@ -2,7 +2,7 @@
 
 > `GENERATO` · Vista del **Feature Registry** (`docs/roadmap/feature-registry.yaml` nel repository del gioco).
 > Non modificare a mano: si rigenera con `python scripts/feature_registry.py wiki`.
-> Feature tracciate: **98** · Ultimo audit completo: **2026-08-08** su `2094b86`.
+> Feature tracciate: **101** · Ultimo audit completo: **2026-08-08** su `2094b86`.
 
 Questa pagina dice **cosa esiste davvero**. Una meccanica descritta altrove nella Wiki e
 marcata qui come `SPECIFIED` o `DESIGNED` e' progettata, non giocabile: la Wiki racconta
@@ -31,7 +31,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-ACTION-BASIC-ATTACK-PROFILES` | Profili di attacco base per eroe | E4 | **RELEASE_READY** | 7/9 | `Combat.BasicAttack` · `Combat.BastionImpactShotSlows` |
-| `RT-FEAT-ACTION-COOLDOWNS` | Cooldown ed economia delle risorse | E4.4 | **TESTABLE** | 5/9 | — |
+| `RT-FEAT-ACTION-COOLDOWNS` | Cooldown ed economia delle risorse | E4.4 | **TESTABLE** | 5/9 | _pianificato_ |
 | `RT-FEAT-ACTION-DASH-DISPLACEMENT` | Dash e spostamento forzato | E2.5, E2.5 | **RELEASE_READY** | 8/9 | `Visual.Combat.PushResistance` |
 | `RT-FEAT-ACTION-ENGINE` | Motore delle azioni a priorità intera | E4.1, E4.3, E4.8 | **RELEASE_READY** | 8/9 | `Movement.Collision` · `Movement.SwapRejectedByPlanning` |
 | `RT-FEAT-ACTION-EQUIPMENT` | Equipaggiamento e loadout | E7.1, E7.2, E7.3, E7.4, E7.5 | **IMPLEMENTING** | 1/8 | `Spec.Reaction.AnchorCancelsPush` |
@@ -168,6 +168,9 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
+| `RT-FEAT-ACTION-BUDGET` | Capacita' d'azione del turno: slot o budget numerico | fuori scope | **BLOCKED** | 0/9 | — |
+| `RT-FEAT-ACTION-MOVEMENT-COMPAT` | Compatibilita' abilita' <-> movimento: normale, ridotta, potenziata, bloccata | fuori scope | **BLOCKED** | 0/9 | _pianificato_ |
+| `RT-FEAT-ACTION-PLAN-VALIDATION` | Validazione del piano in Planning, con reason code deterministico | fuori scope | **DESIGNED** | 0/10 | _pianificato_ |
 | `RT-FEAT-ACTION-SUPERS` | Ultimate e azioni ad alto impegno | — | **IMPLEMENTING** | 0/9 | — |
 | `RT-FEAT-STATUS-FRAMEWORK` | Framework degli status — categorie, severity e primitive | fuori scope | **DESIGNED** | 0/9 | — |
 

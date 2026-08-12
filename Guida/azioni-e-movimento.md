@@ -89,7 +89,7 @@
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-COOLDOWNS` · Release: `v0.1` · Roadmap: `E4.4`  
 > Stato: **TESTABLE** · Gate: `5/9`  
-> Scenario: `—`  
+> Scenario: `Spec.ActionEconomy.CooldownBlocksWithSlotFree (pianificato)`  
 > Verificato il `2026-08-08` su `2094b86`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-COOLDOWNS -->
