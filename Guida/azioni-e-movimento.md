@@ -6,7 +6,7 @@
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ACTION-BUDGET` · Release: `v0.2` · Roadmap: `fuori scope`  
-> Stato: **BLOCKED** · Gate: `0/9`  
+> Stato: **DEFERRED** · Gate: `0/9`  
 > Scenario: `—`  
 > Verificato il `—` su `—`
 
@@ -199,7 +199,7 @@ Quello che scegli davvero è **quando** ti muovi:
 Nessuna delle due domina l'altra. Ed è il motivo per cui uno scatto **non** ti toglie l'azione: ti toglie il
 movimento.
 
-Accanto a questo ci sono tre limiti che rispondono a domande diverse, e non si convertono l'uno nell'altro:
+Sono **quattro** limiti che rispondono a domande diverse, e non si convertono l'uno nell'altro:
 
 | Limite | Domanda |
 |---|---|
@@ -210,6 +210,28 @@ Accanto a questo ci sono tre limiti che rispondono a domande diverse, e non si c
 
 Se un'azione ti è vietata, il gioco deve dirti **quale** dei quattro te la sta vietando: «slot occupato» e
 «non ancora ricaricata» portano a due mosse diverse.
+
+## Perché un'azione forte non è sempre la scelta giusta
+
+Gli slot non hanno una grandezza: **due azioni leggere non valgono una pesante**, e non c'è modo di
+comprarne una grossa spendendo di più. Il che lascia una domanda ovvia — se attacco pesante e attacco di
+precisione occupano lo stesso posto, perché non scegliere sempre il pesante?
+
+Perché **un'azione forte porta uno svantaggio dichiarato**. Non è nascosto e non è casuale: è scritto
+sull'azione, e lo vedi prima di sceglierla.
+
+| Se scegli | Guadagni | Paghi |
+|---|---|---|
+| attacco pesante invece che di precisione | più danno | resta a ricaricarsi più a lungo |
+| **Sprint** invece di **Move** | più distanza | resti esposto, e rinunci alla reazione |
+| **Brace** | tieni da ogni lato, a ogni colpo | ti pianti: quel turno non ti muovi |
+| **Charge** | arrivi addosso al bersaglio | è il tuo attacco, non il tuo movimento |
+
+Sono quattro modi di pagare, e valgono per tutto il gioco: **aspettare**, **subire uno stato**, **rinunciare
+alla reazione**, **occupare un posto diverso da quello che ti aspetteresti**.
+
+Il modo pratico di leggerlo: quando due azioni sembrano fare la stessa cosa e una è chiaramente migliore,
+**guarda cosa ti costa** — la differenza è lì, non nel danno.
 
 ## Move ha profili
 

@@ -2,7 +2,7 @@
 
 > `GENERATO` · Vista del **Feature Registry** (`docs/roadmap/feature-registry.yaml` nel repository del gioco).
 > Non modificare a mano: si rigenera con `python scripts/feature_registry.py wiki`.
-> Feature tracciate: **102** · Ultimo audit completo: **2026-08-08** su `2094b86`.
+> Feature tracciate: **103** · Ultimo audit completo: **2026-08-08** su `2094b86`.
 
 Questa pagina dice **cosa esiste davvero**. Una meccanica descritta altrove nella Wiki e
 marcata qui come `SPECIFIED` o `DESIGNED` e' progettata, non giocabile: la Wiki racconta
@@ -147,6 +147,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-TOOL-BALANCE-GROUND` | Banco di prova del bilanciamento | E1.2 | **IMPLEMENTING** | 3/6 | — |
 | `RT-FEAT-TOOL-DEBUG-CONSOLE` | Comandi console rt.Debug e rt.Test | E11.4 | **IMPLEMENTING** | 3/6 | — |
 | `RT-FEAT-TOOL-MAP-EDITOR` | Editor mode della mappa esagonale | M9 | **TESTABLE** | 4/6 | — |
+| `RT-FEAT-TOOL-MAP-GEOMETRY` | Geometria architettonica quantizzata e cottura in dati di cella | M9 | **DESIGNED** | 0/7 | — |
 | `RT-FEAT-TOOL-VALIDATION` | Validator di dati, mappe e documenti | E1.4 | **DONE** | 5/5 | — |
 
 ### UI
@@ -169,7 +170,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-ACTION-BUDGET` | Capacita' d'azione del turno: slot o budget numerico | fuori scope | **BLOCKED** | 0/9 | — |
+| `RT-FEAT-ACTION-BUDGET` | Capacita' d'azione del turno: slot o budget numerico | fuori scope | **DEFERRED** | 0/9 | — |
 | `RT-FEAT-ACTION-MOVEMENT-COMPAT` | Compatibilita' abilita' <-> movimento: normale, ridotta, potenziata, bloccata | fuori scope | **BLOCKED** | 0/9 | _pianificato_ |
 | `RT-FEAT-ACTION-PLAN-VALIDATION` | Validazione del piano in Planning, con reason code deterministico | fuori scope | **DESIGNED** | 0/10 | _pianificato_ |
 | `RT-FEAT-ACTION-SUPERS` | Ultimate e azioni ad alto impegno | — | **IMPLEMENTING** | 0/9 | — |
