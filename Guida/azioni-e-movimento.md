@@ -211,6 +211,18 @@ Sono **quattro** limiti che rispondono a domande diverse, e non si convertono l'
 Se un'azione ti è vietata, il gioco deve dirti **quale** dei quattro te la sta vietando: «slot occupato» e
 «non ancora ricaricata» portano a due mosse diverse.
 
+> 🔜 **In arrivo nella v0.2 — i limiti diventeranno cinque.** Oggi i punti movimento rispondono da soli a
+> *«fin dove arrivo?»*, e per questo il terreno accidentato e la distanza si mangiano lo stesso numero.
+> [D-117](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/decisions/RT_PDR_00_Decision_Log.md)
+> li separa: i **passi** diranno quanto lontano si arriva, i **punti movimento** quanta asperità si assorbe —
+> il terreno normale non ne costerà nessuno, il difficile e le rampe sì.
+>
+> Serve a rendere possibile una cosa che oggi non si può dire: che qualcosa ti renda **indifferente al
+> terreno rotto** senza renderti più veloce. E il rovescio: che un'azione impegnativa ti faccia **pagare il
+> terreno** che prima attraversavi gratis, invece di toglierti strada.
+>
+> Non è ancora nel gioco: i numeri sono provvisori e il loro banco di prova è il playtest.
+
 ## Perché un'azione forte non è sempre la scelta giusta
 
 Gli slot non hanno una grandezza: **due azioni leggere non valgono una pesante**, e non c'è modo di
