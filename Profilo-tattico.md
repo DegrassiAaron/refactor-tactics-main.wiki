@@ -1,5 +1,25 @@
 # Profilo tattico
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-RATINGS-V01 -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CHAR-RADAR-RATINGS-V01` · Release: `future` · Roadmap: `—`  
+> Stato: **INTEGRATED** · Gate: `3/4`  
+> Scenario: `—`  
+> Verificato il `2026-08-12` su `78453953`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-RADAR-RATINGS-V01 -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-WIKI-CHART-GENERATOR -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-WIKI-CHART-GENERATOR` · Release: `future` · Roadmap: `—`  
+> Stato: **INTEGRATED** · Gate: `3/4`  
+> Scenario: `—`  
+> Verificato il `2026-08-12` su `78453953`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-WIKI-CHART-GENERATOR -->
+
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-MODEL -->
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
@@ -105,3 +125,18 @@ Ne segue che **questi valori non si correggono a mano**: si corregge il catalogo
 
 > ⚠️ **I profili descrivono il kit base**, senza varianti né equipaggiamento: il radar racconta il
 > **personaggio**, non una build. È ciò che rende due eroi confrontabili.
+
+## La vista di bilanciamento
+
+Cinque assi invece di sei, rivolti al tuning e non alla lettura: `offense` si scompone in **Precisione**
+e **Potenza**, e mobilità e informazione non compaiono.
+
+| | |
+|:--:|:--:|
+| ![Balance Radar di Flux](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-balance.svg) | ![Balance Radar di Riva](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-balance.svg) |
+| **Flux** | **Riva** |
+| ![Balance Radar di Bastion](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-balance.svg) | ![Balance Radar di Vektor](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-balance.svg) |
+| **Bastion** | **Vektor** |
+
+I tre assi che le due viste condividono — Controllo, Supporto, Durabilità — sono **lo stesso calcolo**,
+non due derivazioni parallele: sarebbe il modo per farle divergere sullo stesso eroe.
