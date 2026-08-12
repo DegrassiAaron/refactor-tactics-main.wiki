@@ -71,7 +71,7 @@
 > Feature: `RT-FEAT-REACTION-OPPORTUNITY` · Release: `v0.1` · Roadmap: `E14.3`  
 > Stato: **IMPLEMENTING** · Gate: `3/10`  
 > Scenario: `—`  
-> Verificato il `2026-08-10` su `822ed35`
+> Verificato il `2026-08-12` su `5cc2d6de`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-OPPORTUNITY -->
 

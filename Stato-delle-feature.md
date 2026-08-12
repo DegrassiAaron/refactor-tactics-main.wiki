@@ -31,7 +31,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-ACTION-BASIC-ATTACK-PROFILES` | Profili di attacco base per eroe | E4 | **RELEASE_READY** | 7/9 | `Combat.BasicAttack` · `Combat.BastionImpactShotSlows` |
-| `RT-FEAT-ACTION-COOLDOWNS` | Cooldown ed economia delle risorse | E4.4 | **TESTABLE** | 5/9 | _pianificato_ |
+| `RT-FEAT-ACTION-COOLDOWNS` | Cooldown ed economia delle risorse | E4.4 | **TESTABLE** | 6/9 | `Spec.ActionEconomy.CooldownBlocksWithSlotFree` |
 | `RT-FEAT-ACTION-DASH-DISPLACEMENT` | Dash e spostamento forzato | E2.5, E2.5 | **RELEASE_READY** | 8/9 | `Visual.Combat.PushResistance` |
 | `RT-FEAT-ACTION-ENGINE` | Motore delle azioni a priorità intera | E4.1, E4.3, E4.8 | **RELEASE_READY** | 8/9 | `Movement.Collision` · `Movement.SwapRejectedByPlanning` |
 | `RT-FEAT-ACTION-EQUIPMENT` | Equipaggiamento e loadout | E7.1, E7.2, E7.3, E7.4, E7.5 | **IMPLEMENTING** | 1/8 | `Spec.Reaction.AnchorCancelsPush` |
