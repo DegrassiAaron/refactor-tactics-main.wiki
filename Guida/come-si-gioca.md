@@ -4,6 +4,16 @@
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-POINTER-INTERACTION -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-UI-POINTER-INTERACTION` · Release: `v0.1` · Roadmap: `E11.8`  
+> Stato: **SPECIFIED** · Gate: `1/8`  
+> Scenario: `Visual.UI.SelectMoveCancel (pianificato)`  
+> Verificato il `2026-08-12` su `ee0da4b3`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-POINTER-INTERACTION -->
+
 ## Una partita in una frase
 
 Pianifica contemporaneamente agli avversari, conferma il piano, osserva la Resolution e usa ciò che hai imparato per preparare il round successivo.
