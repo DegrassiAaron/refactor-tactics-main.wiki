@@ -1,66 +1,68 @@
-# RefactorTactics Wiki
+# RefactorTactics
 
-Benvenuto nella Wiki di **RefactorTactics**.
+> **Pianifica. Prevedi. Guarda i piani collidere.**
 
-RefactorTactics è un tattico a **turni simultanei** su griglia esagonale: tutti pianificano nello stesso momento, poi la Resolution applica le azioni secondo una sequenza deterministica.
+Un gioco tattico a turni simultanei in cui entrambe le squadre decidono **nello stesso momento**, e
+il campo di battaglia risolve tutto insieme. Non aspetti il tuo turno: lo giochi contemporaneamente
+all'avversario, senza sapere cosa ha scelto.
 
-**Da dove entrare:**
+---
 
-| Se vuoi… | Vai a |
+## Come funziona, in tre mosse
+
+### 🎯 Pianifica
+Decidi dove muoverti, cosa fare, chi colpire e da che parte guardare. Il tempo di pensare ce l'hai:
+finché non confermi, puoi cambiare idea.
+
+### 🔮 Prevedi
+L'avversario sta pianificando adesso, e tu non vedi il suo piano. Vedi dov'era, cosa può raggiungere,
+cosa ha senso che faccia. Il resto lo indovini — o lo sbagli.
+
+### ⚔️ Risolvi
+I piani partono insieme. Movimenti, attacchi, reazioni e ambiente si incontrano in un ordine che vale
+per tutti, e il risultato è quello che hai costruito con la scelta di prima.
+
+---
+
+## Comincia da qui
+
+| | |
 |---|---|
-| capire in cinque minuti di cosa si tratta | [[Che cos'è RefactorTactics\|che-cose-refactortactics]] |
-| imparare a giocare un round | [[Come si gioca\|come-si-gioca]] → [[Esempio di un round\|esempio-di-round]] |
-| cercare **una regola** durante una partita | [[Indice delle meccaniche\|Meccaniche]] · [[Glossario\|glossario]] · [[FAQ\|faq]] |
-| confrontare due personaggi | [[Profilo tattico\|Profilo-tattico]] |
-| sapere **cosa esiste davvero oggi** | [[Stato delle feature\|Stato-delle-feature]] |
+| **[[La tua prima partita\|la-tua-prima-partita]]** | Otto passi dall'apertura alla fine del primo round |
+| **[[Come si gioca\|come-si-gioca]]** | Le regole che servono per giocare, senza il resto |
+| **[[Il turno simultaneo\|il-turno-simultaneo]]** | Perché l'ordine delle fasi cambia ogni tua decisione |
+| **[[Che cos'è RefactorTactics\|che-cose-refactortactics]]** | Di che gioco si tratta, in cinque minuti |
 
-## Inizia qui
+---
 
-- [[Che cos'è RefactorTactics|che-cose-refactortactics]]
-- [[Come si gioca|come-si-gioca]]
-- [[Regole fondamentali|regole-fondamentali]]
-- [[Struttura del round|struttura-del-round]]
-- [[Esempio di un round|esempio-di-round]]
+## Il manuale
 
-## Manuale
+**Combattere** · [[Azioni e movimento|azioni-e-movimento]] ·
+[[Combattimento e targeting|combattimento-e-targeting]] ·
+[[Reazioni, Overwatch e predizione|reazioni-overwatch-e-previsioni]] ·
+[[Facing e direzionalità|facing-e-direzionalita]]
 
-- [[Meccaniche|Meccaniche]]
-- [[Sinergie e combinazioni|sinergie-e-combinazioni]]
-- [[Azioni e movimento|azioni-e-movimento]]
-- [[Combattimento e targeting|combattimento-e-targeting]]
-- [[Mappa, terreni e ambiente|mappa-terreni-e-ambiente]]
-- [[Reazioni, Overwatch e predizione|reazioni-overwatch-e-previsioni]]
-- [[Planning e coordinazione|planning-e-coordinazione]]
-- [[Visibilità, rumore e informazione|visibilita-rumore-e-informazione]]
-- [[Obiettivi e fine partita|obiettivi-e-fine-partita]]
-- [[L'avversario controllato dal gioco|avversario-bot]]
-- [[FAQ|faq]]
-- [[Glossario|glossario]]
+**Il campo** · [[Indice delle meccaniche|Meccaniche]] · [[Griglia e geometria|griglia-e-geometria]] ·
+[[Coperture|coperture]] · [[Mappa, terreni e ambiente|mappa-terreni-e-ambiente]] ·
+[[Acqua ed elettricità|acqua-e-elettricita]]
 
-## Sotto il cofano
+**Sapere e non sapere** · [[Visibilità, rumore e informazione|visibilita-rumore-e-informazione]] ·
+[[Planning e coordinazione|planning-e-coordinazione]]
 
-- [[TurnLog e determinismo|turnlog-e-determinismo]]
+**Partite** · [[Obiettivi e fine partita|obiettivi-e-fine-partita]] ·
+[[L'avversario controllato dal gioco|avversario-bot]] · [[Esempio di un round|esempio-di-round]]
 
-## Fazioni
+**Chi porti in campo** · [[Personaggi|Personaggi]] · [[Fazioni|Fazioni]] ·
+[[Sinergie e combinazioni|sinergie-e-combinazioni]] · [[Profilo tattico|Profilo-tattico]]
 
-- [[Fazioni|Fazioni]]
-- [[Conflux|conflux]] · [[Constrine|constrine]] · [[Sentinel Directorate|sentinel-directorate]] · [[Resonance|resonance]]
+**Cercare una cosa** · [[Glossario|glossario]] · [[FAQ|faq]]
 
-## Personaggi
+---
 
-- [[Indice personaggi|Personaggi]]
-- [[Asset hero Paragon|paragon]]
+## 🛠️ Developer Zone
 
-### v0.1
-- [[Gadget|flux]]
-- [[Phase|riva]]
-- [[Riktor|bastion]]
-- [[Wraith|vektor]]
+Architettura, simulazione deterministica, replay, stato di sviluppo e decisioni tecniche:
+[[Sotto il cofano|turnlog-e-determinismo]] · [[Stato del progetto|Stato-del-progetto]] ·
+[[Stato delle feature|Stato-delle-feature]] · [[Percorso di release|Percorso-di-release]]
 
-### v0.2
-- [[Steel|steel]]
-- [[Aurora|aurora]]
-- [[Murdock|murdock]]
-- [[Kwang|kwang]]
-
-> **Nota:** questa Wiki è documentazione orientata al giocatore. In caso di conflitto, la documentazione normativa resta nella repository principale (`docs/product`, `docs/decisions`, `docs/gameplay`, `docs/balance`, roadmap e codice).
+*RefactorTactics è in sviluppo. Le pagine dichiarano cosa è **giocabile** e cosa non lo è ancora.*
