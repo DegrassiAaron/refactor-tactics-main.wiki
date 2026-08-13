@@ -1,54 +1,56 @@
-## RefactorTactics
+## 🎮 Inizia a giocare
 * [[Home]]
+* [[La tua prima partita|la-tua-prima-partita]]
 * [[Come si gioca|come-si-gioca]]
-* [[Regole fondamentali|regole-fondamentali]]
-* [[Struttura del round|struttura-del-round]]
-* [[Planning e coordinazione|planning-e-coordinazione]]
-* [[L'avversario (bot)|avversario-bot]]
-* [[Meccaniche|Meccaniche]]
-* [[Sinergie e combinazioni|sinergie-e-combinazioni]]
-* [[Personaggi|Personaggi]]
-* [[Profilo tattico|Profilo-tattico]]
-* [[FAQ|faq]]
-* [[Glossario|glossario]]
-* [[Percorso di release|Percorso-di-release]]
-* [[Stato delle feature|Stato-delle-feature]]
-* [[Stato del progetto|Stato-del-progetto]]
+* [[Il turno simultaneo|il-turno-simultaneo]]
+* [[Che cos'è RefactorTactics|che-cose-refactortactics]]
+* [[Esempio di un round|esempio-di-round]]
 
-### Meccaniche
+## ⚔️ Combattimento
+* [[Azioni e movimento|azioni-e-movimento]]
+* [[Combattimento e targeting|combattimento-e-targeting]]
+* [[Reazioni e Overwatch|reazioni-overwatch-e-previsioni]]
+* [[Facing e direzionalità|facing-e-direzionalita]]
+* [[Collisioni|collisioni]]
+* [[Planning e coordinazione|planning-e-coordinazione]]
+
+## 🗺️ Campo di battaglia
+* [[Indice delle meccaniche|Meccaniche]]
 * [[Griglia e geometria|griglia-e-geometria]]
 * [[Coperture|coperture]]
 * [[Porte|porte]]
 * [[Ponti|ponti]]
 * [[Topologia dinamica|topologia-dinamica]]
-* [[Collisioni|collisioni]]
-* [[Acqua + elettricità|acqua-e-elettricita]]
+
+## 🌊 Ambiente
+* [[Mappa, terreni e ambiente|mappa-terreni-e-ambiente]]
+* [[Acqua ed elettricità|acqua-e-elettricita]]
 * [[Fuoco e stati|fuoco-e-stati]]
-* [[Facing|facing-e-direzionalita]]
-* [[Overwatch|overwatch]]
-* [[Obiettivi|obiettivi-dinamici]]
 
-### Tecnica
+## 👁️ Informazione
+* [[Visibilità, rumore e informazione|visibilita-rumore-e-informazione]]
+
+## 🎯 Partite
+* [[Obiettivi e fine partita|obiettivi-e-fine-partita]]
+* [[Obiettivi dinamici|obiettivi-dinamici]]
+* [[L'avversario (bot)|avversario-bot]]
+* [[Regole fondamentali|regole-fondamentali]]
+
+## 🧑‍🚀 Personaggi
+* [[Indice personaggi|Personaggi]]
+* [[Sinergie e combinazioni|sinergie-e-combinazioni]]
+* [[Fazioni|Fazioni]]
+
+## 📖 Riferimento
+* [[Glossario|glossario]]
+* [[FAQ|faq]]
+
+---
+
+## 🛠️ Developer Zone
 * [[TurnLog e determinismo|turnlog-e-determinismo]]
-
-### Fazioni
-* [[Indice fazioni|Fazioni]]
-* [[Conflux|conflux]]
-* [[Constrine|constrine]]
-* [[Sentinel Directorate|sentinel-directorate]]
-* [[Resonance|resonance]]
-
-### Roster v0.1
-* [[Gadget|flux]]
-* [[Phase|riva]]
-* [[Riktor|bastion]]
-* [[Wraith|vektor]]
-
-### Roster v0.2
-* [[Steel|steel]]
-* [[Aurora|aurora]]
-* [[Murdock|murdock]]
-* [[Kwang|kwang]]
-
-### Paragon
-* [[Indice completo|paragon]]
+* [[Profilo tattico|Profilo-tattico]]
+* [[Stato del progetto|Stato-del-progetto]]
+* [[Stato delle feature|Stato-delle-feature]]
+* [[Percorso di release|Percorso-di-release]]
+* [[Asset hero Paragon|paragon]]

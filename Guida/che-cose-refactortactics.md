@@ -1,65 +1,84 @@
 # Che cos'è RefactorTactics
 
-> **Stato nel gioco:** identità di prodotto consolidata · v0.1 in sviluppo
-> **Tipo:** guida giocatore, non normativa
+> Un tattico in cui entrambe le squadre decidono insieme, e nessuna vede il piano dell'altra.
 
 ## In breve
 
-**RefactorTactics** è un gioco tattico a **turni simultanei** su una mappa esagonale multilivello. Non scegli un personaggio, fai la tua azione e poi aspetti il turno dell'avversario: **tutte le unità pianificano insieme**, i piani vengono bloccati e il gioco li risolve secondo regole comuni.
+**RefactorTactics** è un gioco tattico a squadre su una mappa esagonale a più livelli. La differenza
+con i tattici a cui sei abituato sta in una sola regola: **non c'è il tuo turno**. Tu e l'avversario
+pianificate nello stesso momento, confermate, e il gioco risolve i piani insieme.
 
-Il cuore del gioco è quindi la **previsione**: non devi soltanto trovare una buona azione, ma capire cosa pensi che faranno avversari e alleati nello stesso round.
+Questo sposta il gioco dalla domanda *«qual è la mossa migliore adesso?»* alla domanda
+*«cosa sta decidendo lui, mentre io decido questo?»*
 
-![RefactorTactics in 60 secondi: pianifica, decidi, usa l'ambiente, vinci; roster v0.1 e pilastri di sistema](images/wiki/core/01_refactortactics-in-60-secondi.png)
+## Perché è diverso
 
-> La figura riassume i pilastri. L'etichetta «fog of war» va letta come genere, non come meccanica: il gioco
-> non nasconde la mappa, usa **conoscenza parziale** a livelli. Vedi
-> [[Visibilità, rumore e informazione|visibilita-rumore-e-informazione]].
+In un tattico a turni alterni l'informazione è completa: vedi la mossa avversaria e poi rispondi. Qui
+l'informazione è **strutturalmente incompleta**, e non per un espediente: è incompleta perché il piano
+dell'avversario non esiste ancora quando scrivi il tuo.
 
-## Le idee fondamentali
+Ne segue che un buon piano non è quello che batte una mossa: è quello che **regge contro più
+risposte possibili**.
 
-### Tutti decidono nello stesso momento
+## Le quattro idee del gioco
 
-Durante il **Planning** ogni squadra prepara movimento, azione e possibili reazioni. Quando il piano viene confermato, non può più essere riscritto liberamente.
+### Si decide insieme, si risolve insieme
+
+Ogni round ha due metà: pianifichi in privato, poi guardi la risoluzione. Nessun giocatore agisce
+prima dell'altro.
 
 ### L'ordine delle fasi è fisso
 
-La Resolution usa questa struttura:
+Le azioni non si risolvono nell'ordine in cui le hai scelte, ma secondo la fase a cui appartengono:
+preparazioni, mobilità esplosiva, attacchi, movimento normale. Sapere quale fase occupa un'azione è
+metà della tattica — ed è il motivo per cui **avvicinarsi e sparare nello stesso round** non fa quello
+che sembra.
 
-```text
-Planning → Commit → Prep → Dash → Blast → Move → Cleanup
-```
+📖 [[Il turno simultaneo|il-turno-simultaneo]]
 
-Il normale `Move` arriva **dopo** gli attacchi del Blast. Dash, Charge e altre mobilità speciali possono avvenire prima perché appartengono a una fase diversa.
+### La mappa è un'arma
 
-### La mappa è parte del combattimento
+Quota, coperture, porte, ponti, acqua, fuoco, ghiaccio e fumo non sono decorazione: cambiano dove
+puoi andare, cosa puoi vedere e cosa ti può raggiungere. Molte partite si decidono chiudendo un
+passaggio, non vincendo uno scontro.
 
-Terreno, acqua, fuoco, ghiaccio, fumo, coperture, porte, ponti e differenze di quota cambiano percorsi, linee di tiro e opportunità tattiche.
+### Quello che non sai conta quanto quello che fai
 
-### Il gioco premia coordinazione e lettura
+Non vedi il piano avversario, e a volte non vedi nemmeno l'unità: sai dov'era, cosa ha fatto rumore,
+cosa è compatibile con quello che hai osservato. Il gioco distingue ciò che è **confermato** da ciò
+che è soltanto **previsto**.
 
-Gli alleati possono coordinare piani e intenti. Gli avversari, invece, non devono conoscere il planning della squadra nemica prima della Resolution.
+## Cosa non è
 
-### Il risultato non dipende dalle animazioni
+- **Non è a turni alterni.** Non aspetti mai il tuo momento.
+- **Non è in tempo reale.** Il tempo di pensare c'è; quello che manca è l'informazione.
+- **Non decide l'animazione.** Cosa è successo lo stabiliscono le regole; l'animazione lo racconta.
+  A parità di situazione e di scelte, l'esito è lo stesso.
 
-La simulazione decide prima cosa è successo; animazioni e VFX lo rappresentano. A parità di stato, regole e input, il risultato logico deve essere riproducibile.
+## Com'è fatta una partita, oggi
 
-## La v0.1
+La versione in sviluppo è una partita **2 contro 2** su mappa multilivello, contro avversari
+controllati dal gioco. Quattro personaggi giocabili, con ruoli distinti: chi apre spazio, chi lo nega,
+chi colpisce da lontano, chi tiene la linea.
 
-La release v0.1 è un **vertical slice 2v2 offline contro bot**. I quattro personaggi della v0.1 sono:
+Il formato competitivo definitivo non è ancora deciso, e le pagine dichiarano sempre cosa è
+**giocabile** e cosa è ancora in lavorazione.
 
-- [[Gadget|flux]]
-- [[Phase|riva]]
-- [[Riktor|bastion]]
-- [[Wraith|vektor]]
+📖 [[Personaggi|Personaggi]]
 
-La versione successiva espande il roster con Steel, Aurora, Murdock e Kwang.
+## Da dove cominciare
 
-## Cosa deve ricordare il giocatore
+Se vuoi giocare subito, la pagina che serve è una sola: **[[La tua prima partita|la-tua-prima-partita]]**.
+Se preferisci capire prima il meccanismo, comincia da **[[Il turno simultaneo|il-turno-simultaneo]]**.
 
-> **Pensa prima a dove saranno tutti quando una fase risolverà, non soltanto a dove sono adesso.**
+## Stato nel gioco
 
-## Fonti normative
+**In sviluppo.** Il turno simultaneo, la mappa esagonale multilivello e il 2v2 contro bot sono
+giocabili. Percezione, reazioni interattive e presentazione sono in lavorazione, e ogni pagina lo
+dichiara nella propria sezione *Stato nel gioco*.
 
-- `docs/product/piano-canonico-mvp.md`
-- `docs/gameplay/spec-sequenza-turno.md`
-- `docs/roadmap/roadmap-checkpoint.md`
+## Vedi anche
+
+- [[La tua prima partita|la-tua-prima-partita]]
+- [[Il turno simultaneo|il-turno-simultaneo]]
+- [[Come si gioca|come-si-gioca]]
