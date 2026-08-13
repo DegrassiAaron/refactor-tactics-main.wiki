@@ -87,7 +87,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-BELIEF -->
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-BOT-BELIEF` · Release: `future` · Roadmap: `fuori scope`  
+> Feature: `RT-FEAT-BOT-BELIEF` · Release: `v0.3` · Roadmap: `fuori scope`  
 > Stato: **DESIGNED** · Gate: `0/8`  
 > Scenario: `Spec.Bot.BeliefDoesNotBecomeKnowledge (pianificato)`  
 > Verificato il `2026-08-11` su `eb3cc42`
@@ -97,7 +97,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-BOT-PREDICTIVE -->
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-BOT-PREDICTIVE` · Release: `future` · Roadmap: `fuori scope`  
+> Feature: `RT-FEAT-BOT-PREDICTIVE` · Release: `v0.3` · Roadmap: `fuori scope`  
 > Stato: **DESIGNED** · Gate: `0/8`  
 > Scenario: `Spec.Bot.RobustPlanSurvivesFlank (pianificato)`  
 > Verificato il `2026-08-11` su `eb3cc42`

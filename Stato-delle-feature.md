@@ -218,7 +218,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 |---|---|---|---|---:|---|
 | `RT-FEAT-BOT-TACTICAL` | Team Planner — piano di squadra, ruoli dinamici e sinergie | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
 
-## Oltre la v0.2
+## Release v0.3
 
 ### Actions
 
@@ -226,6 +226,21 @@ il gioco che sara', questa tabella dice a che punto e'.
 |---|---|---|---|---:|---|
 | `RT-FEAT-ACTION-DELAYED` | Delayed Action ai boundary di fase | — | **DESIGNED** | 0/9 | `Spec.Movement.AntiDashTriggerIgnoresMove` · `Spec.Movement.TripwireOnCrossEdge` |
 | `RT-FEAT-ACTION-TRAPS` | Trappole e gambit tattici | — | **IDEA** | 0/9 | — |
+
+### Gameplay
+
+| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
+|---|---|---|---|---:|---|
+| `RT-FEAT-INTENT-CONDITIONAL` | Conditional Intent — un intento con una biforcazione | — | **SPECIFIED** | 1/10 | — |
+
+### Tools
+
+| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
+|---|---|---|---|---:|---|
+| `RT-FEAT-BOT-BELIEF` | Belief — celle plausibili, decadimento e minaccia proiettata | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
+| `RT-FEAT-BOT-PREDICTIVE` | Scenari nemici plausibili e piano robusto | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
+
+## Oltre la v0.4
 
 ### Characters
 
@@ -239,7 +254,6 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-CHARACTER-STATE` | Character State / Configuration System | — | **SPECIFIED** | 1/10 | _pianificato_ |
-| `RT-FEAT-INTENT-CONDITIONAL` | Conditional Intent — un intento con una biforcazione | — | **SPECIFIED** | 1/10 | — |
 
 ### Map
 
@@ -260,7 +274,5 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-BOT-BELIEF` | Belief — celle plausibili, decadimento e minaccia proiettata | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
-| `RT-FEAT-BOT-PREDICTIVE` | Scenari nemici plausibili e piano robusto | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
 | `RT-FEAT-TOOL-CONTROL-CENTER` | Project Control Center — la UI web del registry | — | **IMPLEMENTING** | 2/6 | — |
 | `RT-FEAT-WIKI-CHART-GENERATOR` | Generatore SVG deterministico dei radar | — | **DONE** | 4/4 | — |
