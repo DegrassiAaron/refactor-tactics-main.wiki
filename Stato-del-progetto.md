@@ -106,50 +106,25 @@ La fetta «THIN_SLICE» dell'execution graph: **20 nodi**, **11 dipendenze dure*
 ```mermaid
 flowchart LR
   issue_164["✅ #164<br/>DONE"]
-  i_issue_164((·)) -.- issue_164
   issue_165["#165<br/>READY"]
   issue_166["#166<br/>UNKNOWN"]
-  issue_166 -.- o_issue_166((·))
   issue_314["#314<br/>UNKNOWN"]
-  issue_314 -.- o_issue_314((·))
   issue_319["#319<br/>READY"]
-  i_issue_319((·)) -.- issue_319
-  issue_319 -.- o_issue_319((·))
   issue_512["🟡 #512<br/>BLOCKED"]
   issue_66["✅ #66<br/>DONE"]
-  i_issue_66((·)) -.- issue_66
   issue_75["#75<br/>READY"]
-  i_issue_75((·)) -.- issue_75
   issue_170["#170<br/>BLOCKED"]
   issue_171(["#171<br/>UNKNOWN"])
-  issue_171 -.- o_issue_171((·))
   issue_625["#625<br/>READY"]
-  i_issue_625((·)) -.- issue_625
-  issue_625 -.- o_issue_625((·))
   issue_649["#649<br/>READY"]
-  i_issue_649((·)) -.- issue_649
-  issue_649 -.- o_issue_649((·))
   issue_687["#687<br/>READY"]
-  i_issue_687((·)) -.- issue_687
-  issue_687 -.- o_issue_687((·))
   issue_287["#287<br/>READY"]
-  i_issue_287((·)) -.- issue_287
   issue_288["#288<br/>UNKNOWN"]
-  issue_288 -.- o_issue_288((·))
   issue_289["#289<br/>UNKNOWN"]
-  issue_289 -.- o_issue_289((·))
   issue_593["#593<br/>READY"]
-  i_issue_593((·)) -.- issue_593
-  issue_593 -.- o_issue_593((·))
   session_U7[["🟡 U7<br/>READY"]]
-  i_session_U7((·)) -.- session_U7
-  session_U7 -.- o_session_U7((·))
   session_U8[["⏳ U8<br/>READY"]]
-  i_session_U8((·)) -.- session_U8
-  session_U8 -.- o_session_U8((·))
   session_U9(["🟡 U9<br/>READY"])
-  i_session_U9((·)) -.- session_U9
-  session_U9 -.- o_session_U9((·))
   issue_164 ==> issue_165
   issue_165 ==> issue_166
   issue_165 ==> issue_314
