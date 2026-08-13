@@ -6,11 +6,11 @@
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-POINTER-INTERACTION -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-UI-POINTER-INTERACTION` · Release: `v0.1` · Roadmap: `E11.8`  
-> Stato: **SPECIFIED** · Gate: `1/8`  
+> Stato: **IMPLEMENTING** · Gate: `1/8`  
 > Scenario: `Visual.UI.SelectMoveCancel (pianificato)`  
-> Verificato il `2026-08-13` su `3cec1d57`
+> Verificato il `2026-08-13` su `5f11a88f`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-UI-POINTER-INTERACTION -->
 

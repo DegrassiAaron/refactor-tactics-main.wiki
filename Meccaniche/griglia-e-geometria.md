@@ -10,7 +10,7 @@
 > Feature: `RT-FEAT-TOOL-MAP-GEOMETRY` · Release: `v0.1` · Roadmap: `M9`  
 > Stato: **IMPLEMENTING** · Gate: `3/7`  
 > Scenario: `Spec.Map.ConstrainedCellCostsMore`  
-> Verificato il `2026-08-13` su `17cc1400`
+> Verificato il `2026-08-13` su `5f11a88f`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-MAP-GEOMETRY -->
 
