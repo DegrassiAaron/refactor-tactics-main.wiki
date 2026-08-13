@@ -52,7 +52,7 @@ per tutti, e il risultato è quello che hai costruito con la scelta di prima.
 **Partite** · [[Obiettivi e fine partita|obiettivi-e-fine-partita]] ·
 [[L'avversario controllato dal gioco|avversario-bot]] · [[Esempio di un round|esempio-di-round]]
 
-**Chi porti in campo** · [[Personaggi|Personaggi]] · [[Fazioni|Fazioni]] ·
+**Chi porti in campo** · [[Indice personaggi|Personaggi]] · [[Le fazioni|Fazioni]] ·
 [[Sinergie e combinazioni|sinergie-e-combinazioni]] · [[Profilo tattico|Profilo-tattico]]
 
 **Cercare una cosa** · [[Glossario|glossario]] · [[FAQ|faq]]
