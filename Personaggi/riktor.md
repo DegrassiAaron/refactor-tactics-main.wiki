@@ -5,7 +5,7 @@
 > 🧩 **Stato RefactorTactics:** `CANDIDATE / SIGNATURE_DEFINED`  
 > **Release:** `UNASSIGNED`  
 > **Roster ufficiale:** `NO`  
-> **Uso corrente:** base visuale di [[Bastion|bastion]] (v0.1, decisione **D-037**). L'asset è impegnato; il concept di Riktor resta un candidato senza release.  
+> **Uso corrente:** base visuale del **roster v0.1** ([[Riktor|bastion]]) (v0.1, decisione **D-037**). L'asset è impegnato; il concept di Riktor resta un candidato senza release.  
 > **Asset base:** Paragon — Riktor  
 > **RT Character ID:** `TBD`
 

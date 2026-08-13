@@ -53,7 +53,7 @@ Il raggio si misura in **costo di propagazione**, non in linea d'aria: dietro un
 ### Quello che il rumore *non* ti dice
 
 - **Non sai di che tipo è.** Passi, un colpo, una porta forzata: al livello base suonano uguali. Distinguerli è un grado di percezione superiore, che nella v0.1 nessun personaggio possiede.
-- **Non sai chi è stato.** Un contatto acustico non porta un'identità: resta *qualcuno*, non *Vektor*.
+- **Non sai chi è stato.** Un contatto acustico non porta un'identità: resta *qualcuno*, non *Wraith*.
 - **Non ti dà una cella.** Nemmeno con l'area stretta: se vuoi la posizione esatta devi **vederlo**.
 
 Un attacco fa eccezione su un punto solo: rivela almeno la **direzione** da cui è arrivato.

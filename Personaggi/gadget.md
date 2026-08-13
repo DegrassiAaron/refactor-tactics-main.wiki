@@ -5,7 +5,7 @@
 > 🧩 **Stato RefactorTactics:** `CANDIDATE / SIGNATURE_DEFINED`  
 > **Release:** `UNASSIGNED`  
 > **Roster ufficiale:** `NO`  
-> **Uso corrente:** base visuale di [[Flux|flux]] (v0.1, decisione **D-037**). L'asset è impegnato; il concept di Gadget resta un candidato senza release.  
+> **Uso corrente:** base visuale del **roster v0.1** ([[Gadget|flux]]) (v0.1, decisione **D-037**). L'asset è impegnato; il concept di Gadget resta un candidato senza release.  
 > **Asset base:** Paragon — Gadget  
 > **RT Character ID:** `TBD`
 

@@ -1,19 +1,19 @@
-# Flux
+# Gadget
 
 > **Asset base:** Paragon — Gadget  
 > **Hero_Key:** `ASSET_FLUX`  
 > **RT Character ID:** `Hero.Flux`  
 > **Release:** `v0.1`  
 > **Roster status:** Release v0.1  
-> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Gadget** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità di Flux.
+> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Gadget** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità del personaggio.
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
-![Flux — elettro-tecnico, control e danno a distanza](images/roster/26_flux-card-v0.1.png)
+![Gadget — elettro-tecnico, control e danno a distanza](images/roster/26_flux-card-v0.1.png)
 
 ## Profilo tattico
 
-![Flux — Controller — Profile Radar: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg)
+![Gadget — Controller — Profile Radar: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg)
 
 La forma conta più dei singoli valori: dice **come si gioca**, non quanto è forte. I punteggi si
 calcolano dal catalogo eroi a ogni generazione e non si correggono a mano — si corregge il catalogo,
@@ -55,17 +55,17 @@ Tecnico della conduzione: fragile, controlla il campo e converte setup elettrici
 | Player question | Come preparo la conduzione migliore? |
 
 > **Nota bilanciamento:** Canonico v0.1. 90 HP, 5 MP, vista 6; bonus +8 di LinearDischarge contro Wet.
-> **Nota su `Water-Electric Combo`:** è un'etichetta storica della meccanica secondaria. Indica l'interazione sistemica acqua/Wet ↔ elettricità, **non** una coppia obbligatoria Flux+Riva.
+> **Nota su `Water-Electric Combo`:** è un'etichetta storica della meccanica secondaria. Indica l'interazione sistemica acqua/Wet ↔ elettricità, **non** una coppia obbligatoria Gadget+Phase.
 
 ## Meccanica firma
 
 ### Descrizione della meccanica
 
-**Conduction** è il nucleo del gameplay di Flux. Il personaggio non ottiene il massimo valore sparando semplicemente al primo bersaglio disponibile: prepara invece condizioni conduttive e cerca il momento in cui trasformarle in pressione offensiva. La meccanica combina la **Carica Conduttiva** con stati e superfici che rendono l'elettricità più efficace, in particolare `Wet`.
+**Conduction** è il nucleo del gameplay di Gadget. Il personaggio non ottiene il massimo valore sparando semplicemente al primo bersaglio disponibile: prepara invece condizioni conduttive e cerca il momento in cui trasformarle in pressione offensiva. La meccanica combina la **Carica Conduttiva** con stati e superfici che rendono l'elettricità più efficace, in particolare `Wet`.
 
 La Carica Conduttiva ha cap 4 e si rigenera di 1 tramite un'interazione elettrica; il valore iniziale non è ancora specificato. Nel kit v0.1 la parte più concreta della meccanica è `LinearDischarge`, che ottiene +8 danni contro un bersaglio `Wet`. `ConductiveNode` estende il concetto alle celle conduttive, ma la sua rappresentazione runtime è ancora parziale.
 
-Il controgioco è leggibile: evitare o rimuovere `Wet`, spezzare il setup ambientale e mettere pressione su Flux prima che possa convertire il campo preparato in un vantaggio.
+Il controgioco è leggibile: evitare o rimuovere `Wet`, spezzare il setup ambientale e mettere pressione su Gadget prima che possa convertire il campo preparato in un vantaggio.
 
 ### Lettura tattica
 
@@ -88,7 +88,7 @@ Il controgioco è leggibile: evitare o rimuovere `Wet`, spezzare il setup ambien
 | State | Carica Conduttiva + stato Wet / celle conduttive |
 | Activation / Trigger | Interazioni elettriche e abilità di setup |
 | Payoff | Trasforma setup ambientali in pressione, incluso +8 su Wet con LinearDischarge |
-| Counterplay | Uscire da Wet, interrompere setup, pressione sul fragile Flux |
+| Counterplay | Uscire da Wet, interrompere setup, pressione sul fragile Gadget |
 | Telegraphing | Stato pubblico/ambientale; risorsa team-visible |
 | Design Status | IMPLEMENTED |
 
@@ -171,7 +171,7 @@ Il controgioco è leggibile: evitare o rimuovere `Wet`, spezzare il setup ambien
 
 #### Descrizione
 
-Arc Pulse è l'attacco base affidabile di Flux. Infligge 22 danni a range 4 e non richiede setup ambientale: serve come opzione stabile quando non conviene investire una risorsa o preparare un payoff sistemico.
+Arc Pulse è l'attacco base affidabile di Gadget. Infligge 22 danni a range 4 e non richiede setup ambientale: serve come opzione stabile quando non conviene investire una risorsa o preparare un payoff sistemico.
 
 | Campo | Valore |
 | --- | --- |
@@ -201,7 +201,7 @@ Arc Pulse è l'attacco base affidabile di Flux. Infligge 22 danni a range 4 e no
 
 #### Descrizione
 
-Linear Discharge è l'attacco lineare firma di Flux. Infligge 24 danni a range 5 e, se il bersaglio è `Wet`, aggiunge +8 danni. Il fallback è `AttackCell`, quindi la linea dichiarata resta rilevante anche se la situazione cambia durante la resolution.
+Linear Discharge è l'attacco lineare firma di Gadget. Infligge 24 danni a range 5 e, se il bersaglio è `Wet`, aggiunge +8 danni. Il fallback è `AttackCell`, quindi la linea dichiarata resta rilevante anche se la situazione cambia durante la resolution.
 
 | Campo | Valore |
 | --- | --- |
@@ -225,7 +225,7 @@ Linear Discharge è l'attacco lineare firma di Flux. Infligge 24 danni a range 5
 
 #### Uso tattico e limiti
 
-Premia il setup di Riva o di altre fonti di `Wet`. Le varianti spostano l'abilità verso burst singolo (`Concentrated`) o pressione multi-target (`Branched`).
+Premia il setup di Phase o di altre fonti di `Wet`. Le varianti spostano l'abilità verso burst singolo (`Concentrated`) o pressione multi-target (`Branched`).
 
 ### Conductive Node
 
@@ -261,7 +261,7 @@ Il comportamento completo della cella conduttiva è ancora `PARTIAL`; il range 0
 
 #### Descrizione
 
-Overload è l'AoE di Flux: 18 danni, range 3, raggio 1 e cooldown 3. La specifica prevede anche un'interruzione dei dispositivi, ma questa parte dipende da sistemi non ancora completati.
+Overload è l'AoE di Gadget: 18 danni, range 3, raggio 1 e cooldown 3. La specifica prevede anche un'interruzione dei dispositivi, ma questa parte dipende da sistemi non ancora completati.
 
 | Campo | Valore |
 | --- | --- |
@@ -291,7 +291,7 @@ Overload è l'AoE di Flux: 18 danni, range 3, raggio 1 e cooldown 3. La specific
 
 #### Descrizione
 
-Reactive Capacitor è la reazione difensiva/offensiva di Flux. Quando subisce un attacco diretto, applica scudo 15 a Flux e 10 danni all'attaccante, con cooldown 3.
+Reactive Capacitor è la reazione difensiva/offensiva di Gadget. Quando subisce un attacco diretto, applica scudo 15 a Gadget e 10 danni all'attaccante, con cooldown 3.
 
 | Campo | Valore |
 | --- | --- |
@@ -321,7 +321,7 @@ Nella v0.1 attuale è una reazione deterministica che riusa `Action.Counter`; no
 
 ### Descrizione delle reazioni
 
-- **`Flux.ReactiveCapacitor`** — Si attiva quando Flux subisce un attacco diretto. Nella v0.1 corrente il commit è automatico: applica scudo 15 e 10 danni all'attaccante. È già descritta anche fra le abilità.
+- **`Flux.ReactiveCapacitor`** — Si attiva quando Gadget subisce un attacco diretto. Nella v0.1 corrente il commit è automatico: applica scudo 15 e 10 danni all'attaccante. È già descritta anche fra le abilità.
 
 | Reaction_ID | Trigger | Tipo | Finestra_sec_SOURCE | Costo | Priorità | Scelta_A | Scelta_B | Default_Timeout | Tradeoff | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

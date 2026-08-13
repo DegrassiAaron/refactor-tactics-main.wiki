@@ -15,7 +15,7 @@ Non sono la stessa cosa.
 
 ## Wet
 
-`ShallowWater` applica `Wet` finché l'unità resta sostenuta dalla cella. Riva può applicare Wet anche lontano dall'acqua con le proprie abilità; in quel caso la durata adottata è **1 turno**.
+`ShallowWater` applica `Wet` finché l'unità resta sostenuta dalla cella. Phase può applicare Wet anche lontano dall'acqua con le proprie abilità; in quel caso la durata adottata è **1 turno**.
 
 Wet ha due interazioni importanti nella v0.1:
 
@@ -54,7 +54,7 @@ Dal **2026-08-09** la scarica ha un owner nel roster: `Flux.ConductiveNode` **è
 nessun eroe possedeva l'azione, quindi la propagazione arrivava solo dall'ambiente.
 
 L'altra via resta e non è cambiata: **`Wet → Flux.LinearDischarge`**, che ottiene `+8` contro un bersaglio
-bagnato. Riva è una possibile sorgente di `Wet`, ma il bonus dipende dallo **stato della cella**, non
+bagnato. Phase è una possibile sorgente di `Wet`, ma il bonus dipende dallo **stato della cella**, non
 dall'identità di chi l'ha applicato — è la proprietà registrata da **D-029**.
 
 ## Cosa deve ricordare il giocatore
@@ -62,7 +62,7 @@ dall'identità di chi l'ha applicato — è la proprietà registrata da **D-029*
 - Wet ≠ conduttività.
 - L'elettricità segue **l'acqua collegata**, non la distanza in linea d'aria.
 - Un ponte conduttivo può trasformare una scorciatoia in un rischio.
-- Flux premia il setup Wet anche senza usare la propagazione ambientale.
+- Gadget premia il setup Wet anche senza usare la propagazione ambientale.
 
 ## Stato di sviluppo
 

@@ -9,12 +9,12 @@ Per confrontare due eroi senza confrontare numeri che parlano lingue diverse, ve
 
 ## Roster v0.1 — RefactorTactics
 
-![Roster v0.1: Flux, Riva, Bastion e Vektor con ruolo e stile di gioco](images/wiki/core/09_roster-v0.1.png)
+![Roster v0.1: Gadget, Phase, Riktor e Wraith con ruolo e stile di gioco](images/wiki/core/09_roster-v0.1.png)
 
-- [[Flux|flux]] — base visuale: `Paragon.Gadget`
-- [[Riva|riva]] — base visuale: `Paragon.Phase`
-- [[Bastion|bastion]] — base visuale: `Paragon.Riktor`
-- [[Vektor|vektor]] — base visuale: `Paragon.Wraith`
+- [[Gadget|flux]] — base visuale: `Paragon.Gadget`
+- [[Phase|riva]] — base visuale: `Paragon.Phase`
+- [[Riktor|bastion]] — base visuale: `Paragon.Riktor`
+- [[Wraith|vektor]] — base visuale: `Paragon.Wraith`
 
 ### I quattro profili, a confronto
 
@@ -23,10 +23,10 @@ paga altrove. Un profilo ampio e regolare qui sarebbe un difetto di design, non 
 
 | | |
 |:--:|:--:|
-| ![Flux — Controller — Profile Radar: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg) | ![Riva — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg) |
-| **[[Flux\|flux]]** — Controller | **[[Riva\|riva]]** — Support |
-| ![Bastion — Guardian — Profile Radar: Offesa 3, Durabilità 8, Mobilità 6, Controllo 9, Supporto 2, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-profile.svg) | ![Vektor — Striker — Profile Radar: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg) |
-| **[[Bastion\|bastion]]** — Guardian | **[[Vektor\|vektor]]** — Striker |
+| ![Gadget — Controller — Profile Radar: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg) | ![Phase — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg) |
+| **[[Gadget\|flux]]** — Controller | **[[Phase\|riva]]** — Support |
+| ![Riktor — Guardian — Profile Radar: Offesa 3, Durabilità 8, Mobilità 6, Controllo 9, Supporto 2, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-profile.svg) | ![Wraith — Striker — Profile Radar: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg) |
+| **[[Riktor\|bastion]]** — Guardian | **[[Wraith\|vektor]]** — Striker |
 
 Le sei dimensioni, cosa misurano e cosa **non** misurano ancora: [[Profilo tattico|Profilo-tattico]].
 

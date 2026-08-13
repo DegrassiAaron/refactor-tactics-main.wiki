@@ -1,19 +1,19 @@
-# Vektor
+# Wraith
 
 > **Asset base:** Paragon — Wraith  
 > **Hero_Key:** `ASSET_VEKTOR`  
 > **RT Character ID:** `Hero.Vektor`  
 > **Release:** `v0.1`  
 > **Roster status:** Release v0.1  
-> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Wraith** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità di Vektor.
+> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Wraith** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità del personaggio.
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
-![Vektor — duellante predittivo, eliminazione e mobilità](images/roster/29_vektor-card-v0.1.png)
+![Wraith — duellante predittivo, eliminazione e mobilità](images/roster/29_vektor-card-v0.1.png)
 
 ## Profilo tattico
 
-![Vektor — Striker — Profile Radar: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg)
+![Wraith — Striker — Profile Radar: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg)
 
 La forma conta più dei singoli valori: dice **come si gioca**, non quanto è forte. I punteggi si
 calcolano dal catalogo eroi a ogni generazione e non si correggono a mano — si corregge il catalogo,
@@ -60,17 +60,17 @@ Duellante predittivo: il più mobile del roster, punisce traiettorie e movimento
 
 ### Descrizione della meccanica
 
-**Predictive Interception** premia la lettura delle traiettorie avversarie. Vektor ha il movimento più alto del roster v0.1 e usa questo vantaggio per occupare linee favorevoli, attraversare il campo e punire movimenti che diventano prevedibili.
+**Predictive Interception** premia la lettura delle traiettorie avversarie. Wraith ha il movimento più alto del roster v0.1 e usa questo vantaggio per occupare linee favorevoli, attraversare il campo e punire movimenti che diventano prevedibili.
 
 Lo **Slancio** ha cap 4 e recupera 1 quando viene eseguito movimento; il valore iniziale non è ancora specificato. `InterceptShot` è la manifestazione più diretta della meccanica, ma richiede le decision boundary di E14; `PassingBlade`, `Deflection` e `Feint` coprono rispettivamente mobilità offensiva, difesa reattiva e previsione.
 
-Il controgioco consiste nel cambiare rotta, usare coperture e LOS per negare le linee preparate, fare bait delle reazioni e impedire a Vektor di convertire mobilità in un duello favorevole.
+Il controgioco consiste nel cambiare rotta, usare coperture e LOS per negare le linee preparate, fare bait delle reazioni e impedire a Wraith di convertire mobilità in un duello favorevole.
 
 ### Lettura tattica
 
 **Obiettivo del giocatore.** Usare 6 MP e Dash per prendere linee favorevoli, leggere dove passerà l'avversario e trasformare quella previsione in intercetto, attraversamento offensivo o controllo.
 
-**Counterplay / rischio.** Se l'avversario cambia rotta, chiude LOS o forza Vektor a spendere la reazione sul bersaglio sbagliato, il payoff predittivo cala. `InterceptShot` resta rinviata a E14.
+**Counterplay / rischio.** Se l'avversario cambia rotta, chiude LOS o forza Wraith a spendere la reazione sul bersaglio sbagliato, il payoff predittivo cala. `InterceptShot` resta rinviata a E14.
 
 ### Dati della meccanica
 
@@ -170,7 +170,7 @@ Il controgioco consiste nel cambiare rotta, usare coperture e LOS per negare le 
 
 #### Descrizione
 
-Pulse Shot è l'attacco base di Vektor: 21 danni a range 4. Offre pressione a medio raggio senza compromettere il posizionamento per le sue azioni predittive.
+Pulse Shot è l'attacco base di Wraith: 21 danni a range 4. Offre pressione a medio raggio senza compromettere il posizionamento per le sue azioni predittive.
 
 | Campo | Valore |
 | --- | --- |
@@ -254,7 +254,7 @@ Passing Blade è un Dash lineare di 3 celle che infligge 20 danni alle unità at
 
 #### Uso tattico e limiti
 
-È la conversione più diretta della mobilità di Vektor in pressione offensiva e permette di cambiare lato dello scontro mentre si produce danno.
+È la conversione più diretta della mobilità di Wraith in pressione offensiva e permette di cambiare lato dello scontro mentre si produce danno.
 
 ### Deflection
 
@@ -321,7 +321,7 @@ Feint è un'azione di controllo predittivo: marca una cella per 1 turno e conced
 ### Descrizione delle reazioni
 
 - **`Vektor.InterceptShot`** — Quando un nemico entra nella cella/zona controllata, la specifica prevede `FIRE/HOLD`; `FIRE` infligge 16 danni e ferma il movimento. Resta `DEFERRED_E14`.
-- **`Vektor.Deflection`** — Quando Vektor subisce un attacco diretto, riduce automaticamente di 20 il danno del colpo nella v0.1 corrente. È già descritta anche fra le abilità.
+- **`Vektor.Deflection`** — Quando Wraith subisce un attacco diretto, riduce automaticamente di 20 il danno del colpo nella v0.1 corrente. È già descritta anche fra le abilità.
 
 | Reaction_ID | Trigger | Tipo | Finestra_sec_SOURCE | Costo | Priorità | Scelta_A | Scelta_B | Default_Timeout | Tradeoff | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

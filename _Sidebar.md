@@ -37,10 +37,10 @@
 * [[Resonance|resonance]]
 
 ### Roster v0.1
-* [[Flux|flux]]
-* [[Riva|riva]]
-* [[Bastion|bastion]]
-* [[Vektor|vektor]]
+* [[Gadget|flux]]
+* [[Phase|riva]]
+* [[Riktor|bastion]]
+* [[Wraith|vektor]]
 
 ### Roster v0.2
 * [[Steel|steel]]

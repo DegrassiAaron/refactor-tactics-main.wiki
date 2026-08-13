@@ -6,7 +6,7 @@
 
 > **FactionId:** `Faction.Conflux`  
 > **Prima apparizione:** `v0.1`  
-> **Membri iniziali:** [[Flux|flux]] · [[Riva|riva]]  
+> **Membri iniziali:** [[Gadget|flux]] · [[Phase|riva]]  
 > **Stato Wiki:** identità filosofica/tattica e visual language definiti; lore storica dettagliata `TBD`
 
 ## Sintesi
@@ -54,7 +54,7 @@ Questa è un'affinità fra **sistemi**, non un'abilità della fazione. Ogni abil
 
 Un esempio di sinergia coerente con la fazione è:
 
-> **Riva modifica il terreno e prepara Wet Territory; Flux trasforma quella preparazione in rete conduttiva e payoff elettrico.**
+> **Phase modifica il terreno e prepara Wet Territory; Gadget trasforma quella preparazione in rete conduttiva e payoff elettrico.**
 
 Questa sinergia deve emergere dalle normali regole di movimento, terreno, targeting, reaction e simulazione; non da `FactionSetBonus` o modificatori nascosti.
 > **Ownership:** questo esempio non definisce abilità condivise. Ogni abilità resta nel kit del proprio personaggio; la sinergia emerge dalle regole sistemiche. Lo ScenarioId è una fixture dimostrativa, non una fonte di gameplay.
@@ -88,8 +88,8 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 
 | Personaggio | Primary | Secondary | Accent | Faction Mark |
 | --- | --- | --- | --- | --- |
-| Flux | `#12CDE3` | `#25313B` | `#8C6CFF` | `#16C7B7` |
-| Riva | `#36BFC5` | `#174B64` | `#DDF7F3` | `#16C7B7` |
+| Gadget | `#12CDE3` | `#25313B` | `#8C6CFF` | `#16C7B7` |
+| Phase | `#36BFC5` | `#174B64` | `#DDF7F3` | `#16C7B7` |
 
 **Faction Mark** è un accento identitario secondario. Non sostituisce la palette personale del personaggio e non coincide con il colore runtime di squadra.
 
@@ -97,8 +97,8 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 
 | Personaggio | Signature | Faction Mark |
 | --- | --- | --- |
-| [[Flux\|flux]] | Conductive Network | `#16C7B7` |
-| [[Riva\|riva]] | Wet Territory | `#16C7B7` |
+| [[Gadget\|flux]] | Conductive Network | `#16C7B7` |
+| [[Phase\|riva]] | Wet Territory | `#16C7B7` |
 
 ## Esempio di sinergia
 
@@ -107,7 +107,7 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 **ScenarioId:** `Team.Conflux.FluxRiva.ConductiveFlood`  
 **Status:** `GATED / non trovato nel registry corrente`
 
-Riva modifica il terreno e prepara Wet Territory; Flux trasforma quella preparazione in rete conduttiva e payoff elettrico.
+Phase modifica il terreno e prepara Wet Territory; Gadget trasforma quella preparazione in rete conduttiva e payoff elettrico.
 
 La specifica di design richiede che lo scenario usi la normale pipeline:
 
@@ -154,7 +154,7 @@ La fazione è identità narrativa e visiva. Il colore squadra dipende invece dal
 ## Collegamenti
 
 - [[Fazioni|Fazioni]]
-- [[Flux|flux]] · [[Riva|riva]]
+- [[Gadget|flux]] · [[Phase|riva]]
 - [[Meccaniche|Meccaniche]]
 - [[Sinergie e combinazioni|sinergie-e-combinazioni]]
 - [[Come si gioca|come-si-gioca]]

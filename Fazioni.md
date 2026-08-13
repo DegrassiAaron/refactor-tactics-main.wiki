@@ -13,7 +13,7 @@ Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 ![Conflux](images/factions/conflux.png)
 
 **`Faction.Conflux`** · prima apparizione **v0.1**  
-**Membri:** Flux + Riva  
+**Membri:** Gadget + Phase  
 **Principio:** Tutto è collegato.  
 **Palette primaria:** `#16C7B7`
 ### [[Constrine|constrine]]
@@ -21,7 +21,7 @@ Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 ![Constrine](images/factions/constrine.png)
 
 **`Faction.Constrine`** · prima apparizione **v0.1**  
-**Membri:** Bastion + Vektor  
+**Membri:** Riktor + Wraith  
 **Principio:** Ciò che è delimitato può essere controllato.  
 **Palette primaria:** `#D7A83E`
 ### [[Sentinel Directorate|sentinel-directorate]]
@@ -45,8 +45,8 @@ Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 
 | Fazione | FactionId | Release iniziale | Membri | Affinità sistemica |
 | --- | --- | --- | --- | --- |
-| [[Conflux\|conflux]] | `Faction.Conflux` | v0.1 | [[Flux\|flux]], [[Riva\|riva]] | Wet → Electric / ambiente → conduzione |
-| [[Constrine\|constrine]] | `Faction.Constrine` | v0.1 | [[Bastion\|bastion]], [[Vektor\|vektor]] | Route Control → Prediction |
+| [[Conflux\|conflux]] | `Faction.Conflux` | v0.1 | [[Gadget\|flux]], [[Phase\|riva]] | Wet → Electric / ambiente → conduzione |
+| [[Constrine\|constrine]] | `Faction.Constrine` | v0.1 | [[Riktor\|bastion]], [[Wraith\|vektor]] | Route Control → Prediction |
 | [[Sentinel Directorate\|sentinel-directorate]] | `Faction.Sentinel` | v0.2 | [[Steel\|steel]], [[Murdock\|murdock]] | Protection → Fire Sector |
 | [[Resonance\|resonance]] | `Faction.Resonance` | v0.2 | [[Aurora\|aurora]], [[Kwang\|kwang]] | Terrain Shaping → Anchor Geometry |
 

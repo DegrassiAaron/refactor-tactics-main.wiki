@@ -52,10 +52,10 @@ RefactorTactics è un tattico a **turni simultanei** su griglia esagonale: tutti
 - [[Asset hero Paragon|paragon]]
 
 ### v0.1
-- [[Flux|flux]]
-- [[Riva|riva]]
-- [[Bastion|bastion]]
-- [[Vektor|vektor]]
+- [[Gadget|flux]]
+- [[Phase|riva]]
+- [[Riktor|bastion]]
+- [[Wraith|vektor]]
 
 ### v0.2
 - [[Steel|steel]]

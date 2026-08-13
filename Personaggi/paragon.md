@@ -2,7 +2,7 @@
 
 Questa sezione raccoglie **tutti i 38 hero asset slot** presenti nel Character Master Matrix di RefactorTactics.
 
-> **Attenzione:** soltanto **Steel, Aurora, Murdock e Kwang** sono attualmente assegnati alla **v0.2**. Gli altri **34** sono candidati `SIGNATURE_DEFINED` con release `UNASSIGNED`. Le quattro pagine v0.1 di Flux, Riva, Bastion e Vektor sono personaggi RefactorTactics separati: hanno un asset Paragon come **base visuale** (tabella qui sotto), non un'identità Paragon.
+> **Attenzione:** soltanto **Steel, Aurora, Murdock e Kwang** sono attualmente assegnati alla **v0.2**. Gli altri **34** sono candidati `SIGNATURE_DEFINED` con release `UNASSIGNED`. Le quattro pagine v0.1 di Gadget, Phase, Riktor e Wraith sono personaggi RefactorTactics separati: hanno un asset Paragon come **base visuale** (tabella qui sotto), non un'identità Paragon.
 
 I nomi Paragon identificano la **base asset / slot di roster**. CharacterId, nome finale, lore, kit e bilanciamento RefactorTactics restano originali/TBD quando non già definiti.
 
@@ -12,10 +12,10 @@ Decisione **D-037** (2026-08-08). **Questa tabella è l'unica fonte del mapping*
 
 | Identità RefactorTactics | `RT Character ID` | Slot asset Paragon | Release |
 |---|---|---|---|
-| [[Flux\|flux]] | `Hero.Flux` | [[Gadget\|gadget]] | v0.1 |
-| [[Riva\|riva]] | `Hero.Riva` | [[Phase\|phase]] | v0.1 |
-| [[Bastion\|bastion]] | `Hero.Bastion` | [[Riktor\|riktor]] | v0.1 |
-| [[Vektor\|vektor]] | `Hero.Vektor` | [[Wraith\|wraith]] | v0.1 |
+| [[Gadget\|flux]] | `Hero.Flux` | [[Gadget\|gadget]] | v0.1 |
+| [[Phase\|riva]] | `Hero.Riva` | [[Phase\|phase]] | v0.1 |
+| [[Riktor\|bastion]] | `Hero.Bastion` | [[Riktor\|riktor]] | v0.1 |
+| [[Wraith\|vektor]] | `Hero.Vektor` | [[Wraith\|wraith]] | v0.1 |
 | Steel *(nome di lavoro)* | `TBD` | [[Steel\|steel]] | v0.2 |
 | Aurora *(nome di lavoro)* | `TBD` | [[Aurora\|aurora]] | v0.2 |
 | Murdock *(nome di lavoro)* | `TBD` | [[Murdock\|murdock]] | v0.2 |
@@ -50,15 +50,15 @@ Ogni pagina contiene una card grafica locale in `images/paragon/`. È un placeho
 | [[Grux\|grux]] | Bruiser | Battle Momentum | 3/5 | Candidate |
 | [[Rampage\|rampage]] | Bruiser / Tank | Fury | 3/5 | Candidate |
 | [[Sevarog\|sevarog]] | Tank / Controller | Essence Harvest | 4/5 | Candidate |
-| [[Riktor\|riktor]] | Controller | Tether | 4/5 | **Base visuale di Bastion** (v0.1) |
+| [[Riktor\|riktor]] | Controller | Tether | 4/5 | **Base visuale di Riktor** (v0.1) |
 | [[Crunch\|crunch]] | Combo Fighter | Combo State Machine | 5/5 | Candidate |
 | [[Boris\|boris]] | Bruiser | Overdrive / Heat | 3/5 | Candidate |
 | [[TwinBlast\|twinblast]] | Skirmisher | Alternating Rhythm | 4/5 | Candidate |
 | [[Drongo\|drongo]] | Striker / Controller | Payload Mix | 4/5 | Candidate |
-| [[Wraith\|wraith]] | Recon / Predicter | Insight | 5/5 | **Base visuale di Vektor** (v0.1) |
+| [[Wraith\|wraith]] | Recon / Predicter | Insight | 5/5 | **Base visuale di Wraith** (v0.1) |
 | [[Lt. Belica\|lt-belica]] | Counter / Control | Suppression Charge | 4/5 | Candidate |
 | [[GRIM.exe\|grim-exe]] | Ranged / Utility | Core Modes | 4/5 | Candidate |
-| [[Gadget\|gadget]] | Engineer | Device Network | 5/5 | **Base visuale di Flux** (v0.1) |
+| [[Gadget\|gadget]] | Engineer | Device Network | 5/5 | **Base visuale di Gadget** (v0.1) |
 | [[Howitzer\|howitzer]] | Artillery | Artillery Heat | 4/5 | Candidate |
 | [[Zinx\|zinx]] | Sustain / Controller | Energy Debt | 5/5 | Candidate |
 | [[Muriel\|muriel]] | Support | Guardian Link | 4/5 | Candidate |
@@ -74,7 +74,7 @@ Ogni pagina contiene una card grafica locale in `images/paragon/`. È un placeho
 | [[Gideon\|gideon]] | Controller / Mobility | Rift Network | 5/5 | Candidate |
 | [[The Fey\|the-fey]] | Terrain Controller | Growth | 5/5 | Candidate |
 | [[Morigesh\|morigesh]] | Hexer / Hunter | Hex | 4/5 | Candidate |
-| [[Phase\|phase]] | Support / Mobility | Phase Link | 5/5 | **Base visuale di Riva** (v0.1) |
+| [[Phase\|phase]] | Support / Mobility | Phase Link | 5/5 | **Base visuale di Phase** (v0.1) |
 | [[Narbash\|narbash]] | Support / Rhythm | Beat | 4/5 | Candidate |
 | [[Iggy & Scorch\|iggy-and-scorch]] | Terrain Controller / Duo | Combustion Field | 5/5 | Candidate |
 | [[Sparrow\|sparrow]] | Marksman | Precision Chain | 3/5 | Candidate |

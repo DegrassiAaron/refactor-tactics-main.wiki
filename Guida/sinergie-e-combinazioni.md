@@ -26,7 +26,7 @@ Quindi:
 
 - `Riva` può applicare `Wet` perché è una proprietà del suo kit;
 - `Flux.LinearDischarge` legge `Wet` perché è una proprietà della sua abilità;
-- **Riva + Flux** è un esempio di sinergia, non una nuova abilità e non un legame hard-coded fra i due eroi.
+- **Phase + Gadget** è un esempio di sinergia, non una nuova abilità e non un legame hard-coded fra i due eroi.
 
 ## Tre livelli distinti
 
@@ -62,17 +62,17 @@ La regola deve vivere nel sistema proprietario: terreno, status, movement, cover
 > (Wet, spinta, terreno pericoloso, copertura) che due kit indipendenti riescono a sfruttare. La stessa riga
 > funzionerebbe con qualunque altra sorgente valida dello stesso stato.
 >
-> Un nome è storico: la scarica elettrica di Flux si chiama `Flux.LinearDischarge` — *Scarica lineare* — non
+> Un nome è storico: la scarica elettrica di Gadget si chiama `Flux.LinearDischarge` — *Scarica lineare* — non
 > «Arc Lance». Gli altri corrispondono al catalogo: `Riva.PressureJet`, `Riva.CircularTide`, `Bastion.Ram`,
 > `Flux.ConductiveNode`, `Bastion.KineticPanel`, `Vektor.InterceptShot`.
 
-### Flux + Riva — Wet → Electric
+### Gadget + Phase — Wet → Electric
 
-Riva può creare `Wet`; Flux può sfruttarlo con `LinearDischarge`. La dipendenza è **dallo stato Wet**, non da `Hero.Riva`.
+Phase può creare `Wet`; Gadget può sfruttarlo con `LinearDischarge`. La dipendenza è **dallo stato Wet**, non da `Hero.Riva`.
 
-### Bastion + Vektor — Route Control → Prediction
+### Riktor + Wraith — Route Control → Prediction
 
-Bastion può modificare linee e percorsi; Vektor beneficia quando il movimento avversario diventa più prevedibile. Vektor non riceve un'abilità speciale perché Bastion è in squadra.
+Riktor può modificare linee e percorsi; Wraith beneficia quando il movimento avversario diventa più prevedibile. Wraith non riceve un'abilità speciale perché Riktor è in squadra.
 
 ### Steel + Murdock — Protection → Fire Sector
 

@@ -60,7 +60,7 @@ Baseline decisa:
 
 ## Prepared Reaction vs Fast Reaction
 
-Una reazione come l'Interposition di Bastion può essere **preparata** e avere una sola risposta legale: non apre una finestra.
+Una reazione come l'Interposition di Riktor può essere **preparata** e avere una sola risposta legale: non apre una finestra.
 
 Una Fast Reaction invece chiede una decisione live, ma solo nel punto previsto dalle regole. Non trasforma la Resolution in un secondo Planning.
 

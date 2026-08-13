@@ -47,10 +47,10 @@ La simulazione decide prima cosa è successo; animazioni e VFX lo rappresentano.
 
 La release v0.1 è un **vertical slice 2v2 offline contro bot**. I quattro personaggi della v0.1 sono:
 
-- [[Flux|flux]]
-- [[Riva|riva]]
-- [[Bastion|bastion]]
-- [[Vektor|vektor]]
+- [[Gadget|flux]]
+- [[Phase|riva]]
+- [[Riktor|bastion]]
+- [[Wraith|vektor]]
 
 La versione successiva espande il roster con Steel, Aurora, Murdock e Kwang.
 

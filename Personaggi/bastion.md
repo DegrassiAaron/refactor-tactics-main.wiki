@@ -1,19 +1,19 @@
-# Bastion
+# Riktor
 
 > **Asset base:** Paragon — Riktor  
 > **Hero_Key:** `ASSET_BASTION`  
 > **RT Character ID:** `Hero.Bastion`  
 > **Release:** `v0.1`  
 > **Roster status:** Release v0.1  
-> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Riktor** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità di Bastion.
+> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Riktor** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità del personaggio.
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
-![Bastion — architetto tattico, difesa e controllo del campo](images/roster/28_bastion-card-v0.1.png)
+![Riktor — architetto tattico, difesa e controllo del campo](images/roster/28_bastion-card-v0.1.png)
 
 ## Profilo tattico
 
-![Bastion — Guardian — Profile Radar: Offesa 3, Durabilità 8, Mobilità 6, Controllo 9, Supporto 2, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-profile.svg)
+![Riktor — Guardian — Profile Radar: Offesa 3, Durabilità 8, Mobilità 6, Controllo 9, Supporto 2, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-profile.svg)
 
 La forma conta più dei singoli valori: dice **come si gioca**, non quanto è forte. I punteggi si
 calcolano dal catalogo eroi a ogni generazione e non si correggono a mano — si corregge il catalogo,
@@ -54,17 +54,17 @@ Guardian/architetto del campo: crea e riconfigura coperture, controlla gli spazi
 | Dipendenze tecniche | Cover, structures, arc manipulation, intercept |
 | Player question | Quale spazio chiudo e chi proteggo? |
 
-> **Nota bilanciamento:** Canonico v0.1. 120 HP, 4 MP, vista 5, Push Resistance **0**: compra HP con mobilità ridotta. *Era `1` — l'unica del roster — fino alla decisione **D-075** (2026-08-10): a soglia `1` non comprava stabilità, rendeva Bastion immune a ogni spinta del gioco.*
+> **Nota bilanciamento:** Canonico v0.1. 120 HP, 4 MP, vista 5, Push Resistance **0**: compra HP con mobilità ridotta. *Era `1` — l'unica del roster — fino alla decisione **D-075** (2026-08-10): a soglia `1` non comprava stabilità, rendeva Riktor immune a ogni spinta del gioco.*
 
 ## Meccanica firma
 
 ### Descrizione della meccanica
 
-**Field Architecture** permette a Bastion di trattare coperture e strutture come parte del proprio kit. Il suo valore non deriva solo dagli HP: decide quali linee rendere sicure, quali spazi chiudere e quando trasformare la propria resistenza in protezione diretta per un alleato.
+**Field Architecture** permette a Riktor di trattare coperture e strutture come parte del proprio kit. Il suo valore non deriva solo dagli HP: decide quali linee rendere sicure, quali spazi chiudere e quando trasformare la propria resistenza in protezione diretta per un alleato.
 
 L'**Integrità Strutturale** ha cap 4 e recupera 1 nel Cleanup; il valore iniziale non è ancora specificato. `KineticPanel` e `Reconfigure` esprimono il lato di controllo della mappa, mentre `Ram` e `Interposition` gli permettono di convertire presenza fisica e posizione in pressione e protezione.
 
-Il controgioco è geometrico: aggirare le coperture, distruggere o rendere irrilevanti le strutture, separare Bastion dagli alleati che vuole proteggere e costringerlo a scegliere tra tenere una linea e intervenire altrove.
+Il controgioco è geometrico: aggirare le coperture, distruggere o rendere irrilevanti le strutture, separare Riktor dagli alleati che vuole proteggere e costringerlo a scegliere tra tenere una linea e intervenire altrove.
 
 ### Lettura tattica
 
@@ -170,7 +170,7 @@ Il controgioco è geometrico: aggirare le coperture, distruggere o rendere irril
 
 #### Descrizione
 
-Impact Shot è l'attacco base di Bastion: 24 danni a range 3. È semplice e corto, coerente con un Guardian che vuole stare vicino alle linee e agli alleati che protegge.
+Impact Shot è l'attacco base di Riktor: 24 danni a range 3. È semplice e corto, coerente con un Guardian che vuole stare vicino alle linee e agli alleati che protegge.
 
 | Campo | Valore |
 | --- | --- |
@@ -200,7 +200,7 @@ Serve come pressione diretta quando non è necessario spendere il turno per cost
 
 #### Descrizione
 
-Kinetic Panel è un'azione di Prep che crea una copertura con integrità base 30. È la manifestazione principale di Field Architecture: Bastion modifica il campo prima che gli attacchi del Blast vengano risolti.
+Kinetic Panel è un'azione di Prep che crea una copertura con integrità base 30. È la manifestazione principale di Field Architecture: Riktor modifica il campo prima che gli attacchi del Blast vengano risolti.
 
 | Campo | Valore |
 | --- | --- |
@@ -284,13 +284,13 @@ Ram riusa la semantica di `Action.Charge`: movimento lineare fino a 3 celle, 20 
 
 #### Uso tattico e limiti
 
-È l'opzione con cui Bastion trasforma massa e presenza in spostamento offensivo. Essendo una charge, può essere fermata dalla topologia e usa `Fallback.Stop`.
+È l'opzione con cui Riktor trasforma massa e presenza in spostamento offensivo. Essendo una charge, può essere fermata dalla topologia e usa `Fallback.Stop`.
 
 ### Interposition
 
 #### Descrizione
 
-Interposition è la reazione firma di protezione: quando un alleato entro 2 celle è bersagliato da un attacco diretto, Bastion diventa il bersaglio del colpo.
+Interposition è la reazione firma di protezione: quando un alleato entro 2 celle è bersagliato da un attacco diretto, Riktor diventa il bersaglio del colpo.
 
 | Campo | Valore |
 | --- | --- |
@@ -305,7 +305,7 @@ Interposition è la reazione firma di protezione: quando un alleato entro 2 cell
 | Control Strength | 0 |
 | Durata (turni) | 0 |
 | Loss/Contact Policy | Reaction.Trigger.AllyTargeted |
-| Interazione terreno | Bastion diventa il bersaglio di un attacco diretto a un alleato entro 2 |
+| Interazione terreno | Riktor diventa il bersaglio di un attacco diretto a un alleato entro 2 |
 | Gameplay Tags | `Ability.Reaction.Intercept` |
 | Implementation Status | IMPLEMENTED |
 | Data Status | CANONICAL |
@@ -314,17 +314,17 @@ Interposition è la reazione firma di protezione: quando un alleato entro 2 cell
 
 #### Uso tattico e limiti
 
-È già implementata riusando `Action.Intercept`. Non aggiunge danno o scudo: il suo valore è cambiare chi riceve l'attacco, sfruttando la maggiore resistenza di Bastion.
+È già implementata riusando `Action.Intercept`. Non aggiunge danno o scudo: il suo valore è cambiare chi riceve l'attacco, sfruttando la maggiore resistenza di Riktor.
 
 ## Fast Reactions / Reaction
 
 ### Descrizione delle reazioni
 
-- **`Bastion.Interposition`** — Quando un alleato entro 2 celle è bersagliato da un attacco diretto, Bastion intercetta automaticamente nella v0.1 corrente e diventa il bersaglio. È già descritta anche fra le abilità.
+- **`Bastion.Interposition`** — Quando un alleato entro 2 celle è bersagliato da un attacco diretto, Riktor intercetta automaticamente nella v0.1 corrente e diventa il bersaglio. È già descritta anche fra le abilità.
 
 | Reaction_ID | Trigger | Tipo | Finestra_sec_SOURCE | Costo | Priorità | Scelta_A | Scelta_B | Default_Timeout | Tradeoff | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bastion.Interposition | Alleato entro 2 celle bersagliato da attacco diretto | Intercept | — | — | 10 | Intercept automatico (v0.1 attuale) | — | — | Bastion diventa bersaglio | IMPLEMENTED |
+| Bastion.Interposition | Alleato entro 2 celle bersagliato da attacco diretto | Intercept | — | — | 10 | Intercept automatico (v0.1 attuale) | — | — | Riktor diventa bersaglio | IMPLEMENTED |
 
 > `Bastion.Interposition` — Reazione deterministica attuale; nessuna finestra live.
 

@@ -36,17 +36,17 @@ I ruoli sono quattro, e sapere quale ha in mano cambia come si gioca:
 
 | Ruolo | Che cosa vuol dire | Chi lo ha in v0.1 |
 |---|---|---|
-| **Arma primaria** | Lo userai spesso: è una parte vera della tua pressione, e il resto del kit serve a creare le occasioni in cui conviene premerlo | [[Vektor\|vektor]] |
-| **Motore** | Non conta solo per il danno: alimenta o prepara una meccanica del personaggio | [[Flux\|flux]] — *in v0.1 il motore elettrico passa dalle sue abilità, non dall'attacco base* |
-| **Preparazione** | Il danno è basso di proposito: serve a creare la condizione che qualcun altro sfrutta | [[Riva\|riva]] — applica `Wet`, e la scarica di Flux vale di più su un bersaglio bagnato |
-| **Utilità / emergenza** | Danno modesto, ma resta la mossa giusta in situazioni precise: finire un bersaglio, rallentare chi passa, rispondere senza spendere niente | [[Bastion\|bastion]] — applica `Slow` |
+| **Arma primaria** | Lo userai spesso: è una parte vera della tua pressione, e il resto del kit serve a creare le occasioni in cui conviene premerlo | [[Wraith\|vektor]] |
+| **Motore** | Non conta solo per il danno: alimenta o prepara una meccanica del personaggio | [[Gadget\|flux]] — *in v0.1 il motore elettrico passa dalle sue abilità, non dall'attacco base* |
+| **Preparazione** | Il danno è basso di proposito: serve a creare la condizione che qualcun altro sfrutta | [[Phase\|riva]] — applica `Wet`, e la scarica di Gadget vale di più su un bersaglio bagnato |
+| **Utilità / emergenza** | Danno modesto, ma resta la mossa giusta in situazioni precise: finire un bersaglio, rallentare chi passa, rispondere senza spendere niente | [[Riktor\|bastion]] — applica `Slow` |
 
 **Danno basso non significa pulsante finto.** È la regola di design che tiene insieme le quattro famiglie: se
 l'attacco base di un personaggio è *sempre* la scelta sbagliata, è il profilo a essere rotto, non il
 giocatore ad avere torto. Ogni scheda personaggio dichiara quando il suo attacco base è corretto, quando non
 lo è, e che counterplay esiste — nella sezione *Profilo di attacco base*.
 
-Il rovescio vale altrettanto: un attacco base **forte** non autorizza a ignorare il resto del kit. Bastion
+Il rovescio vale altrettanto: un attacco base **forte** non autorizza a ignorare il resto del kit. Riktor
 faceva 24 danni fino al 2026-08-09, cioè più di chiunque altro, e quel numero contraddiceva tutto ciò che
 l'eroe è.
 

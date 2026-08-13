@@ -6,7 +6,7 @@
 
 > **FactionId:** `Faction.Constrine`  
 > **Prima apparizione:** `v0.1`  
-> **Membri iniziali:** [[Bastion|bastion]] · [[Vektor|vektor]]  
+> **Membri iniziali:** [[Riktor|bastion]] · [[Wraith|vektor]]  
 > **Stato Wiki:** identità filosofica/tattica e visual language definiti; lore storica dettagliata `TBD`
 
 ## Sintesi
@@ -55,7 +55,7 @@ Questa è un'affinità fra **sistemi**, non un'abilità della fazione. Ogni abil
 
 Un esempio di sinergia coerente con la fazione è:
 
-> **Bastion restringe o protegge le linee; Vektor usa la rotta rimasta più probabile per prediction e interception.**
+> **Riktor restringe o protegge le linee; Wraith usa la rotta rimasta più probabile per prediction e interception.**
 
 Questa sinergia deve emergere dalle normali regole di movimento, terreno, targeting, reaction e simulazione; non da `FactionSetBonus` o modificatori nascosti.
 > **Ownership:** questo esempio non definisce abilità condivise. Ogni abilità resta nel kit del proprio personaggio; la sinergia emerge dalle regole sistemiche. Lo ScenarioId è una fixture dimostrativa, non una fonte di gameplay.
@@ -89,8 +89,8 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 
 | Personaggio | Primary | Secondary | Accent | Faction Mark |
 | --- | --- | --- | --- | --- |
-| Bastion | `#B97842` | `#343A42` | `#F0B94C` | `#D7A83E` |
-| Vektor | `#8D3851` | `#303641` | `#D8B766` | `#D7A83E` |
+| Riktor | `#B97842` | `#343A42` | `#F0B94C` | `#D7A83E` |
+| Wraith | `#8D3851` | `#303641` | `#D8B766` | `#D7A83E` |
 
 **Faction Mark** è un accento identitario secondario. Non sostituisce la palette personale del personaggio e non coincide con il colore runtime di squadra.
 
@@ -98,8 +98,8 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 
 | Personaggio | Signature | Faction Mark |
 | --- | --- | --- |
-| [[Bastion\|bastion]] | Directional Structures | `#D7A83E` |
-| [[Vektor\|vektor]] | Prediction / Interception | `#D7A83E` |
+| [[Riktor\|bastion]] | Directional Structures | `#D7A83E` |
+| [[Wraith\|vektor]] | Prediction / Interception | `#D7A83E` |
 
 ## Esempio di sinergia
 
@@ -108,7 +108,7 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 **ScenarioId:** `Team.Constrine.BastionVektor.OnlyExit`  
 **Status:** `GATED / non trovato nel registry corrente`
 
-Bastion restringe o protegge le linee; Vektor usa la rotta rimasta più probabile per prediction e interception.
+Riktor restringe o protegge le linee; Wraith usa la rotta rimasta più probabile per prediction e interception.
 
 La specifica di design richiede che lo scenario usi la normale pipeline:
 
@@ -155,7 +155,7 @@ La fazione è identità narrativa e visiva. Il colore squadra dipende invece dal
 ## Collegamenti
 
 - [[Fazioni|Fazioni]]
-- [[Bastion|bastion]] · [[Vektor|vektor]]
+- [[Riktor|bastion]] · [[Wraith|vektor]]
 - [[Meccaniche|Meccaniche]]
 - [[Sinergie e combinazioni|sinergie-e-combinazioni]]
 - [[Come si gioca|come-si-gioca]]

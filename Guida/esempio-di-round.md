@@ -10,8 +10,8 @@ Immagina quattro unità. Non serve conoscere tutte le abilità: l'esempio serve 
 
 La Squadra A pianifica:
 
-- **Vektor:** una mobilità speciale in Dash;
-- **Flux:** un attacco che risolve nel Blast;
+- **Wraith:** una mobilità speciale in Dash;
+- **Gadget:** un attacco che risolve nel Blast;
 - entrambe le unità hanno anche un normale percorso di Move per la fine del round.
 
 La Squadra B pianifica due normali Move e un attacco.
@@ -24,13 +24,13 @@ Tutti confermano. Ora i piani sono bloccati.
 
 ## Dash
 
-Vektor esegue prima la sua mobilità speciale. La sua posizione per il Blast può quindi essere diversa da quella vista durante il Planning.
+Wraith esegue prima la sua mobilità speciale. La sua posizione per il Blast può quindi essere diversa da quella vista durante il Planning.
 
 Le unità che hanno pianificato **solo Move normale non si muovono ancora**.
 
 ## Blast
 
-Flux e gli altri attaccanti risolvono le loro azioni offensive secondo priorità e regole di targeting.
+Gadget e gli altri attaccanti risolvono le loro azioni offensive secondo priorità e regole di targeting.
 
 Questo significa che un nemico che aveva pianificato un normale Move è ancora nella posizione pre-Move durante il Blast, salvo che un Dash, una reazione o uno spostamento forzato lo abbia già mosso.
 

@@ -5,7 +5,7 @@ Questa cartella contiene le pagine personaggio di RefactorTactics.
 ## Struttura
 
 ```text
-v0.1/        Flux · Riva · Bastion · Vektor
+v0.1/        Gadget · Phase · Riktor · Wraith
 v0.2/        Steel · Aurora · Murdock · Kwang
 candidates/  34 asset Paragon candidati
 images/      card / screenshot dei personaggi

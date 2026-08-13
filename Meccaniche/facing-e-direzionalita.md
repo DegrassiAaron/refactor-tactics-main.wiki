@@ -65,12 +65,12 @@ E ogni personaggio ha **due** valori, perché muoversi e scattare non sono la st
 
 | Personaggio | Alla fine di un Move | Alla fine di un Dash |
 |---|---:|---:|
-| Flux | 2 | 2 |
-| Riva | 2 | 3 |
-| Bastion | 1 | 0 |
-| Vektor | 3 | 3 |
+| Gadget | 2 | 2 |
+| Phase | 2 | 3 |
+| Riktor | 1 | 0 |
+| Wraith | 3 | 3 |
 
-Bastion è pesante: chiude una carica guardando dove è andato, e basta. Vektor si gira come vuole. Riva è
+Riktor è pesante: chiude una carica guardando dove è andato, e basta. Wraith si gira come vuole. Phase è
 fluida soprattutto quando scatta.
 
 > ⚠️ Sono **valori di partenza**, non bilanciamento definitivo: cambieranno col playtest.
@@ -119,8 +119,8 @@ Due percorsi che finiscono nello stesso esagono **non** ti lasciano nello stesso
 diverso, l'ultimo passo è diverso, e quindi lo sono le direzioni fra cui puoi scegliere.
 
 Per questo un percorso un po' più lungo può essere la mossa migliore: se ti fa entrare nella cella dal lato
-giusto, ci arrivi guardando dove serve. Quanto la cosa ti pesi dipende dal personaggio — Bastion, che alla
-fine di un Move si gira di un solo step, deve pianificare l'ingresso; Vektor no.
+giusto, ci arrivi guardando dove serve. Quanto la cosa ti pesi dipende dal personaggio — Riktor, che alla
+fine di un Move si gira di un solo step, deve pianificare l'ingresso; Wraith no.
 
 Un percorso leggermente più lungo può valere di più, se ti fa arrivare guardando dalla parte giusta.
 

@@ -1,19 +1,19 @@
-# Riva
+# Phase
 
 > **Asset base:** Paragon — Phase  
 > **Hero_Key:** `ASSET_RIVA`  
 > **RT Character ID:** `Hero.Riva`  
 > **Release:** `v0.1`  
 > **Roster status:** Release v0.1  
-> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Phase** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità di Riva.
+> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Phase** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità del personaggio.
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
-![Riva — manipolatrice dell'acqua, supporto e controllo](images/roster/27_riva-card-v0.1.png)
+![Phase — manipolatrice dell'acqua, supporto e controllo](images/roster/27_riva-card-v0.1.png)
 
 ## Profilo tattico
 
-![Riva — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg)
+![Phase — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg)
 
 La forma conta più dei singoli valori: dice **come si gioca**, non quanto è forte. I punteggi si
 calcolano dal catalogo eroi a ogni generazione e non si correggono a mano — si corregge il catalogo,
@@ -60,15 +60,15 @@ Support/controller dell'acqua: bagna bersagli, cura, riposiziona e prepara il te
 
 ### Descrizione della meccanica
 
-**Water Shaping** fa di Riva il principale personaggio di setup ambientale della v0.1. La sua acqua non è solo un tema visivo: serve a applicare `Wet`, spostare unità, sostenere gli alleati e preparare interazioni successive, soprattutto con l'elettricità.
+**Water Shaping** fa di Phase il principale personaggio di setup ambientale della v0.1. La sua acqua non è solo un tema visivo: serve a applicare `Wet`, spostare unità, sostenere gli alleati e preparare interazioni successive, soprattutto con l'elettricità.
 
 La **Riserva Idrica** ha cap 4 e recupera 1 tramite interazioni con l'acqua; il valore iniziale non è ancora specificato. Il kit alterna effetti immediati (`PressureJet`, `CircularTide`) a trasformazioni del campo (`FluidTrail`, `MistVeil`) e a un riposizionamento reattivo (`FlowReaction`, rinviato a E14).
 
-Il suo payoff cresce quando la squadra sfrutta le celle e gli stati che Riva ha preparato. Il controgioco consiste nel non restare nelle zone predisposte, interrompere la continuità del setup e sfruttare il fatto che l'acqua può diventare un vettore utile anche all'elettricità avversaria.
+Il suo payoff cresce quando la squadra sfrutta le celle e gli stati che Phase ha preparato. Il controgioco consiste nel non restare nelle zone predisposte, interrompere la continuità del setup e sfruttare il fatto che l'acqua può diventare un vettore utile anche all'elettricità avversaria.
 
 ### Lettura tattica
 
-**Obiettivo del giocatore.** Creare valore di squadra attraverso `Wet`, spinta, cura, acqua e fumo. Riva è più efficace quando il turno successivo o un alleato possono sfruttare ciò che ha preparato.
+**Obiettivo del giocatore.** Creare valore di squadra attraverso `Wet`, spinta, cura, acqua e fumo. Phase è più efficace quando il turno successivo o un alleato possono sfruttare ciò che ha preparato.
 
 **Counterplay / rischio.** Il setup può essere evitato o sfruttato dall'avversario. Inoltre `FlowReaction` non è ancora attiva nella v0.1 corrente perché dipende dalle decision boundary di E14.
 
@@ -170,7 +170,7 @@ Il suo payoff cresce quando la squadra sfrutta le celle e gli stati che Riva ha 
 
 #### Descrizione
 
-Pressure Jet è l'attacco base tematico di Riva: una linea a range 5 che infligge 16 danni, applica `Wet` per 1 turno e `Push 1`.
+Pressure Jet è l'attacco base tematico di Phase: una linea a range 5 che infligge 16 danni, applica `Wet` per 1 turno e `Push 1`.
 
 | Campo | Valore |
 | --- | --- |
@@ -200,7 +200,7 @@ Fa tre cose con una sola azione leggibile: danno leggero, spostamento e setup. I
 
 #### Descrizione
 
-Circular Tide è l'AoE di supporto di Riva. A range 4 e raggio 1, cura 18 agli alleati e applica `Wet` ai nemici per 1 turno.
+Circular Tide è l'AoE di supporto di Phase. A range 4 e raggio 1, cura 18 agli alleati e applica `Wet` ai nemici per 1 turno.
 
 | Campo | Valore |
 | --- | --- |
@@ -254,7 +254,7 @@ Fluid Trail è un Dash lineare di 3 celle che dovrebbe lasciare acqua lungo il p
 
 #### Uso tattico e limiti
 
-È insieme mobilità e setup: Riva cambia posizione mentre prepara celle utili a Wet, conduzione e controllo ambientale. Il fallback è `Stop` se il Dash non può essere completato.
+È insieme mobilità e setup: Phase cambia posizione mentre prepara celle utili a Wet, conduzione e controllo ambientale. Il fallback è `Stop` se il Dash non può essere completato.
 
 ### Mist Veil
 
@@ -290,7 +290,7 @@ L'effetto dinamico sulla cella è ancora `PARTIAL`; il range 0 corrente è un pl
 
 #### Descrizione
 
-Flow Reaction prevede un `Reposition 1` dopo che Riva subisce un attacco. È una reazione di movimento e quindi richiede una decision boundary durante la resolution.
+Flow Reaction prevede un `Reposition 1` dopo che Phase subisce un attacco. È una reazione di movimento e quindi richiede una decision boundary durante la resolution.
 
 | Campo | Valore |
 | --- | --- |
