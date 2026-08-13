@@ -94,7 +94,7 @@ barra sopra ciascuna unità.
 > Feature: `RT-FEAT-UI-SCREEN-HUD` · Release: `v0.1` · Roadmap: `E11.7`  
 > Stato: **IMPLEMENTING** · Gate: `1/7`  
 > Scenario: `—`  
-> Verificato il `2026-08-12` su `05e65f6`
+> Verificato il `2026-08-13` su `7afe6264`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-UI-SCREEN-HUD -->
 
