@@ -176,7 +176,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 > Stato: **SPECIFIED** · Gate: `1/10`  
 > Scenario: `Spec.TimeBank.GraceDoesNotDrain (pianificato)`  
 > Le **regole** sono decise (2026-08-09); i **valori** restano baseline di playtest. La Wiki non deve pubblicarli come definitivi finché §3.2 non li promuove.  
-> Verificato il `2026-08-09` su `75eb0f3`
+> Verificato il `2026-08-13` su `0cff74e`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-DECISION-TIME-BANK -->
 
