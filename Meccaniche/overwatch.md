@@ -66,7 +66,22 @@ Una Fast Reaction invece chiede una decisione live, ma solo nel punto previsto d
 
 ## Facing
 
-Il modello deciso fa derivare la zona di Overwatch dal facing. Questa dipendenza entra con E16/E13/E14 ed è ancora da implementare.
+La zona che sorvegli **deriva dal tuo orientamento**: non scegli una direzione di guardia separata da quella
+verso cui guardi. Chi arma la guardia decide dove guardare **orientandosi**, e non può girarsi di 180° per
+consumare l'opportunità che stava aspettando dall'altra parte.
+
+![Come il facing controlla l'area e le opportunità di Overwatch](../images/wiki/gameplay/20_facing-overwatch-reaction.png)
+
+Tre cose che il diagramma rende esplicite:
+
+- **linea di vista e rilevamento sono controlli separati** dall'orientamento: stare nel settore giusto non
+  basta se non ti vedo, e vederti non basta se sei fuori dal settore;
+- i trigger si valutano **sui micro-step**, cioè mentre il bersaglio attraversa la zona, non solo dove finisce;
+- l'orientamento che conta è quello del **momento** in cui l'opportunità scatta.
+
+> Il facing è già attivo nella build (E16, chiusa il 2026-08-09); quello che continua a crescere è la
+> **finestra di decisione** che trasforma l'opportunità in una risposta. Vedi
+> [Facing e direzionalità](facing-e-direzionalita.md).
 
 ## Stato di sviluppo
 
