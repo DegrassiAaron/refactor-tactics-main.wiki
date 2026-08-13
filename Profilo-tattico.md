@@ -120,7 +120,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-RATINGS-V01 -->
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CHAR-RADAR-RATINGS-V01` · Release: `future` · Roadmap: `—`  
+> Feature: `RT-FEAT-CHAR-RADAR-RATINGS-V01` · Release: `v0.4` · Roadmap: `E37`  
 > Stato: **DONE** · Gate: `4/4`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `78453953`
@@ -130,7 +130,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-WIKI-CHART-GENERATOR -->
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-WIKI-CHART-GENERATOR` · Release: `future` · Roadmap: `—`  
+> Feature: `RT-FEAT-WIKI-CHART-GENERATOR` · Release: `v0.4` · Roadmap: `E37`  
 > Stato: **DONE** · Gate: `4/4`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `78453953`
@@ -140,7 +140,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-MODEL -->
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CHAR-RADAR-MODEL` · Release: `future` · Roadmap: `—`  
+> Feature: `RT-FEAT-CHAR-RADAR-MODEL` · Release: `v0.4` · Roadmap: `E37`  
 > Stato: **DONE** · Gate: `4/4`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `78453953`

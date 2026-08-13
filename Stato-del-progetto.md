@@ -30,12 +30,12 @@ percentuale: un gate `na` esce dal denominatore invece di gonfiare la frazione.
 
 ## Le feature, in due tagli
 
-**105 feature** · v0.1 **74** · v0.2 **16** · v0.3 **5** · future **10**.
+**107 feature** · v0.1 **74** · v0.2 **16** · v0.3 **5** · v0.4 **4** · v0.5 **1** · v0.6 **1** · v0.7 **1** · v0.8 **1** · future **4**.
 
 | Stato | Quante |
 |---|--:|
-| `IDEA` | 6 |
-| `DESIGNED` | 14 |
+| `IDEA` | 7 |
+| `DESIGNED` | 15 |
 | `SPECIFIED` | 11 |
 | `IMPLEMENTING` | 24 |
 | `TESTABLE` | 7 |
@@ -76,7 +76,7 @@ e' il **tipo di lavoro**, non l'evidenza — `U7` e' `ASSET` e verifica anche du
 | **U20** Confine fra Guard e Brace | `PIE` | ⏳ | verdetto di leggibilita' — un dato per `BAL-1`, non un difetto da correggere |
 | **U21** Luci del graybox e inquadratura della mappa | `PIE` | ⏳ | verdetto su leggibilita' della scena e inquadratura, piu' il livello illuminato committato |
 
-### WAITING — Aspetta qualcosa (5)
+### WAITING — Aspetta qualcosa (6)
 
 | Seduta | Lane | Stato | Produce |
 |---|:--:|:--:|---|
@@ -85,6 +85,7 @@ e' il **tipo di lavoro**, non l'evidenza — `U7` e' `ASSET` e verifica anche du
 | **U14** Ambiente in partita | `PIE` | 🟡 | verdetto sulle regole ambientali e strutturali |
 | **U19** Durata, ritmo e scala | `PIE` | ⏳ | numeri di playtest — non difetti |
 | **U16** Misura dei KPI | `PIE` | 🟡 | numeri reali nella tabella KPI |
+| **U22** Il gesto dell'autore — ghost, snap e Undo del tool Geometry | `PIE` | ⏳ | verdetto su leggibilita' del ghost, percepibilita' dello snap e granularita' dell'Undo |
 
 ## Cosa blocca cosa
 

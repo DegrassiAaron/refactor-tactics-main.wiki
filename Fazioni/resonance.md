@@ -170,7 +170,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-FACTION-SYSTEM -->
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-FACTION-SYSTEM` · Release: `v0.2` · Roadmap: `—`  
+> Feature: `RT-FEAT-FACTION-SYSTEM` · Release: `v0.2` · Roadmap: `E35`  
 > Stato: **DESIGNED** · Gate: `0/7`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`

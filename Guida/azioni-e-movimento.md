@@ -224,7 +224,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-BUDGET -->
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-BUDGET` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Feature: `RT-FEAT-ACTION-BUDGET` · Release: `v0.2` · Roadmap: `E38`  
 > Stato: **DEFERRED** · Gate: `0/9`  
 > Scenario: `—`  
 > Verificato il `—` su `—`
@@ -234,7 +234,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-MOVEMENT-COMPAT -->
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-MOVEMENT-COMPAT` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Feature: `RT-FEAT-ACTION-MOVEMENT-COMPAT` · Release: `v0.2` · Roadmap: `E38`  
 > Stato: **SPECIFIED** · Gate: `1/9`  
 > Scenario: `Spec.ActionEconomy.MoveImpairsPrecision (pianificato)`  
 > Verificato il `—` su `—`

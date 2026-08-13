@@ -76,7 +76,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PLAN-VALIDATION -->
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-PLAN-VALIDATION` · Release: `v0.2` · Roadmap: `fuori scope`  
+> Feature: `RT-FEAT-ACTION-PLAN-VALIDATION` · Release: `v0.2` · Roadmap: `E38`  
 > Stato: **DESIGNED** · Gate: `0/10`  
 > Scenario: `Spec.ActionEconomy.OverwatchReservesMovementSlot (pianificato)`  
 > Verificato il `—` su `—`

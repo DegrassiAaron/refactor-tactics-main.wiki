@@ -11,6 +11,7 @@
 * [[Profilo tattico|Profilo-tattico]]
 * [[FAQ|faq]]
 * [[Glossario|glossario]]
+* [[Percorso di release|Percorso-di-release]]
 * [[Stato delle feature|Stato-delle-feature]]
 * [[Stato del progetto|Stato-del-progetto]]
 

@@ -2,7 +2,7 @@
 
 > `GENERATO` · Vista del **Feature Registry** (`docs/roadmap/feature-registry.yaml` nel repository del gioco).
 > Non modificare a mano: si rigenera con `python scripts/feature_registry.py wiki`.
-> Feature tracciate: **105** · Ultimo audit completo: **2026-08-08** su `2094b86`.
+> Feature tracciate: **107** · Ultimo audit completo: **2026-08-08** su `2094b86`.
 
 Questa pagina dice **cosa esiste davvero**. Una meccanica descritta altrove nella Wiki e
 marcata qui come `SPECIFIED` o `DESIGNED` e' progettata, non giocabile: la Wiki racconta
@@ -147,7 +147,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-TOOL-BALANCE-GROUND` | Banco di prova del bilanciamento | E1.2 | **IMPLEMENTING** | 3/6 | — |
 | `RT-FEAT-TOOL-DEBUG-CONSOLE` | Comandi console rt.Debug e rt.Test | E11.4 | **IMPLEMENTING** | 3/6 | — |
 | `RT-FEAT-TOOL-MAP-EDITOR` | Editor mode della mappa esagonale | M9 | **INTEGRATED** | 5/6 | — |
-| `RT-FEAT-TOOL-MAP-GEOMETRY` | Geometria architettonica quantizzata e cottura in dati di cella | M9 | **IMPLEMENTING** | 3/7 | `Spec.Map.ConstrainedCellCostsMore` |
+| `RT-FEAT-TOOL-MAP-GEOMETRY` | Geometria architettonica quantizzata e cottura in dati di cella | M9 | **IMPLEMENTING** | 4/7 | `Spec.Map.ConstrainedCellCostsMore` |
 | `RT-FEAT-TOOL-VALIDATION` | Validator di dati, mappe e documenti | E1.4 | **DONE** | 5/5 | — |
 
 ### UI
@@ -171,20 +171,20 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-ACTION-BUDGET` | Capacita' d'azione del turno: slot o budget numerico | fuori scope | **DEFERRED** | 0/9 | — |
-| `RT-FEAT-ACTION-MOVEMENT-COMPAT` | Compatibilita' abilita' <-> movimento: normale, ridotta, potenziata, bloccata | fuori scope | **SPECIFIED** | 1/9 | _pianificato_ |
-| `RT-FEAT-ACTION-PLAN-VALIDATION` | Validazione del piano in Planning, con reason code deterministico | fuori scope | **DESIGNED** | 0/10 | _pianificato_ |
-| `RT-FEAT-ACTION-SPATIAL-TRANSFER` | Spatial Transfer — cambiare posizione senza percorrere lo spazio | fuori scope | **SPECIFIED** | 1/10 | `Spec.Movement.TeleportSkipsIntermediateCells` |
+| `RT-FEAT-ACTION-BUDGET` | Capacita' d'azione del turno: slot o budget numerico | E38 | **DEFERRED** | 0/9 | — |
+| `RT-FEAT-ACTION-MOVEMENT-COMPAT` | Compatibilita' abilita' <-> movimento: normale, ridotta, potenziata, bloccata | E38 | **SPECIFIED** | 1/9 | _pianificato_ |
+| `RT-FEAT-ACTION-PLAN-VALIDATION` | Validazione del piano in Planning, con reason code deterministico | E38 | **DESIGNED** | 0/10 | _pianificato_ |
+| `RT-FEAT-ACTION-SPATIAL-TRANSFER` | Spatial Transfer — cambiare posizione senza percorrere lo spazio | E39 | **SPECIFIED** | 1/10 | `Spec.Movement.TeleportSkipsIntermediateCells` |
 | `RT-FEAT-ACTION-SUPERS` | Ultimate e azioni ad alto impegno | — | **IMPLEMENTING** | 0/9 | — |
-| `RT-FEAT-STATUS-FRAMEWORK` | Framework degli status — categorie, severity e primitive | fuori scope | **DESIGNED** | 0/9 | — |
+| `RT-FEAT-STATUS-FRAMEWORK` | Framework degli status — categorie, severity e primitive | E36 | **DESIGNED** | 0/9 | — |
 
 ### Characters
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-CHAR-AUXILIARY-UNITS` | Unità ausiliarie (pet, evocazioni, gadget) | — | **DESIGNED** | 0/9 | — |
-| `RT-FEAT-CHAR-TRANSFORMATION` | Stati di personaggio, stance e trasformazioni | — | **IDEA** | 0/9 | — |
-| `RT-FEAT-CHAR-V02-ROSTER` | Roster v0.2 — Steel, Aurora, Murdock, Kwang | — | **DESIGNED** | 0/8 | — |
+| `RT-FEAT-CHAR-TRANSFORMATION` | Stati di personaggio, stance e trasformazioni | — | **DESIGNED** | 0/9 | — |
+| `RT-FEAT-CHAR-V02-ROSTER` | Roster v0.2 — Steel, Aurora, Murdock, Kwang | E35 | **DESIGNED** | 0/8 | — |
 
 ### Core
 
@@ -203,20 +203,20 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-FACTION-SCENARIOS` | Scenari di cooperazione per fazione | — | **DESIGNED** | 0/7 | _pianificato_ |
-| `RT-FEAT-FACTION-SYSTEM` | Fazioni, identità e iconografia | — | **DESIGNED** | 0/7 | — |
+| `RT-FEAT-FACTION-SYSTEM` | Fazioni, identità e iconografia | E35 | **DESIGNED** | 0/7 | — |
 
 ### Map
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-MAP-STANDABILITY` | Standability derivata da anchor, footprint e clearance | — | **DESIGNED** | 0/8 | _pianificato_ |
-| `RT-FEAT-MAP-TRANSITION-CLEARANCE` | Validità della transizione distinta da quella della cella | — | **DESIGNED** | 0/8 | _pianificato_ |
+| `RT-FEAT-MAP-STANDABILITY` | Standability derivata da anchor, footprint e clearance | E23 | **DESIGNED** | 0/8 | _pianificato_ |
+| `RT-FEAT-MAP-TRANSITION-CLEARANCE` | Validità della transizione distinta da quella della cella | E23 | **DESIGNED** | 0/8 | _pianificato_ |
 
 ### Tools
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-BOT-TACTICAL` | Team Planner — piano di squadra, ruoli dinamici e sinergie | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
+| `RT-FEAT-BOT-TACTICAL` | Team Planner — piano di squadra, ruoli dinamici e sinergie | E26 | **DESIGNED** | 0/8 | _pianificato_ |
 
 ## Release v0.3
 
@@ -231,29 +231,69 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-INTENT-CONDITIONAL` | Conditional Intent — un intento con una biforcazione | — | **SPECIFIED** | 1/10 | — |
+| `RT-FEAT-INTENT-CONDITIONAL` | Conditional Intent — un intento con una biforcazione | E33 | **SPECIFIED** | 1/10 | — |
 
 ### Tools
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-BOT-BELIEF` | Belief — celle plausibili, decadimento e minaccia proiettata | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
-| `RT-FEAT-BOT-PREDICTIVE` | Scenari nemici plausibili e piano robusto | fuori scope | **DESIGNED** | 0/8 | _pianificato_ |
+| `RT-FEAT-BOT-BELIEF` | Belief — celle plausibili, decadimento e minaccia proiettata | E27 | **DESIGNED** | 0/8 | _pianificato_ |
+| `RT-FEAT-BOT-PREDICTIVE` | Scenari nemici plausibili e piano robusto | E28 | **DESIGNED** | 0/8 | _pianificato_ |
 
-## Oltre la v0.4
+## Release v0.4
 
 ### Characters
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-CHAR-RADAR-MODEL` | Modello dei radar di profilo — Profile e Balance | — | **DONE** | 4/4 | — |
-| `RT-FEAT-CHAR-RADAR-RATINGS-V01` | Rubrica — i rating derivati dal catalogo eroi | — | **DONE** | 4/4 | — |
+| `RT-FEAT-CHAR-RADAR-MODEL` | Modello dei radar di profilo — Profile e Balance | E37 | **DONE** | 4/4 | — |
+| `RT-FEAT-CHAR-RADAR-RATINGS-V01` | Rubrica — i rating derivati dal catalogo eroi | E37 | **DONE** | 4/4 | — |
 
 ### Gameplay
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-CHARACTER-STATE` | Character State / Configuration System | — | **SPECIFIED** | 1/10 | _pianificato_ |
+| `RT-FEAT-CHARACTER-STATE` | Character State / Configuration System | E34 | **SPECIFIED** | 1/10 | _pianificato_ |
+
+### Tools
+
+| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
+|---|---|---|---|---:|---|
+| `RT-FEAT-WIKI-CHART-GENERATOR` | Generatore SVG deterministico dei radar | E37 | **DONE** | 4/4 | — |
+
+## Release v0.5
+
+### Networking
+
+| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
+|---|---|---|---|---:|---|
+| `RT-FEAT-NET-AUTHORITY` | Multiplayer con autorità server | E40 | **SPECIFIED** | 1/8 | — |
+
+## Release v0.6
+
+### Actions
+
+| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
+|---|---|---|---|---:|---|
+| `RT-FEAT-ABILITY-RUNTIME` | Runtime delle abilita' — GAS come esecutore, non come autorita' | E41 | **IDEA** | 0/10 | — |
+
+## Release v0.7
+
+### Networking
+
+| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
+|---|---|---|---|---:|---|
+| `RT-FEAT-NET-DEDICATED` | Dedicated server | E42 | **IDEA** | 0/8 | — |
+
+## Release v0.8
+
+### Tools
+
+| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
+|---|---|---|---|---:|---|
+| `RT-FEAT-BOT-COMPETENCE` | Schema di competenza del bot — cosa il bot sa davvero usare | E43 | **IDEA** | 0/6 | — |
+
+## Oltre la v1.0
 
 ### Map
 
@@ -263,16 +303,8 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-MAP-VERTICALITY` | Verticalita': vault, drop, salita e cadute | — | **IDEA** | 0/9 | — |
 | `RT-FEAT-MAP-WATER-DYNAMICS` | Acqua tattica: profondita', flooding e corrente | — | **IDEA** | 0/9 | — |
 
-### Networking
-
-| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
-|---|---|---|---|---:|---|
-| `RT-FEAT-NET-AUTHORITY` | Multiplayer con autorità server | M10 | **SPECIFIED** | 1/8 | — |
-| `RT-FEAT-NET-DEDICATED` | Dedicated server | — | **IDEA** | 0/8 | — |
-
 ### Tools
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-TOOL-CONTROL-CENTER` | Project Control Center — la UI web del registry | — | **IMPLEMENTING** | 2/6 | — |
-| `RT-FEAT-WIKI-CHART-GENERATOR` | Generatore SVG deterministico dei radar | — | **DONE** | 4/4 | — |
