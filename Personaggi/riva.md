@@ -324,7 +324,7 @@ Per evitare TurnLog falsi è esplicitamente `DEFERRED_E14`: nel dato corrente no
 
 | Reaction_ID | Trigger | Tipo | Finestra_sec_SOURCE | Costo | Priorità | Scelta_A | Scelta_B | Default_Timeout | Tradeoff | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Riva.FlowReaction | Dopo un attacco subito | Movement reaction | 3 | — | 36 | Reposition 1 | Hold | Hold | Movimento dentro decision boundary | DEFERRED_E14 |
+| `Riva.FlowReaction` | Dopo un attacco subito | Movement reaction | 3 | — | 36 | Reposition 1 | Hold | Hold | Movimento dentro decision boundary | DEFERRED_E14 |
 
 > ⚠️ **Review required:** una o più finestre temporali sono valori sorgente/storici. Il modello corrente di Fast Reaction usa una baseline di 3,0 s; questi valori vanno riallineati prima dell'implementazione.
 > `Riva.FlowReaction` — Rinviata a E14; durata 3 s è baseline del modello Fast Reaction, non implementazione corrente.
@@ -361,8 +361,8 @@ Per la v0.1 il workbook assegna agli eroi il **catalogo generico canonico**: var
 
 | Variant_ID | Nome | Vantaggio | Svantaggio | Incompatibile_Con | Specializzazione | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Riva.CircularTide.Healing | Marea curativa | Cura 24 invece di 18 | Non applica Wet ai nemici | Riva.CircularTide.Impact | Support | CANONICAL |
-| Riva.CircularTide.Impact | Marea d'urto | Applica Push 1 ai nemici | Cura solo 10 | Riva.CircularTide.Healing | Control | CANONICAL |
+| `Riva.CircularTide.Healing` | Marea curativa | Cura 24 invece di 18 | Non applica Wet ai nemici | `Riva.CircularTide.Impact` | Support | CANONICAL |
+| `Riva.CircularTide.Impact` | Marea d'urto | Applica Push 1 ai nemici | Cura solo 10 | `Riva.CircularTide.Healing` | Control | CANONICAL |
 
 ## Talenti
 

@@ -325,8 +325,8 @@ Feint è un'azione di controllo predittivo: marca una cella per 1 turno e conced
 
 | Reaction_ID | Trigger | Tipo | Finestra_sec_SOURCE | Costo | Priorità | Scelta_A | Scelta_B | Default_Timeout | Tradeoff | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Vektor.InterceptShot | Nemico entra nella cella/zona controllata | Overwatch | 3 | — | 30 | FIRE | HOLD | HOLD | 16 danni + stop movimento | DEFERRED_E14 |
-| Vektor.Deflection | Subisce un attacco diretto | Deflect | — | — | 15 | Deflect automatico (v0.1 attuale) | — | — | -20 danno sul colpo | IMPLEMENTED |
+| `Vektor.InterceptShot` | Nemico entra nella cella/zona controllata | Overwatch | 3 | — | 30 | FIRE | HOLD | HOLD | 16 danni + stop movimento | DEFERRED_E14 |
+| `Vektor.Deflection` | Subisce un attacco diretto | Deflect | — | — | 15 | Deflect automatico (v0.1 attuale) | — | — | -20 danno sul colpo | IMPLEMENTED |
 
 > ⚠️ **Review required:** una o più finestre temporali sono valori sorgente/storici. Il modello corrente di Fast Reaction usa una baseline di 3,0 s; questi valori vanno riallineati prima dell'implementazione.
 > `Vektor.InterceptShot` — Rinviata a E14; richiede trigger su movimento e decision boundary.
@@ -364,8 +364,8 @@ Per la v0.1 il workbook assegna agli eroi il **catalogo generico canonico**: var
 
 | Variant_ID | Nome | Vantaggio | Svantaggio | Incompatibile_Con | Specializzazione | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Vektor.InterceptShot.Precise | Intercetto preciso | 20 danni | Controlla una sola cella | Vektor.InterceptShot.Extended | Duelist | CANONICAL |
-| Vektor.InterceptShot.Extended | Intercetto esteso | Controlla linea di 3 celle | 14 danni | Vektor.InterceptShot.Precise | Control | CANONICAL |
+| `Vektor.InterceptShot.Precise` | Intercetto preciso | 20 danni | Controlla una sola cella | `Vektor.InterceptShot.Extended` | Duelist | CANONICAL |
+| `Vektor.InterceptShot.Extended` | Intercetto esteso | Controlla linea di 3 celle | 14 danni | `Vektor.InterceptShot.Precise` | Control | CANONICAL |
 
 ## Talenti
 

@@ -325,7 +325,7 @@ Nella v0.1 attuale è una reazione deterministica che riusa `Action.Counter`; no
 
 | Reaction_ID | Trigger | Tipo | Finestra_sec_SOURCE | Costo | Priorità | Scelta_A | Scelta_B | Default_Timeout | Tradeoff | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Flux.ReactiveCapacitor | Subisce un attacco diretto | Counter | — | — | 20 | Commit automatico (v0.1 attuale) | — | — | Scudo 15 + 10 danni all'attaccante | IMPLEMENTED |
+| `Flux.ReactiveCapacitor` | Subisce un attacco diretto | Counter | — | — | 20 | Commit automatico (v0.1 attuale) | — | — | Scudo 15 + 10 danni all'attaccante | IMPLEMENTED |
 
 > `Flux.ReactiveCapacitor` — Reazione deterministica attuale: nessuna finestra live; il modello opportunity→commit arriva con E14.
 
@@ -361,8 +361,8 @@ Per la v0.1 il workbook assegna agli eroi il **catalogo generico canonico**: var
 
 | Variant_ID | Nome | Vantaggio | Svantaggio | Incompatibile_Con | Specializzazione | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Flux.LinearDischarge.Concentrated | Scarica concentrata | +6 danni (30 totali) | Non si propaga a un secondo bersaglio | Flux.LinearDischarge.Branched | Burst | CANONICAL |
-| Flux.LinearDischarge.Branched | Scarica ramificata | Un bersaglio aggiuntivo | −6 danni per bersaglio (18 ciascuno) | Flux.LinearDischarge.Concentrated | Multi-target | CANONICAL |
+| `Flux.LinearDischarge.Concentrated` | Scarica concentrata | +6 danni (30 totali) | Non si propaga a un secondo bersaglio | `Flux.LinearDischarge.Branched` | Burst | CANONICAL |
+| `Flux.LinearDischarge.Branched` | Scarica ramificata | Un bersaglio aggiuntivo | −6 danni per bersaglio (18 ciascuno) | `Flux.LinearDischarge.Concentrated` | Multi-target | CANONICAL |
 
 ## Talenti
 

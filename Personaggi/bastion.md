@@ -324,7 +324,7 @@ Interposition è la reazione firma di protezione: quando un alleato entro 2 cell
 
 | Reaction_ID | Trigger | Tipo | Finestra_sec_SOURCE | Costo | Priorità | Scelta_A | Scelta_B | Default_Timeout | Tradeoff | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bastion.Interposition | Alleato entro 2 celle bersagliato da attacco diretto | Intercept | — | — | 10 | Intercept automatico (v0.1 attuale) | — | — | Riktor diventa bersaglio | IMPLEMENTED |
+| `Bastion.Interposition` | Alleato entro 2 celle bersagliato da attacco diretto | Intercept | — | — | 10 | Intercept automatico (v0.1 attuale) | — | — | Riktor diventa bersaglio | IMPLEMENTED |
 
 > `Bastion.Interposition` — Reazione deterministica attuale; nessuna finestra live.
 
@@ -360,8 +360,8 @@ Per la v0.1 il workbook assegna agli eroi il **catalogo generico canonico**: var
 
 | Variant_ID | Nome | Vantaggio | Svantaggio | Incompatibile_Con | Specializzazione | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Bastion.KineticPanel.Reinforced | Pannello rinforzato | Integrità 45 | Durata 1 turno | Bastion.KineticPanel.Adaptive | Guardian | CANONICAL |
-| Bastion.KineticPanel.Adaptive | Pannello adattivo | 1 rotazione gratuita | Integrità 25 | Bastion.KineticPanel.Reinforced | Controller | CANONICAL |
+| `Bastion.KineticPanel.Reinforced` | Pannello rinforzato | Integrità 45 | Durata 1 turno | `Bastion.KineticPanel.Adaptive` | Guardian | CANONICAL |
+| `Bastion.KineticPanel.Adaptive` | Pannello adattivo | 1 rotazione gratuita | Integrità 25 | `Bastion.KineticPanel.Reinforced` | Controller | CANONICAL |
 
 ## Talenti
 
