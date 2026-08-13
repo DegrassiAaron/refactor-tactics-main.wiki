@@ -30,12 +30,12 @@ percentuale: un gate `na` esce dal denominatore invece di gonfiare la frazione.
 
 ## Le feature, in due tagli
 
-**107 feature** · v0.1 **74** · v0.2 **16** · v0.3 **5** · v0.4 **4** · v0.5 **1** · v0.6 **1** · v0.7 **1** · v0.8 **1** · future **4**.
+**110 feature** · v0.1 **74** · v0.2 **19** · v0.3 **5** · v0.4 **4** · v0.5 **1** · v0.6 **1** · v0.7 **1** · v0.8 **1** · future **4**.
 
 | Stato | Quante |
 |---|--:|
 | `IDEA` | 7 |
-| `DESIGNED` | 15 |
+| `DESIGNED` | 18 |
 | `SPECIFIED` | 11 |
 | `IMPLEMENTING` | 24 |
 | `TESTABLE` | 7 |
@@ -236,7 +236,7 @@ portera'**, che e' l'unica cosa che nessun'altra fonte sapeva.
 
 ## Diagnostica
 
-**0 errori** · **35 warning** dal validator del registry. Un errore fa fallire il gate e blocca la consegna; un warning e' una lacuna dichiarata.
+**0 errori** · **36 warning** dal validator del registry. Un errore fa fallire il gate e blocca la consegna; un warning e' una lacuna dichiarata.
 
 ---
 

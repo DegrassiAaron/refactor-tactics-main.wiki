@@ -2,7 +2,7 @@
 
 > `GENERATO` · Vista del **Feature Registry** (`docs/roadmap/feature-registry.yaml` nel repository del gioco).
 > Non modificare a mano: si rigenera con `python scripts/feature_registry.py wiki`.
-> Feature tracciate: **107** · Ultimo audit completo: **2026-08-08** su `2094b86`.
+> Feature tracciate: **110** · Ultimo audit completo: **2026-08-08** su `2094b86`.
 
 Questa pagina dice **cosa esiste davvero**. Una meccanica descritta altrove nella Wiki e
 marcata qui come `SPECIFIED` o `DESIGNED` e' progettata, non giocabile: la Wiki racconta
@@ -209,14 +209,22 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-MAP-STANDABILITY` | Standability derivata da anchor, footprint e clearance | E23 | **DESIGNED** | 0/8 | _pianificato_ |
-| `RT-FEAT-MAP-TRANSITION-CLEARANCE` | Validità della transizione distinta da quella della cella | E23 | **DESIGNED** | 0/8 | _pianificato_ |
+| `RT-FEAT-MAP-INTERACTION-GRAPH` | Interaction graph: la relazione sorgente -> bersaglio e' un dato | E23.4 | **DESIGNED** | 0/10 | _pianificato_ |
+| `RT-FEAT-MAP-STANDABILITY` | Standability derivata da anchor, footprint e clearance | E23.6 | **DESIGNED** | 0/8 | _pianificato_ |
+| `RT-FEAT-MAP-STRUCTURE-IDENTITY` | Identita' stabile di una struttura attraverso cook, scenari e replay | E23.3 | **DESIGNED** | 0/8 | — |
+| `RT-FEAT-MAP-TRANSITION-CLEARANCE` | Validità della transizione distinta da quella della cella | E23.7 | **DESIGNED** | 0/8 | _pianificato_ |
 
 ### Tools
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-BOT-TACTICAL` | Team Planner — piano di squadra, ruoli dinamici e sinergie | E26 | **DESIGNED** | 0/8 | _pianificato_ |
+
+### UI
+
+| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
+|---|---|---|---|---:|---|
+| `RT-FEAT-UI-STRUCTURE-READABILITY` | Leggibilita' delle strutture: etichette tattiche e relazioni sorgente/bersaglio | E23.5 | **DESIGNED** | 0/7 | — |
 
 ## Release v0.3
 

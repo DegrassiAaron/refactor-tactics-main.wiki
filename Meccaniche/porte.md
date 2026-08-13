@@ -4,6 +4,17 @@
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-STRUCTURE-READABILITY -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-UI-STRUCTURE-READABILITY` · Release: `v0.2` · Roadmap: `E23.5`  
+> Stato: **DESIGNED** · Gate: `0/7`  
+> Scenario: `—`  
+> La pagina descrive che cosa fa una porta; le etichette tattiche e il legame con chi la comanda non esistono ancora.  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-STRUCTURE-READABILITY -->
+
 ## In breve
 
 Una porta è una barriera su un **bordo tra due celle adiacenti**. Non è una cella e non è un ponte.
