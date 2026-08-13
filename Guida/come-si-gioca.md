@@ -10,7 +10,7 @@
 > Feature: `RT-FEAT-UI-POINTER-INTERACTION` · Release: `v0.1` · Roadmap: `E11.8`  
 > Stato: **SPECIFIED** · Gate: `1/8`  
 > Scenario: `Visual.UI.SelectMoveCancel (pianificato)`  
-> Verificato il `2026-08-12` su `ee0da4b3`
+> Verificato il `2026-08-13` su `3cec1d57`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-UI-POINTER-INTERACTION -->
 
