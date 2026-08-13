@@ -103,24 +103,9 @@ La fetta «THIN_SLICE» dell'execution graph: **20 nodi**, **11 dipendenze dure*
 > siano liberi perche' **dipendono** da uno di stato ignoto. Chi non ha prerequisiti
 > resta `READY` anche senza stato proprio, perche' nulla lo trattiene comunque.
 
-```mermaid
-flowchart LR
-  A[164 DONE] --> B[165 READY]
-  B --> C[512 BLOCKED]
-```
+> 🖼 **Il diagramma** delle stesse dipendenze sta in [`docs/roadmap/execution-map.md`](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/roadmap/execution-map.md), nel repository: GitHub rende Mermaid nei file versionati ma **non nelle pagine Wiki**, dove uscirebbe come codice sorgente.
 
-**Come si legge.** Freccia piena `==>` una dipendenza dura: finche' l'origine non e' fatta,
-la destinazione non puo' cominciare. Freccia tratteggiata un legame che **non blocca** —
-`follows` e' ordine consigliato, `related` navigazione, `implements`/`verifies` dicono chi
-realizza e chi giudica. Il cerchietto attaccato a un nodo e' un **lato libero**: a sinistra
-vuol dire che niente lo trattiene, a destra che non sblocca niente di dichiarato.
-
-La **forma** dice chi deve intervenire: rettangolo `CODE` (repository), rettangolo doppio
-`ASSET` (un asset da costruire e committare), rettangolo arrotondato `PIE` (un verdetto
-davanti all'editor). Il colore ripete la readiness, che e' scritta dentro ogni nodo: serve
-a scorrere la figura, non a decodificarla.
-
-### Le stesse dipendenze, in tabella
+### Le dipendenze, in tabella
 
 | Nodo | Lane | Dominio | Readiness | Dipende da | Abilita |
 |---|:--:|---|:--:|---|---|
