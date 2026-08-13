@@ -4,6 +4,16 @@
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-MAP-GEOMETRY -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-TOOL-MAP-GEOMETRY` · Release: `v0.1` · Roadmap: `M9`  
+> Stato: **IMPLEMENTING** · Gate: `3/7`  
+> Scenario: `Spec.Map.ConstrainedCellCostsMore`  
+> Verificato il `2026-08-13` su `05bbe3dc`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-MAP-GEOMETRY -->
+
 ## In breve
 
 > **La griglia esagonale dice dove una unità può stare e come può spostarsi. Non dice che forma devono avere muri, stanze, edifici e porte.**
@@ -68,6 +78,37 @@ Il muro taglia un **angolo** dell'esagono, cioè la parte che l'ingombro non usa
 Qui il muro entra nel **nucleo** della cella: tocca il cerchio, non solo un angolo.
 
 **Cella non valida.** Nessuna mezza cella, nessun «ci sto di sguincio».
+
+## Sei direzioni per muoversi, dodici spicchi per misurare
+
+Sono due cose diverse, e confonderle è l'equivoco più facile di questa pagina.
+
+Un personaggio si muove — e guarda, e si copre — in **sei** direzioni: sono i sei lati dell'esagono, e non
+diventano mai sette né dodici.
+
+I **dodici spicchi** servono a un'altra domanda: *quanto* un muro invade la cella, e da che parte. Immagina di
+tagliare l'esagono come una torta, in dodici fette da 30 gradi ciascuna, e di contare quante fette il muro
+tocca.
+
+```text
+        una fetta toccata          metà delle fette toccate
+      ╱‾‾‾‾‾╲                    ╱‾‾‾‾‾╲
+     │   ▨   │                  │▨▨▨▨▨  │
+      ╲_____╱                    ╲_____╱
+     cella larga                cella stretta
+     si passa senza problemi    passarci costa di più
+```
+
+Il risultato non è «sì o no»: è **quanto la cella è stretta**. Una cella appena sfiorata si attraversa come
+se niente fosse; una cella molto invasa resta percorribile ma **costa di più**, perché ci si passa di
+traverso.
+
+> **Perché contare le fette invece di misurare l'area?** Perché il conto deve dare lo **stesso** risultato su
+> ogni computer, sempre. Dodici fette si contano con dodici sì/no — non con una percentuale che due macchine
+> potrebbero arrotondare in modo diverso, e che renderebbe un replay diverso dalla partita che rappresenta.
+
+Le fette **non** sono direzioni: non ci si muove verso una fetta, non ci si copre da una fetta. Sono un
+righello, e servono solo a misurare.
 
 ## Due celle buone, passaggio chiuso
 
