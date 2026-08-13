@@ -79,36 +79,41 @@ Qui il muro entra nel **nucleo** della cella: tocca il cerchio, non solo un ango
 
 **Cella non valida.** Nessuna mezza cella, nessun «ci sto di sguincio».
 
-## Sei direzioni per muoversi, dodici spicchi per misurare
+## Libera, ingombrata o piena
 
-Sono due cose diverse, e confonderle è l'equivoco più facile di questa pagina.
+Un muro dice **da che parte non si passa**. Ma dentro una cella ci può essere anche *roba*: una cassa, una
+colonna, un macchinario, detriti. Quella non chiude un lato — **toglie spazio**.
 
-Un personaggio si muove — e guarda, e si copre — in **sei** direzioni: sono i sei lati dell'esagono, e non
-diventano mai sette né dodici.
+Per questo una cella ha tre stati, e non due:
 
-I **dodici spicchi** servono a un'altra domanda: *quanto* un muro invade la cella, e da che parte. Immagina di
-tagliare l'esagono come una torta, in dodici fette da 30 gradi ciascuna, e di contare quante fette il muro
-tocca.
+| | Cosa vuol dire | In partita |
+|---|---|---|
+| **Libera** | c'è posto | ci si passa senza pagare nulla |
+| **Ingombrata** | c'è posto, ma stretto | ci si passa, e **costa di più** |
+| **Piena** | non c'è posto | non ci si passa |
 
 ```text
-        una fetta toccata          metà delle fette toccate
-      ╱‾‾‾‾‾╲                    ╱‾‾‾‾‾╲
-     │   ▨   │                  │▨▨▨▨▨  │
-      ╲_____╱                    ╲_____╱
-     cella larga                cella stretta
-     si passa senza problemi    passarci costa di più
+      ╱‾‾‾‾‾╲          ╱‾‾‾‾‾╲          ╱‾‾‾‾‾╲
+     │       │        │  ▨    │        │ ▨▨▨▨▨ │
+      ╲_____╱          ╲_____╱          ╲_____╱
+       libera          ingombrata         piena
 ```
 
-Il risultato non è «sì o no»: è **quanto la cella è stretta**. Una cella appena sfiorata si attraversa come
-se niente fosse; una cella molto invasa resta percorribile ma **costa di più**, perché ci si passa di
-traverso.
+**I muri non contano in questo conto.** Un muro sta *fra* due celle, non dentro: è spesso quanto una linea
+disegnata, e non è lui a toglierti spazio. Sono le cose con un volume — quelle che il gioco chiama *entità* —
+a riempire una cella: unità, materiali, oggetti interattivi, arredo.
+
+### Come si misura «quanto»
+
+Immagina di tagliare l'esagono come una torta, in **dodici fette** da 30 gradi. Si conta in quante fette c'è
+qualcosa dentro: poche fette e la cella è libera, molte e diventa piena.
 
 > **Perché contare le fette invece di misurare l'area?** Perché il conto deve dare lo **stesso** risultato su
 > ogni computer, sempre. Dodici fette si contano con dodici sì/no — non con una percentuale che due macchine
 > potrebbero arrotondare in modo diverso, e che renderebbe un replay diverso dalla partita che rappresenta.
 
-Le fette **non** sono direzioni: non ci si muove verso una fetta, non ci si copre da una fetta. Sono un
-righello, e servono solo a misurare.
+⚠️ **Le fette non sono direzioni.** Un personaggio si muove, guarda e si copre in **sei** direzioni — i sei
+lati dell'esagono — e non diventano mai dodici. Le fette sono un righello, e servono solo a misurare.
 
 ## Due celle buone, passaggio chiuso
 
