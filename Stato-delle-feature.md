@@ -43,7 +43,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-CHAR-PRESENTATION` | Presentazione dei personaggi (mesh, animazioni, anelli) | E21.1, E21.2, E21.3 | **IMPLEMENTING** | 1/7 | — |
+| `RT-FEAT-CHAR-PRESENTATION` | Presentazione dei personaggi (mesh, animazioni, anelli) | E21.1, E21.2, E21.3 · M8 | **IMPLEMENTING** | 1/7 | — |
 | `RT-FEAT-CHAR-V01-ROSTER` | Roster v0.1 — Gadget, Phase, Riktor, Wraith | E6.1, E6.2, E6.3, E6.4, E6.5, E6.6, E6.7 | **INTEGRATED** | 6/8 | `Combat.BasicAttack` · `Visual.Reaction.Interposition` |
 
 ### Core
@@ -267,7 +267,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
-| `RT-FEAT-NET-AUTHORITY` | Multiplayer con autorità server | E40 | **SPECIFIED** | 1/8 | — |
+| `RT-FEAT-NET-AUTHORITY` | Multiplayer con autorità server | E40 · M10 | **SPECIFIED** | 1/8 | — |
 
 ## Release v0.6
 
