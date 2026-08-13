@@ -103,6 +103,99 @@ La fetta «THIN_SLICE» dell'execution graph: **20 nodi**, **11 dipendenze dure*
 > siano liberi perche' **dipendono** da uno di stato ignoto. Chi non ha prerequisiti
 > resta `READY` anche senza stato proprio, perche' nulla lo trattiene comunque.
 
+```mermaid
+flowchart LR
+  issue_164["✅ #164<br/>DONE"]
+  i_issue_164(("&nbsp;")) -.- issue_164
+  issue_165["#165<br/>READY"]
+  issue_166["#166<br/>UNKNOWN"]
+  issue_166 -.- o_issue_166(("&nbsp;"))
+  issue_314["#314<br/>UNKNOWN"]
+  issue_314 -.- o_issue_314(("&nbsp;"))
+  issue_319["#319<br/>READY"]
+  i_issue_319(("&nbsp;")) -.- issue_319
+  issue_319 -.- o_issue_319(("&nbsp;"))
+  issue_512["🟡 #512<br/>BLOCKED"]
+  issue_66["✅ #66<br/>DONE"]
+  i_issue_66(("&nbsp;")) -.- issue_66
+  issue_75["#75<br/>READY"]
+  i_issue_75(("&nbsp;")) -.- issue_75
+  issue_170["#170<br/>BLOCKED"]
+  issue_171(["#171<br/>UNKNOWN"])
+  issue_171 -.- o_issue_171(("&nbsp;"))
+  issue_625["#625<br/>READY"]
+  i_issue_625(("&nbsp;")) -.- issue_625
+  issue_625 -.- o_issue_625(("&nbsp;"))
+  issue_649["#649<br/>READY"]
+  i_issue_649(("&nbsp;")) -.- issue_649
+  issue_649 -.- o_issue_649(("&nbsp;"))
+  issue_687["#687<br/>READY"]
+  i_issue_687(("&nbsp;")) -.- issue_687
+  issue_687 -.- o_issue_687(("&nbsp;"))
+  issue_287["#287<br/>READY"]
+  i_issue_287(("&nbsp;")) -.- issue_287
+  issue_288["#288<br/>UNKNOWN"]
+  issue_288 -.- o_issue_288(("&nbsp;"))
+  issue_289["#289<br/>UNKNOWN"]
+  issue_289 -.- o_issue_289(("&nbsp;"))
+  issue_593["#593<br/>READY"]
+  i_issue_593(("&nbsp;")) -.- issue_593
+  issue_593 -.- o_issue_593(("&nbsp;"))
+  session_U7[["🟡 U7<br/>READY"]]
+  i_session_U7(("&nbsp;")) -.- session_U7
+  session_U7 -.- o_session_U7(("&nbsp;"))
+  session_U8[["⏳ U8<br/>READY"]]
+  i_session_U8(("&nbsp;")) -.- session_U8
+  session_U8 -.- o_session_U8(("&nbsp;"))
+  session_U9(["🟡 U9<br/>READY"])
+  i_session_U9(("&nbsp;")) -.- session_U9
+  session_U9 -.- o_session_U9(("&nbsp;"))
+  issue_164 ==> issue_165
+  issue_165 ==> issue_166
+  issue_165 ==> issue_314
+  issue_165 ==> issue_512
+  issue_512 ==> issue_170
+  issue_66 ==> issue_170
+  issue_75 ==> issue_170
+  issue_170 ==> issue_171
+  issue_287 ==> issue_288
+  issue_287 ==> issue_289
+  issue_166 -. follows .-> issue_314
+  issue_314 -. follows .-> issue_319
+  issue_625 -. follows .-> issue_170
+  issue_593 -. related .-> session_U7
+  issue_593 -. related .-> session_U9
+  issue_649 -. related .-> issue_170
+  issue_687 -. related .-> issue_170
+  session_U7 -. implements .-> issue_287
+  session_U8 -. implements .-> issue_288
+  session_U9 -. verifies .-> issue_289
+  classDef ready fill:#173a2a,stroke:#4ec98a,color:#e6e9ef;
+  classDef blocked fill:#3a1f22,stroke:#e06c75,color:#e6e9ef;
+  classDef waiting fill:#3a3320,stroke:#e0b050,color:#e6e9ef;
+  classDef done fill:#1e2b24,stroke:#4ec98a,color:#99a1b3;
+  classDef unknown fill:#22262f,stroke:#4a5162,color:#99a1b3;
+  classDef stub fill:none,stroke:#5a6273,stroke-dasharray:2 3;
+  class issue_164,issue_66 done;
+  class issue_165,issue_319,issue_75,issue_625,issue_649,issue_687,issue_287,issue_593,session_U7,session_U8,session_U9 ready;
+  class issue_166,issue_314,issue_171,issue_288,issue_289 unknown;
+  class issue_512,issue_170 blocked;
+  class i_issue_164,o_issue_166,o_issue_314,i_issue_319,o_issue_319,i_issue_66,i_issue_75,o_issue_171,i_issue_625,o_issue_625,i_issue_649,o_issue_649,i_issue_687,o_issue_687,i_issue_287,o_issue_288,o_issue_289,i_issue_593,o_issue_593,i_session_U7,o_session_U7,i_session_U8,o_session_U8,i_session_U9,o_session_U9 stub;
+```
+
+**Come si legge.** Freccia piena `==>` una dipendenza dura: finche' l'origine non e' fatta,
+la destinazione non puo' cominciare. Freccia tratteggiata un legame che **non blocca** —
+`follows` e' ordine consigliato, `related` navigazione, `implements`/`verifies` dicono chi
+realizza e chi giudica. Il cerchietto attaccato a un nodo e' un **lato libero**: a sinistra
+vuol dire che niente lo trattiene, a destra che non sblocca niente di dichiarato.
+
+La **forma** dice chi deve intervenire: rettangolo `CODE` (repository), rettangolo doppio
+`ASSET` (un asset da costruire e committare), rettangolo arrotondato `PIE` (un verdetto
+davanti all'editor). Il colore ripete la readiness, che e' scritta dentro ogni nodo: serve
+a scorrere la figura, non a decodificarla.
+
+### Le stesse dipendenze, in tabella
+
 | Nodo | Lane | Dominio | Readiness | Dipende da | Abilita |
 |---|:--:|---|:--:|---|---|
 | **#164** | `CODE` | actions_reactions | `DONE` | — | #165 |
