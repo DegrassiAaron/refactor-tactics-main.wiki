@@ -106,50 +106,50 @@ La fetta «THIN_SLICE» dell'execution graph: **20 nodi**, **11 dipendenze dure*
 ```mermaid
 flowchart LR
   issue_164["✅ #164<br/>DONE"]
-  i_issue_164(("&nbsp;")) -.- issue_164
+  i_issue_164((·)) -.- issue_164
   issue_165["#165<br/>READY"]
   issue_166["#166<br/>UNKNOWN"]
-  issue_166 -.- o_issue_166(("&nbsp;"))
+  issue_166 -.- o_issue_166((·))
   issue_314["#314<br/>UNKNOWN"]
-  issue_314 -.- o_issue_314(("&nbsp;"))
+  issue_314 -.- o_issue_314((·))
   issue_319["#319<br/>READY"]
-  i_issue_319(("&nbsp;")) -.- issue_319
-  issue_319 -.- o_issue_319(("&nbsp;"))
+  i_issue_319((·)) -.- issue_319
+  issue_319 -.- o_issue_319((·))
   issue_512["🟡 #512<br/>BLOCKED"]
   issue_66["✅ #66<br/>DONE"]
-  i_issue_66(("&nbsp;")) -.- issue_66
+  i_issue_66((·)) -.- issue_66
   issue_75["#75<br/>READY"]
-  i_issue_75(("&nbsp;")) -.- issue_75
+  i_issue_75((·)) -.- issue_75
   issue_170["#170<br/>BLOCKED"]
   issue_171(["#171<br/>UNKNOWN"])
-  issue_171 -.- o_issue_171(("&nbsp;"))
+  issue_171 -.- o_issue_171((·))
   issue_625["#625<br/>READY"]
-  i_issue_625(("&nbsp;")) -.- issue_625
-  issue_625 -.- o_issue_625(("&nbsp;"))
+  i_issue_625((·)) -.- issue_625
+  issue_625 -.- o_issue_625((·))
   issue_649["#649<br/>READY"]
-  i_issue_649(("&nbsp;")) -.- issue_649
-  issue_649 -.- o_issue_649(("&nbsp;"))
+  i_issue_649((·)) -.- issue_649
+  issue_649 -.- o_issue_649((·))
   issue_687["#687<br/>READY"]
-  i_issue_687(("&nbsp;")) -.- issue_687
-  issue_687 -.- o_issue_687(("&nbsp;"))
+  i_issue_687((·)) -.- issue_687
+  issue_687 -.- o_issue_687((·))
   issue_287["#287<br/>READY"]
-  i_issue_287(("&nbsp;")) -.- issue_287
+  i_issue_287((·)) -.- issue_287
   issue_288["#288<br/>UNKNOWN"]
-  issue_288 -.- o_issue_288(("&nbsp;"))
+  issue_288 -.- o_issue_288((·))
   issue_289["#289<br/>UNKNOWN"]
-  issue_289 -.- o_issue_289(("&nbsp;"))
+  issue_289 -.- o_issue_289((·))
   issue_593["#593<br/>READY"]
-  i_issue_593(("&nbsp;")) -.- issue_593
-  issue_593 -.- o_issue_593(("&nbsp;"))
+  i_issue_593((·)) -.- issue_593
+  issue_593 -.- o_issue_593((·))
   session_U7[["🟡 U7<br/>READY"]]
-  i_session_U7(("&nbsp;")) -.- session_U7
-  session_U7 -.- o_session_U7(("&nbsp;"))
+  i_session_U7((·)) -.- session_U7
+  session_U7 -.- o_session_U7((·))
   session_U8[["⏳ U8<br/>READY"]]
-  i_session_U8(("&nbsp;")) -.- session_U8
-  session_U8 -.- o_session_U8(("&nbsp;"))
+  i_session_U8((·)) -.- session_U8
+  session_U8 -.- o_session_U8((·))
   session_U9(["🟡 U9<br/>READY"])
-  i_session_U9(("&nbsp;")) -.- session_U9
-  session_U9 -.- o_session_U9(("&nbsp;"))
+  i_session_U9((·)) -.- session_U9
+  session_U9 -.- o_session_U9((·))
   issue_164 ==> issue_165
   issue_165 ==> issue_166
   issue_165 ==> issue_314
@@ -175,7 +175,7 @@ flowchart LR
   classDef waiting fill:#3a3320,stroke:#e0b050,color:#e6e9ef;
   classDef done fill:#1e2b24,stroke:#4ec98a,color:#99a1b3;
   classDef unknown fill:#22262f,stroke:#4a5162,color:#99a1b3;
-  classDef stub fill:none,stroke:#5a6273,stroke-dasharray:2 3;
+  classDef stub fill:#0f1115,stroke:#5a6273;
   class issue_164,issue_66 done;
   class issue_165,issue_319,issue_75,issue_625,issue_649,issue_687,issue_287,issue_593,session_U7,session_U8,session_U9 ready;
   class issue_166,issue_314,issue_171,issue_288,issue_289 unknown;
