@@ -1,111 +1,149 @@
 # Gadget
 
-![Gadget — Paragon asset base](images/paragon/gadget.png)
+## Controller · tecnico della conduzione
 
-> 🧩 **Stato RefactorTactics:** `CANDIDATE / SIGNATURE_DEFINED`  
-> **Release:** `UNASSIGNED`  
-> **Roster ufficiale:** `NO`  
-> **Uso corrente:** base visuale del **roster v0.1** ([[Gadget|flux]]) (v0.1, decisione **D-037**). L'asset è impegnato; il concept di Gadget resta un candidato senza release.  
-> **Asset base:** Paragon — Gadget  
-> **RT Character ID:** `TBD`
+> «Il campo lo preparo io. Tu ci cammini dentro.»
 
-## Panoramica
+![Gadget — Controller — Profile Radar: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg)
 
-Nel Character Master Matrix, **Gadget** è uno slot asset Paragon candidato con macro ruolo **Engineer**. La Signature definita è **Device Network**, affiancata da **Remote activation**. Il design è legato ai framework **PersistentEntity, Network, Reaction** e richiede soprattutto **Devices, graph links, remote triggers**. Il kit completo, le statistiche competitive, il CharacterId e la release non sono ancora definiti.
+## Identità
 
-Questa pagina descrive **il concept RefactorTactics**, non il kit originale del MOBA Paragon. L'asset Paragon è la base visiva/animativa; abilità, regole, numeri e identità finale di RefactorTactics devono restare originali e data-driven.
+Gadget non vince lo scontro in cui entra: vince quello che ha preparato due round prima. Rende
+conduttivo il terreno, sfrutta chi si bagna, e trasforma una posizione scomoda dell'avversario in
+danno che nessun altro del roster può fare.
 
-## Scheda dati
+È anche **il più fragile dei quattro**: 90 punti vita, nessuna armatura. Se lo raggiungono, cade.
 
-| Campo | Valore |
-| --- | --- |
-| Asset key | `ASSET_GADGET` |
-| Asset base | Gadget |
-| Macro ruolo RT | Engineer |
-| Signature primaria | **Device Network** |
-| Signature secondaria | Remote activation |
-| Framework principali | PersistentEntity, Network, Reaction |
-| Complessità tecnica | 5/5 |
-| Dipendenze tecniche | Devices, graph links, remote triggers |
-| Design status | `SIGNATURE_DEFINED` |
-| ReleaseVersion | `UNASSIGNED` |
-| RT Character ID | `TBD` |
-| Player question | Che rete di dispositivi costruisco? |
-| Provenienza asset | Initial Paragon asset release (2018) |
+## Ti piacerà se…
 
-## Descrizione della Signature
+- ti diverte impostare una trappola e vederla scattare due round dopo
+- guardi la mappa prima di guardare i nemici
+- accetti di fare poco danno in un round per farne molto in quello giusto
 
-**Device Network** è la Signature assegnata a Gadget nel Character Master Matrix. La meccanica secondaria associata è **Remote activation**.
+## Potrebbe non piacerti se…
 
-Il documento collega questa identità ai framework **PersistentEntity, Network, Reaction** e alle dipendenze **Devices, graph links, remote triggers**. Trigger, stato preciso, payoff, counterplay numerico e telegraphing non sono ancora definiti: non vengono completati qui per evitare di trasformare una pagina Wiki in una nuova fonte di design non approvata.
+- vuoi che ogni round produca un risultato visibile
+- non ti va di calcolare dove sarà l'avversario, invece di dove è
+- odi perdere un personaggio per un errore di posizione
 
-## Identità tattica attuale
+## Profilo tattico
 
-Il ruolo di lavoro è **Engineer**. La Signature indica quale parte del sistema tattico questo slot dovrebbe mettere in primo piano, ma il comportamento completo verrà definito solo quando il personaggio passa da `SIGNATURE_DEFINED` a `KIT_DRAFT` / `DATA_SPEC`.
+| Aspetto | Valutazione |
+|---|---|
+| Offesa | media — alta solo quando il setup regge |
+| Difesa | **la più bassa del roster** |
+| Mobilità | buona |
+| Controllo | costruito sull'ambiente, non sulle abilità |
+| Supporto | scarso |
+| Complessità | alta: chiede di pianificare in anticipo |
 
-### Player question
+[[Come si legge un profilo|Profilo-tattico]]
 
-> Che rete di dispositivi costruisco?
+## Come si gioca
 
-Questa domanda è già esplicitamente definita nel Character Master Matrix.
+Il ciclo è sempre lo stesso: **prepara, aspetta il momento, converti.**
 
-> **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|sinergie-e-combinazioni]].
+La preparazione è ambientale — una cella resa conduttiva, un nemico che finisce bagnato. Il momento è
+quello in cui l'avversario deve passare da lì o non può uscirne. La conversione è `Linear Discharge`,
+che contro un bersaglio **bagnato** fa molto più male del normale.
 
-## Abilità / Skill
+Quando il setup non c'è, non forzarlo: `Arc Pulse` non consuma niente e tiene la pressione mentre
+ricostruisci le condizioni.
 
-**Non definite.**
+## Kit
 
-Il kit completo di Gadget non è ancora stato progettato per RefactorTactics. Non vengono importate automaticamente le abilità originali di Paragon e non vengono inventati nomi, danni, cooldown, range o effetti.
+### Arc Pulse
+**Attacco base** · 22 danni · gittata 4 · nessuna attesa
 
-Quando il personaggio entra in design attivo questa sezione dovrà contenere almeno:
+La tua opzione a costo zero. Non riceve il bonus contro i bersagli bagnati: serve a non restare fermo
+nei round in cui il campo non è ancora pronto.
 
-| Slot | Stato |
-| --- | --- |
-| Ability 1 | `TBD` |
-| Ability 2 | `TBD` |
-| Ability 3 | `TBD` |
-| Ability 4 | `TBD` |
-| Reaction / Overwatch profile | `TBD` |
+### Linear Discharge
+**Attacco lineare** · 24 danni · gittata 5 · **+8 contro un bersaglio bagnato** · attesa 2 turni
 
-## Statistiche
+È il payoff del personaggio. La linea che dichiari resta valida anche se la situazione cambia durante
+la risoluzione: se il bersaglio previsto non c'è più, il colpo arriva comunque sulla cella.
 
-**Non definite.** HP, movimento, vista, armor, resistenze, iniziativa, precisione e budget non sono canonici per questo candidato.
+**Attenzione**: gli 8 danni in più valgono solo se il bersaglio è bagnato *quando il colpo parte* —
+non quando l'hai pianificato.
 
-## Dipendenze di implementazione
+### Conductive Node
+**Preparazione** · rende conduttiva una cella per 2 turni · attesa 2 turni
 
-Devices, graph links, remote triggers.
+Si dichiara nella fase di preparazione, cioè **prima** che parta qualsiasi attacco del round. È il
+pezzo che rende Gadget un controller e non un attaccante a distanza.
 
-La release non deve essere assegnata finché i framework necessari non sono abbastanza maturi da supportare uno scenario automatico, test deterministici e counterplay leggibile.
+*In sviluppo*: il comportamento completo della cella conduttiva non è ancora definitivo.
 
-## Immagine
+### Overload
+**Area** · 18 danni · gittata 3 · raggio 1 · attesa 3 turni
 
-La card mostrata in cima è una **Wiki card generata dal dataset**, non l'artwork del personaggio. Il path è già stabile:
+Il colpo per quando due o più bersagli si sono raccolti nello stesso spazio. È la punizione di chi si
+raggruppa.
 
-```text
-docs/characters/images/paragon/gadget.png
-```
+*In sviluppo*: la parte che interferisce con i dispositivi non è ancora completa.
 
-Può essere sostituita in seguito con uno **screenshot in-engine dell'asset Paragon già presente nel progetto**, mantenendo lo stesso nome file e senza modificare la pagina.
+### Reactive Capacitor
+**Reazione** · scudo 15 a te, 10 danni a chi ti colpisce · attesa 3 turni
 
-## Stato produzione
+L'unica risposta che hai a chi ti arriva addosso. Non ti salva da un focus coordinato: ti fa costare
+caro il primo colpo.
 
-| Area | Stato |
-| --- | --- |
-| Signature | `DEFINED` |
-| Kit | `NOT DEFINED` |
-| Statistiche | `NOT DEFINED` |
-| Risorsa firma | `NOT DEFINED` |
-| Reazioni | `NOT DEFINED` |
-| Equipaggiamento specifico | `NOT DEFINED` |
-| Varianti | `NOT DEFINED` |
-| Release | `UNASSIGNED` |
+## La combo fondamentale
 
-## Governance
+**Bagna, poi scarica.** Qualunque cosa renda bagnato un bersaglio — l'acqua sulla mappa, un alleato
+che ce lo spinge — apre la finestra per `Linear Discharge`. Il danno passa da 24 a 32, e sono più
+della metà della vita di parecchi bersagli.
 
-Promuovere questo personaggio richiede aggiornamento coordinato di Character Data, Signature Mechanics, Ability Data, scenari automatici, Wiki e roadmap. La pagina non deve essere usata per assegnare valori competitivi non presenti nei dati autorevoli.
+Il punto delicato è il tempo: la preparazione avviene in una fase, il colpo in un'altra. Se sbagli
+l'ordine, il bersaglio si asciuga o si sposta.
 
-## Fonti
+## Sinergie
 
-- `RefactorTactics_Character_Master_Matrix.md`
-- `RefactorTactics_Characters_Wiki_Data_v0.4.xlsx`
-- Epic Games — Paragon asset release pages
+Gadget lavora bene con chiunque **sposti** i nemici o **crei acqua**: chi spinge un avversario dentro
+una pozza sta pianificando il tuo turno insieme al suo.
+
+📖 [[Sinergie e combinazioni|sinergie-e-combinazioni]]
+
+## Contro chi soffre
+
+Chi lo raggiunge. Con 90 punti vita e nessuna armatura, un personaggio mobile che gli chiude la
+distanza lo costringe a spendere azioni per sopravvivere invece che per preparare — e un Gadget che
+non prepara non fa quasi niente.
+
+## Come affrontarlo
+
+- **Non bagnarti.** Metà del suo danno dipende da una condizione che spesso puoi evitare.
+- **Rompigli il ritmo.** Ogni round in cui lo costringi a difendersi è un round di setup perso.
+- **Vai addosso.** È il bersaglio più morbido del campo: se puoi sceglierlo, sceglilo.
+
+## Ambiente preferito
+
+Mappe con acqua, passaggi obbligati e spazi stretti dove l'area conta. In campo aperto, senza niente
+da preparare, è il personaggio che rende meno.
+
+## Consigli per iniziare
+
+1. Nel primo round non attaccare: guarda dov'è l'acqua e dove dovranno passare.
+2. Tieni `Linear Discharge` per quando il bersaglio è bagnato, non per quando è comodo.
+3. Se ti hanno raggiunto, non provare a vincere lo scontro: allontanati e ricomincia il ciclo.
+
+## Stato nel gioco
+
+**Giocabile.** Attacco base, attacco lineare col bonus contro i bagnati, area e reazione difensiva
+funzionano. La cella conduttiva e l'interferenza sui dispositivi sono **in sviluppo**.
+
+## Vedi anche
+
+- [[Indice personaggi|Personaggi]]
+- [[Acqua ed elettricità|acqua-e-elettricita]]
+- [[Il turno simultaneo|il-turno-simultaneo]]
+
+---
+
+## Per sviluppatori
+
+Identità dati, statistiche complete, tag e stato di implementazione per abilità: la scheda tecnica
+resta in [[Gadget (scheda dati)|flux]] finché la migrazione non è completa
+([#757](https://github.com/DegrassiAaron/refactor-tactics-main/issues/757)). L'asset visuale viene
+dallo slot Paragon **Gadget** (D-037); la mappatura sta in [[Asset hero Paragon|paragon]].
