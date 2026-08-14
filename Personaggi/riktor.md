@@ -1,111 +1,162 @@
 # Riktor
 
-![Riktor — Paragon asset base](images/paragon/riktor.png)
+## Guardian · architetto del campo
 
-> 🧩 **Stato RefactorTactics:** `CANDIDATE / SIGNATURE_DEFINED`  
-> **Release:** `UNASSIGNED`  
-> **Roster ufficiale:** `NO`  
-> **Uso corrente:** base visuale del **roster v0.1** ([[Riktor|bastion]]) (v0.1, decisione **D-037**). L'asset è impegnato; il concept di Riktor resta un candidato senza release.  
-> **Asset base:** Paragon — Riktor  
-> **RT Character ID:** `TBD`
+> «La porta la scelgo io. Voi decidete solo se passarci.»
 
-## Panoramica
+![Riktor — Guardian — Profile Radar: Offesa 3, Durabilità 8, Mobilità 6, Controllo 9, Supporto 2, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-profile.svg)
 
-Nel Character Master Matrix, **Riktor** è uno slot asset Paragon candidato con macro ruolo **Controller**. La Signature definita è **Tether**, affiancata da **Pull geometry**. Il design è legato ai framework **Link, Geometry** e richiede soprattutto **LOS, link validity, forced movement**. Il kit completo, le statistiche competitive, il CharacterId e la release non sono ancora definiti.
+## Identità
 
-Questa pagina descrive **il concept RefactorTactics**, non il kit originale del MOBA Paragon. L'asset Paragon è la base visiva/animativa; abilità, regole, numeri e identità finale di RefactorTactics devono restare originali e data-driven.
+Riktor non difende una posizione stando fermo davanti: la difende **cambiando la forma della mappa**.
+Erige coperture dove non c'erano, le sposta quando servono altrove, e quando l'avversario riesce a
+sparare lo stesso, si mette in mezzo e incassa al posto del compagno.
 
-## Scheda dati
+Ha **i 120 punti vita più alti del roster** e il movimento più basso: 4 celle contro le 5 di due
+compagni e le 6 del più veloce. È un baratto dichiarato — compra resistenza con lentezza.
 
-| Campo | Valore |
-| --- | --- |
-| Asset key | `ASSET_RIKTOR` |
-| Asset base | Riktor |
-| Macro ruolo RT | Controller |
-| Signature primaria | **Tether** |
-| Signature secondaria | Pull geometry |
-| Framework principali | Link, Geometry |
-| Complessità tecnica | 4/5 |
-| Dipendenze tecniche | LOS, link validity, forced movement |
-| Design status | `SIGNATURE_DEFINED` |
-| ReleaseVersion | `UNASSIGNED` |
-| RT Character ID | `TBD` |
-| Player question | TBD — da definire quando il personaggio entra in design attivo. |
-| Provenienza asset | Initial Paragon asset release (2018) |
+## Ti piacerà se…
 
-## Descrizione della Signature
+- ti piace guardare una mappa e chiederti quale strada togliere all'avversario
+- ti dà soddisfazione un compagno che sopravvive perché tu eri nel punto giusto
+- accetti di arrivare tardi ovunque, purché arrivi nel posto che conta
 
-**Tether** è la Signature assegnata a Riktor nel Character Master Matrix. La meccanica secondaria associata è **Pull geometry**.
+## Potrebbe non piacerti se…
 
-Il documento collega questa identità ai framework **Link, Geometry** e alle dipendenze **LOS, link validity, forced movement**. Trigger, stato preciso, payoff, counterplay numerico e telegraphing non sono ancora definiti: non vengono completati qui per evitare di trasformare una pagina Wiki in una nuova fonte di design non approvata.
+- vuoi inseguire i bersagli e scegliere tu quando ingaggiare
+- ti annoia spendere un turno intero senza colpire nessuno
+- ti frustra vedere l'avversario fare il giro largo e ignorare tutto il tuo lavoro
 
-## Identità tattica attuale
+## Profilo tattico
 
-Il ruolo di lavoro è **Controller**. La Signature indica quale parte del sistema tattico questo slot dovrebbe mettere in primo piano, ma il comportamento completo verrà definito solo quando il personaggio passa da `SIGNATURE_DEFINED` a `KIT_DRAFT` / `DATA_SPEC`.
+| Aspetto | Valutazione |
+|---|---|
+| Offesa | bassa, ma con il colpo base più forte del roster |
+| Difesa | **la più alta**: 120 punti vita |
+| Mobilità | **la più bassa**: 4 celle |
+| Controllo | **il più alto** — costruito sulla geometria, non sugli stati |
+| Supporto | indiretto: protegge, non cura |
+| Complessità | media: le scelte sono poche ma pesano tutte |
 
-### Player question
+[[Come si legge un profilo|Profilo-tattico]]
 
-> TBD — da definire quando il personaggio entra in design attivo.
+## Come si gioca
 
-La domanda primaria non è ancora definita nel documento sorgente.
+Il ciclo è **chiudi, tieni, incassa.**
 
-> **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|sinergie-e-combinazioni]].
+Prima decidi quale spazio togliere: `Kinetic Panel` mette una copertura da 30 punti dove ti serve, e
+si dichiara nella fase di preparazione, cioè **prima** che gli attacchi del round vengano risolti.
+Quando la geometria cambia, `Reconfigure` sposta o ruota quella stessa copertura invece di
+costringerti a costruirne un'altra.
 
-## Abilità / Skill
+Poi tieni la posizione. Con 3 celle di gittata sull'attacco base, Riktor colpisce solo chi ha già
+accettato di stare vicino — ed è esattamente il tipo di scontro che vuole.
 
-**Non definite.**
+Quando l'avversario supera comunque il muro, resta `Interposition`: il compagno che stava per
+prendere il colpo non lo prende, e lo prendi tu.
 
-Il kit completo di Riktor non è ancora stato progettato per RefactorTactics. Non vengono importate automaticamente le abilità originali di Paragon e non vengono inventati nomi, danni, cooldown, range o effetti.
+## Kit
 
-Quando il personaggio entra in design attivo questa sezione dovrà contenere almeno:
+### Impact Shot
+**Attacco base** · 24 danni · gittata 3 · nessuna attesa
 
-| Slot | Stato |
-| --- | --- |
-| Ability 1 | `TBD` |
-| Ability 2 | `TBD` |
-| Ability 3 | `TBD` |
-| Ability 4 | `TBD` |
-| Reaction / Overwatch profile | `TBD` |
+**Il colpo base più forte del roster**, e anche il più corto. Non è un'opzione a distanza: è quello
+che succede a chi ti è arrivato addosso.
 
-## Statistiche
+### Kinetic Panel
+**Preparazione** · crea una copertura da 30 punti · gittata 1 · attesa 2 turni
 
-**Non definite.** HP, movimento, vista, armor, resistenze, iniziativa, precisione e budget non sono canonici per questo candidato.
+Il pezzo che rende Riktor un architetto e non un semplice bersaglio grosso. Le varianti scelgono
+cosa sacrificare: **rinforzata** sale a 45 punti ma dura un turno solo, **adattiva** scende a 25 e in
+cambio ti regala una rotazione gratuita.
 
-## Dipendenze di implementazione
+*In sviluppo*: la creazione completa della struttura non è ancora definitiva.
 
-LOS, link validity, forced movement.
+### Reconfigure
+**Preparazione** · sposta o ruota una copertura esistente · gittata 1 · attesa 2 turni
 
-La release non deve essere assegnata finché i framework necessari non sono abbastanza maturi da supportare uno scenario automatico, test deterministici e counterplay leggibile.
+Non crea niente di nuovo: prende quello che c'è già e lo gira verso la minaccia di questo round. Una
+copertura riorientata al momento giusto vale più di una copertura in più.
 
-## Immagine
+*In sviluppo*: dipende dalla selezione delle strutture, non ancora completa.
 
-La card mostrata in cima è una **Wiki card generata dal dataset**, non l'artwork del personaggio. Il path è già stabile:
+### Ram
+**Carica** · fino a 3 celle · 20 danni al primo impatto · spinge di 1 cella · attesa 2 turni
 
-```text
-docs/characters/images/paragon/riktor.png
-```
+L'unico modo che hai per coprire distanza in fretta, e l'unico in cui la tua massa diventa offesa.
+Essendo una carica si ferma al primo ostacolo: se la strada si chiude, ti fermi dove sei arrivato.
 
-Può essere sostituita in seguito con uno **screenshot in-engine dell'asset Paragon già presente nel progetto**, mantenendo lo stesso nome file e senza modificare la pagina.
+### Interposition
+**Reazione** · diventi il bersaglio di un attacco diretto a un alleato entro 2 celle · attesa 3 turni
 
-## Stato produzione
+Non aggiunge scudi e non toglie danno: **cambia solo chi lo riceve.** Funziona perché i tuoi punti
+vita sono i più alti del campo, quindi lo stesso colpo su di te pesa meno.
 
-| Area | Stato |
-| --- | --- |
-| Signature | `DEFINED` |
-| Kit | `NOT DEFINED` |
-| Statistiche | `NOT DEFINED` |
-| Risorsa firma | `NOT DEFINED` |
-| Reazioni | `NOT DEFINED` |
-| Equipaggiamento specifico | `NOT DEFINED` |
-| Varianti | `NOT DEFINED` |
-| Release | `UNASSIGNED` |
+## La combo fondamentale
 
-## Governance
+**Chiudi la linea, poi prendi il colpo che passa lo stesso.**
 
-Promuovere questo personaggio richiede aggiornamento coordinato di Character Data, Signature Mechanics, Ability Data, scenari automatici, Wiki e roadmap. La pagina non deve essere usata per assegnare valori competitivi non presenti nei dati autorevoli.
+`Kinetic Panel` non serve a rendere invulnerabile un compagno: serve a ridurre il numero di angoli da
+cui l'avversario può sparargli. Quando gli angoli restanti sono uno o due, `Interposition` copre
+quello che è rimasto — e ti bastano 2 celle di distanza dal compagno perché scatti.
 
-## Fonti
+Il punto delicato è proprio la distanza. La copertura si costruisce a una cella da te, la protezione
+arriva fino a due: se il compagno si allontana per attaccare, esce da entrambe.
 
-- `RefactorTactics_Character_Master_Matrix.md`
-- `RefactorTactics_Characters_Wiki_Data_v0.4.xlsx`
-- Epic Games — Paragon asset release pages
+## Sinergie
+
+Riktor lavora bene con chi **deve stare fermo per rendere**: chi prepara qualcosa, chi ha bisogno di
+un turno intero senza essere interrotto, chi è fragile ma decide la partita se lo lasci lavorare.
+Tu gli vendi il tempo che gli serve.
+
+📖 [[Sinergie e combinazioni|sinergie-e-combinazioni]]
+
+## Contro chi soffre
+
+Chi non gli passa davanti. Con 4 celle di movimento non insegue nessuno: un avversario mobile fa il
+giro largo, colpisce da fuori gittata e sceglie da che parte arrivare. La copertura resta dov'è, e
+Riktor pure.
+
+Soffre anche quando lo separano dalla squadra: fuori dalle 2 celle, `Interposition` non ha nessuno
+da proteggere e metà del personaggio smette di esistere.
+
+## Come affrontarlo
+
+- **Aggiralo.** È più lento di te. Ogni copertura che costruisce vale per una direzione sola.
+- **Spingilo.** Non ha nessuna resistenza alla spinta — la stazza non lo ancora al terreno.
+- **Separalo.** Costringi i suoi alleati a più di 2 celle da lui e la sua protezione non parte.
+- **Stai a distanza.** Colpisce solo entro 3 celle: fuori da lì, la sua offesa è quasi zero.
+
+## Ambiente preferito
+
+Corridoi, porte, ponti e qualsiasi punto in cui la mappa ha già deciso che si passa da lì. In campo
+aperto, dove ogni cella è aggirabile e la distanza è tutta a favore di chi corre, è il personaggio
+che rende meno.
+
+## Consigli per iniziare
+
+1. Nel primo round non attaccare: guarda da dove *devono* passare e chiudi quella cella.
+2. Non costruire una seconda copertura se puoi ruotare la prima: `Reconfigure` ha la stessa attesa e
+   ti lascia il pannello in mano.
+3. Resta entro 2 celle dal compagno più fragile. Se lo perdi di vista, la tua reazione è sprecata.
+
+## Stato nel gioco
+
+**Giocabile.** Attacco base, carica con spinta e protezione dell'alleato funzionano. La creazione
+delle coperture e la loro riconfigurazione sono **in sviluppo**: dipendono dal sistema delle
+strutture, che non è ancora completo.
+
+## Vedi anche
+
+- [[Indice personaggi|Personaggi]]
+- [[Le coperture|coperture]]
+- [[Reazioni e previsioni|reazioni-overwatch-e-previsioni]]
+
+---
+
+## Per sviluppatori
+
+Identità dati, statistiche complete, tag e stato di implementazione per abilità: la scheda tecnica
+resta in [[Riktor (scheda dati)|bastion]] finché la migrazione non è completa
+([#757](https://github.com/DegrassiAaron/refactor-tactics-main/issues/757)). L'asset visuale viene
+dallo slot Paragon **Riktor** (D-037); la mappatura sta in [[Asset hero Paragon|paragon]].

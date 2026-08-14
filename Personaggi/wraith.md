@@ -1,111 +1,168 @@
 # Wraith
 
-![Wraith — Paragon asset base](images/paragon/wraith.png)
+## Striker · duellante predittivo
 
-> 🧩 **Stato RefactorTactics:** `CANDIDATE / SIGNATURE_DEFINED`  
-> **Release:** `UNASSIGNED`  
-> **Roster ufficiale:** `NO`  
-> **Uso corrente:** base visuale del **roster v0.1** ([[Wraith|vektor]]) (v0.1, decisione **D-037**). L'asset è impegnato; il concept di Wraith resta un candidato senza release.  
-> **Asset base:** Paragon — Wraith  
-> **RT Character ID:** `TBD`
+> «Non ti colpisco dove sei. Ti colpisco dove stai andando.»
 
-## Panoramica
+![Wraith — Striker — Profile Radar: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg)
 
-Nel Character Master Matrix, **Wraith** è uno slot asset Paragon candidato con macro ruolo **Recon / Predicter**. La Signature definita è **Insight**, affiancata da **Predictive shot**. Il design è legato ai framework **Prediction, Information** e richiede soprattutto **Partial knowledge, prediction intents, visibility**. Il kit completo, le statistiche competitive, il CharacterId e la release non sono ancora definiti.
+## Identità
 
-Questa pagina descrive **il concept RefactorTactics**, non il kit originale del MOBA Paragon. L'asset Paragon è la base visiva/animativa; abilità, regole, numeri e identità finale di RefactorTactics devono restare originali e data-driven.
+Wraith è il personaggio che si muove più di tutti e che, proprio per questo, può permettersi di
+scegliere ogni scontro. Sei celle di movimento, uno scatto che attraversa i nemici invece di
+fermarsi contro di loro, e una reazione che gli toglie 20 danni dal primo colpo serio che incassa.
 
-## Scheda dati
+Il suo tema è la previsione: leggere dove passerà l'avversario e trovarsi già lì. La parte del kit
+che esprime quell'idea in modo più diretto — l'intercetto su chi entra in una cella — **non è
+ancora nel gioco**, e la scheda lo dice esplicitamente più sotto.
 
-| Campo | Valore |
-| --- | --- |
-| Asset key | `ASSET_WRAITH` |
-| Asset base | Wraith |
-| Macro ruolo RT | Recon / Predicter |
-| Signature primaria | **Insight** |
-| Signature secondaria | Predictive shot |
-| Framework principali | Prediction, Information |
-| Complessità tecnica | 5/5 |
-| Dipendenze tecniche | Partial knowledge, prediction intents, visibility |
-| Design status | `SIGNATURE_DEFINED` |
-| ReleaseVersion | `UNASSIGNED` |
-| RT Character ID | `TBD` |
-| Player question | Cosa farà l'avversario? |
-| Provenienza asset | Final Paragon asset release (2018) |
+## Ti piacerà se…
 
-## Descrizione della Signature
+- ti diverte indovinare la mossa dell'avversario un turno prima che la faccia
+- vuoi essere tu a decidere quando comincia lo scontro e quando finisce
+- ti piacciono i personaggi che risolvono i problemi spostandosi, non incassando
 
-**Insight** è la Signature assegnata a Wraith nel Character Master Matrix. La meccanica secondaria associata è **Predictive shot**.
+## Potrebbe non piacerti se…
 
-Il documento collega questa identità ai framework **Prediction, Information** e alle dipendenze **Partial knowledge, prediction intents, visibility**. Trigger, stato preciso, payoff, counterplay numerico e telegraphing non sono ancora definiti: non vengono completati qui per evitare di trasformare una pagina Wiki in una nuova fonte di design non approvata.
+- preferisci una posizione solida a una serie di scelte da rifare ogni round
+- non ti va di sbagliare previsione e restare esposto senza aver ottenuto niente
+- vuoi un kit completo da subito: il pezzo che dà il nome al personaggio arriva più avanti
 
-## Identità tattica attuale
+## Profilo tattico
 
-Il ruolo di lavoro è **Recon / Predicter**. La Signature indica quale parte del sistema tattico questo slot dovrebbe mettere in primo piano, ma il comportamento completo verrà definito solo quando il personaggio passa da `SIGNATURE_DEFINED` a `KIT_DRAFT` / `DATA_SPEC`.
+| Aspetto | Valutazione |
+|---|---|
+| Offesa | media, concentrata sullo scatto |
+| Difesa | media — 100 punti vita, e riduce un colpo ogni due turni |
+| Mobilità | **la più alta del roster**: 6 celle |
+| Controllo | limitato finché l'intercetto non è nel gioco |
+| Supporto | assente |
+| Complessità | alta: sbagliare previsione costa quanto sbagliare posizione |
 
-### Player question
+[[Come si legge un profilo|Profilo-tattico]]
 
-> Cosa farà l'avversario?
+## Come si gioca
 
-Questa domanda è già esplicitamente definita nel Character Master Matrix.
+Il ciclo è **leggi, attraversa, esci.**
 
-> **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|sinergie-e-combinazioni]].
+Prima leggi: guarda le celle da cui l'avversario dovrà passare, non quelle dove si trova adesso. Poi
+attraversa — `Passing Blade` è uno scatto di tre celle che infligge 20 danni a **tutte** le unità
+sulla linea, non solo alla prima. Due nemici allineati valgono il doppio dello stesso scatto.
 
-## Abilità / Skill
+Poi esci. Con 6 celle di movimento non sei obbligato a restare dove hai colpito, ed è quello a
+tenerti vivo: 100 punti vita non reggono uno scontro prolungato.
 
-**Non definite.**
+`Deflection` copre l'errore, ma una volta ogni due turni: è una rete, non un piano.
 
-Il kit completo di Wraith non è ancora stato progettato per RefactorTactics. Non vengono importate automaticamente le abilità originali di Paragon e non vengono inventati nomi, danni, cooldown, range o effetti.
+## Kit
 
-Quando il personaggio entra in design attivo questa sezione dovrà contenere almeno:
+### Pulse Shot
+**Attacco base** · 21 danni · gittata 4 · nessuna attesa
 
-| Slot | Stato |
-| --- | --- |
-| Ability 1 | `TBD` |
-| Ability 2 | `TBD` |
-| Ability 3 | `TBD` |
-| Ability 4 | `TBD` |
-| Reaction / Overwatch profile | `TBD` |
+L'opzione neutra. La usi nei round in cui muoverti costerebbe più di quanto rende, senza consumare
+nulla e senza rovinarti la posizione per il turno dopo.
 
-## Statistiche
+### Passing Blade
+**Scatto lineare** · 3 celle · 20 danni a ogni unità attraversata · attesa 2 turni
 
-**Non definite.** HP, movimento, vista, armor, resistenze, iniziativa, precisione e budget non sono canonici per questo candidato.
+Il pezzo più forte del kit. **Attraversa la linea invece di fermarsi al primo bersaglio**: è la
+differenza fra questo e una carica, ed è il motivo per cui vuoi che i nemici siano in fila. Se il
+percorso si blocca, ti fermi dove sei arrivato.
 
-## Dipendenze di implementazione
+### Deflection
+**Reazione** · toglie 20 danni al colpo diretto che l'ha innescata · attesa 2 turni
 
-Partial knowledge, prediction intents, visibility.
+Non è uno scudo e non lascia punti vita di riserva: modifica **quel** colpo e basta. Contro un colpo
+grosso vale moltissimo, contro un colpo piccolo l'hai buttata via — e non decidi tu quale arriva
+prima.
 
-La release non deve essere assegnata finché i framework necessari non sono abbastanza maturi da supportare uno scenario automatico, test deterministici e counterplay leggibile.
+### Feint
+**Controllo** · marca una cella per 1 turno e ti concede uno spostamento · gittata 3 · attesa 2 turni
 
-## Immagine
+Il pezzo di previsione che puoi usare oggi: dichiari dove pensi che si sposterà il duello e ti metti
+nella posizione per approfittarne.
 
-La card mostrata in cima è una **Wiki card generata dal dataset**, non l'artwork del personaggio. Il path è già stabile:
+*In sviluppo*: la marcatura della cella e lo spostamento non sono ancora rappresentati insieme in
+modo completo.
 
-```text
-docs/characters/images/paragon/wraith.png
-```
+### Intercept Shot
+**Reazione** · 16 danni e ferma il movimento di chi entra nella cella che controlli · gittata 1 ·
+attesa 2 turni
 
-Può essere sostituita in seguito con uno **screenshot in-engine dell'asset Paragon già presente nel progetto**, mantenendo lo stesso nome file e senza modificare la pagina.
+**Non è ancora nel gioco.** È l'abilità che dà il nome all'identità del personaggio, ma richiede la
+finestra di risposta durante la risoluzione: nella versione attuale non occupa uno slot di reazione
+e non scatta mai.
 
-## Stato produzione
+Quando arriverà, le varianti sceglieranno fra **preciso** — 20 danni su una sola cella — ed
+**esteso**, che controlla una linea di tre celle per 14 danni ciascuna.
 
-| Area | Stato |
-| --- | --- |
-| Signature | `DEFINED` |
-| Kit | `NOT DEFINED` |
-| Statistiche | `NOT DEFINED` |
-| Risorsa firma | `NOT DEFINED` |
-| Reazioni | `NOT DEFINED` |
-| Equipaggiamento specifico | `NOT DEFINED` |
-| Varianti | `NOT DEFINED` |
-| Release | `UNASSIGNED` |
+## La combo fondamentale
 
-## Governance
+**Allineali, poi attraversali.**
 
-Promuovere questo personaggio richiede aggiornamento coordinato di Character Data, Signature Mechanics, Ability Data, scenari automatici, Wiki e roadmap. La pagina non deve essere usata per assegnare valori competitivi non presenti nei dati autorevoli.
+`Passing Blade` è l'unica azione del roster che paga di più quando i bersagli sono in fila invece che
+sparsi: tre celle di scatto, 20 danni a chiunque incontri sul percorso. Un avversario che si
+raggruppa ti sta regalando il turno.
 
-## Fonti
+La seconda metà della combo è l'uscita. Lo scatto ti lascia dall'altra parte dello scontro, e con sei
+celle di movimento hai ancora la possibilità di scegliere se restare o sparire. Chi entra e basta,
+con questo personaggio, muore.
 
-- `RefactorTactics_Character_Master_Matrix.md`
-- `RefactorTactics_Characters_Wiki_Data_v0.4.xlsx`
-- Epic Games — Paragon asset release pages
+## Sinergie
+
+Wraith lavora bene con chi **costringe i nemici a mettersi in fila** o a percorrere una strada sola:
+chi spinge, chi chiude uno spazio, chi rende costoso un passaggio. Non ti serve che gli alleati ti
+proteggano — ti serve che rendano prevedibile l'avversario.
+
+📖 [[Sinergie e combinazioni|sinergie-e-combinazioni]]
+
+## Contro chi soffre
+
+Chi non gli concede una linea. Coperture, angoli chiusi e mappe frammentate tolgono valore allo
+scatto, perché il percorso si interrompe prima di aver attraversato qualcuno.
+
+Soffre anche chi lo obbliga a un duello frontale: 100 punti vita non sono pochi, ma sono meno di
+quelli del personaggio più resistente, e una volta consumata `Deflection` non ha nient'altro con cui
+ridurre i danni.
+
+## Come affrontarlo
+
+- **Cambia rotta.** Tutto il suo valore è nell'aver indovinato dove andavi.
+- **Non metterti in fila.** Due unità allineate sono un solo scatto da 40 danni complessivi.
+- **Consuma la sua reazione.** Un colpo piccolo può spendere la sua riduzione da 20 prima che arrivi
+  quello che conta davvero.
+- **Chiudi le linee di vista.** Coperture e angoli valgono più della corsa: inseguirlo non funziona.
+
+## Ambiente preferito
+
+Spazi aperti con linee lunghe e poche interruzioni, dove sei celle di movimento diventano davvero
+sei. Corridoi stretti e mappe piene di coperture lo costringono a giocare come un attaccante
+qualunque, che non è.
+
+## Consigli per iniziare
+
+1. Prima di muoverti, chiediti dove sarà il nemico **alla fine** del round, non dove è adesso.
+2. Non usare `Passing Blade` su un bersaglio solo se puoi aspettare un turno e prenderne due.
+3. Dopo aver colpito, spendi il movimento che ti resta per uscire dalla portata degli altri: il
+   round in cui rimani fermo accanto a chi hai attaccato è quello in cui perdi il personaggio.
+
+## Stato nel gioco
+
+**Giocabile, ma incompleto.** Attacco base, scatto che attraversa e riduzione del danno funzionano.
+La finta è **in sviluppo**. L'intercetto predittivo — la sua abilità più caratteristica — **non è
+ancora nel gioco**: aspetta il sistema delle finestre di risposta.
+
+## Vedi anche
+
+- [[Indice personaggi|Personaggi]]
+- [[Overwatch e zone controllate|overwatch]]
+- [[Reazioni e previsioni|reazioni-overwatch-e-previsioni]]
+
+---
+
+## Per sviluppatori
+
+Identità dati, statistiche complete, tag e stato di implementazione per abilità: la scheda tecnica
+resta in [[Wraith (scheda dati)|vektor]] finché la migrazione non è completa
+([#757](https://github.com/DegrassiAaron/refactor-tactics-main/issues/757)). L'asset visuale viene
+dallo slot Paragon **Wraith** (D-037); la mappatura sta in [[Asset hero Paragon|paragon]].

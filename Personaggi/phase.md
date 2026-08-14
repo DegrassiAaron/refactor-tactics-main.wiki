@@ -1,111 +1,161 @@
 # Phase
 
-![Phase — Paragon asset base](images/paragon/phase.png)
+## Support · manipolatrice dell'acqua
 
-> 🧩 **Stato RefactorTactics:** `CANDIDATE / SIGNATURE_DEFINED`  
-> **Release:** `UNASSIGNED`  
-> **Roster ufficiale:** `NO`  
-> **Uso corrente:** base visuale del **roster v0.1** ([[Phase|riva]]) (v0.1, decisione **D-037**). L'asset è impegnato; il concept di Phase resta un candidato senza release.  
-> **Asset base:** Paragon — Phase  
-> **RT Character ID:** `TBD`
+> «Non contate i danni che faccio io. Contate quelli che fate voi, dopo.»
 
-## Panoramica
+![Phase — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg)
 
-Nel Character Master Matrix, **Phase** è uno slot asset Paragon candidato con macro ruolo **Support / Mobility**. La Signature definita è **Phase Link**, affiancata da **Ally relocation**. Il design è legato ai framework **Link, Movement** e richiede soprattutto **Team link, forced movement, validation**. Il kit completo, le statistiche competitive, il CharacterId e la release non sono ancora definiti.
+## Identità
 
-Questa pagina descrive **il concept RefactorTactics**, non il kit originale del MOBA Paragon. L'asset Paragon è la base visiva/animativa; abilità, regole, numeri e identità finale di RefactorTactics devono restare originali e data-driven.
+Phase è il personaggio che non chiude quasi mai un'uccisione, e che decide comunque come finisce lo
+scontro. Bagna i bersagli, sposta chi le sta davanti, cura chi tiene la posizione e riempie d'acqua
+il terreno su cui la squadra dovrà combattere il round dopo.
 
-## Scheda dati
+Ha **l'offesa più bassa del roster**: 16 danni sull'attacco base, contro i 21–24 degli altri tre. Se
+la giochi come una fonte di danno, non produce niente.
 
-| Campo | Valore |
-| --- | --- |
-| Asset key | `ASSET_PHASE` |
-| Asset base | Phase |
-| Macro ruolo RT | Support / Mobility |
-| Signature primaria | **Phase Link** |
-| Signature secondaria | Ally relocation |
-| Framework principali | Link, Movement |
-| Complessità tecnica | 5/5 |
-| Dipendenze tecniche | Team link, forced movement, validation |
-| Design status | `SIGNATURE_DEFINED` |
-| ReleaseVersion | `UNASSIGNED` |
-| RT Character ID | `TBD` |
-| Player question | TBD — da definire quando il personaggio entra in design attivo. |
-| Provenienza asset | Initial Paragon asset release (2018) |
+## Ti piacerà se…
 
-## Descrizione della Signature
+- ti piace che il tuo turno migliore sia quello che rende migliore il turno di un altro
+- vuoi decidere *dove* si combatte, non solo *chi* colpisci
+- ti basta come ricompensa vedere un alleato fare il doppio del danno grazie a te
 
-**Phase Link** è la Signature assegnata a Phase nel Character Master Matrix. La meccanica secondaria associata è **Ally relocation**.
+## Potrebbe non piacerti se…
 
-Il documento collega questa identità ai framework **Link, Movement** e alle dipendenze **Team link, forced movement, validation**. Trigger, stato preciso, payoff, counterplay numerico e telegraphing non sono ancora definiti: non vengono completati qui per evitare di trasformare una pagina Wiki in una nuova fonte di design non approvata.
+- misuri la partita dai danni che hai fatto
+- non ti va di dipendere dalle scelte dei compagni
+- vuoi un personaggio che si difenda da solo quando le cose girano male
 
-## Identità tattica attuale
+## Profilo tattico
 
-Il ruolo di lavoro è **Support / Mobility**. La Signature indica quale parte del sistema tattico questo slot dovrebbe mettere in primo piano, ma il comportamento completo verrà definito solo quando il personaggio passa da `SIGNATURE_DEFINED` a `KIT_DRAFT` / `DATA_SPEC`.
+| Aspetto | Valutazione |
+|---|---|
+| Offesa | **la più bassa del roster** |
+| Difesa | media — 95 punti vita, nessuna armatura |
+| Mobilità | buona, con uno scatto dedicato |
+| Controllo | alto: acqua, spinta e fumo |
+| Supporto | **il più alto del roster** — l'unica con una cura nel proprio kit |
+| Complessità | media: le regole sono semplici, il tempismo no |
 
-### Player question
+[[Come si legge un profilo|Profilo-tattico]]
 
-> TBD — da definire quando il personaggio entra in design attivo.
+## Come si gioca
 
-La domanda primaria non è ancora definita nel documento sorgente.
+Il ciclo è **bagna, sposta, sostieni**, e quasi sempre nello stesso turno.
 
-> **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|sinergie-e-combinazioni]].
+`Pressure Jet` è il pezzo che fa capire il personaggio: una sola azione che infligge danno, lascia il
+bersaglio **bagnato** per un turno e lo spinge di una cella. Il danno è il pezzo meno interessante
+dei tre. Quello che conta è dove finisce il bersaglio e in che stato ci arriva.
 
-## Abilità / Skill
+Da lì il resto del kit sceglie a chi passare il vantaggio: `Circular Tide` per tenere in piedi la
+squadra, `Fluid Trail` per portare l'acqua dove non c'era, `Mist Veil` per togliere una linea di
+vista all'avversario.
 
-**Non definite.**
+## Kit
 
-Il kit completo di Phase non è ancora stato progettato per RefactorTactics. Non vengono importate automaticamente le abilità originali di Paragon e non vengono inventati nomi, danni, cooldown, range o effetti.
+### Pressure Jet
+**Attacco base lineare** · 16 danni · gittata 5 · applica **bagnato** per 1 turno e spinge di 1 cella
+· nessuna attesa
 
-Quando il personaggio entra in design attivo questa sezione dovrà contenere almeno:
+Tre effetti in un'azione sola, senza attesa fra un uso e l'altro. È la tua azione più frequente e
+raramente la usi per il danno.
 
-| Slot | Stato |
-| --- | --- |
-| Ability 1 | `TBD` |
-| Ability 2 | `TBD` |
-| Ability 3 | `TBD` |
-| Ability 4 | `TBD` |
-| Reaction / Overwatch profile | `TBD` |
+### Circular Tide
+**Area di supporto** · cura 18 agli alleati · applica **bagnato** ai nemici · gittata 4 · raggio 1 ·
+attesa 2 turni
 
-## Statistiche
+Colpisce alleati e nemici nella stessa area con effetti opposti: è il motivo per cui la tua squadra
+può permettersi di stare vicina.
 
-**Non definite.** HP, movimento, vista, armor, resistenze, iniziativa, precisione e budget non sono canonici per questo candidato.
+*In sviluppo*: la parte che distingue alleati e nemici dentro la stessa area non è ancora completa.
 
-## Dipendenze di implementazione
+### Fluid Trail
+**Scatto** · 3 celle · lascia acqua lungo il percorso · attesa 2 turni
 
-Team link, forced movement, validation.
+Cambi posizione e prepari il campo con la stessa azione. Se il percorso è bloccato lo scatto si
+ferma dov'è arrivato invece di annullarsi.
 
-La release non deve essere assegnata finché i framework necessari non sono abbastanza maturi da supportare uno scenario automatico, test deterministici e counterplay leggibile.
+*In sviluppo*: l'acqua creata lungo il percorso non è ancora completa; il movimento sì.
 
-## Immagine
+### Mist Veil
+**Preparazione** · fumo di raggio 1 · attesa 3 turni
 
-La card mostrata in cima è una **Wiki card generata dal dataset**, non l'artwork del personaggio. Il path è già stabile:
+Non fa danno: cambia cosa si vede. Si dichiara nella fase di preparazione, quindi il fumo c'è già
+quando gli attacchi del round vengono risolti.
 
-```text
-docs/characters/images/paragon/phase.png
-```
+*In sviluppo*: l'effetto del fumo sulla cella non è ancora completo.
 
-Può essere sostituita in seguito con uno **screenshot in-engine dell'asset Paragon già presente nel progetto**, mantenendo lo stesso nome file e senza modificare la pagina.
+### Flow Reaction
+**Reazione** · ti sposta di 1 cella dopo un attacco subito · attesa 3 turni
 
-## Stato produzione
+**Non è ancora nel gioco.** Richiede la finestra di risposta durante la risoluzione, che arriva più
+avanti: nella versione attuale non occupa uno slot di reazione e non scatta mai.
 
-| Area | Stato |
-| --- | --- |
-| Signature | `DEFINED` |
-| Kit | `NOT DEFINED` |
-| Statistiche | `NOT DEFINED` |
-| Risorsa firma | `NOT DEFINED` |
-| Reazioni | `NOT DEFINED` |
-| Equipaggiamento specifico | `NOT DEFINED` |
-| Varianti | `NOT DEFINED` |
-| Release | `UNASSIGNED` |
+## La combo fondamentale
 
-## Governance
+**Bagna, poi lascia che qualcun altro paghi il conto.** Un bersaglio bagnato prende più danno
+dall'elettricità, e a te bastano 16 danni e una gittata di 5 per applicare quello stato.
 
-Promuovere questo personaggio richiede aggiornamento coordinato di Character Data, Signature Mechanics, Ability Data, scenari automatici, Wiki e roadmap. La pagina non deve essere usata per assegnare valori competitivi non presenti nei dati autorevoli.
+Non è la combo di una coppia fissa: è una regola dell'ambiente. Vale per chiunque, in squadra, abbia
+danno elettrico da spendere — e vale anche contro di te, se l'avversario ce l'ha.
 
-## Fonti
+L'altra metà, meno vistosa, è la spinta: una cella di spostamento decide se un nemico resta in
+copertura o esce allo scoperto per il turno di qualcun altro.
 
-- `RefactorTactics_Character_Master_Matrix.md`
-- `RefactorTactics_Characters_Wiki_Data_v0.4.xlsx`
-- Epic Games — Paragon asset release pages
+## Sinergie
+
+Phase lavora bene con chi **converte uno stato in danno** e con chi **deve restare fermo in un punto
+scomodo**: al primo apre la finestra col bagnato, al secondo regala i 18 punti vita che gli
+permettono di non arretrare.
+
+📖 [[Sinergie e combinazioni|sinergie-e-combinazioni]]
+
+## Contro chi soffre
+
+Chi le arriva addosso e chi la ignora. Con 16 danni sull'attacco base non può vincere un duello:
+un personaggio mobile che le chiude la distanza la costringe a spendere ogni azione per
+sopravvivere, e una Phase che non prepara nulla vale meno di qualsiasi altro membro della squadra.
+
+Soffre anche chi non ha bisogno del terreno: se l'avversario può scegliere una strada diversa, tutto
+il tuo lavoro resta lì dov'è.
+
+## Come affrontarlo
+
+- **Non restare nell'acqua.** Le zone che ha preparato sono il suo unico moltiplicatore.
+- **Sceglila per prima.** È l'unica del roster che rimette punti vita: toglierla di mezzo cambia la
+  durata di tutto lo scontro.
+- **Cambia strada.** Il fumo e l'acqua sono in un punto solo. Aggirarli costa meno che attraversarli.
+
+## Ambiente preferito
+
+Mappe con acqua già presente, passaggi obbligati dove la spinta conta e spazi in cui la squadra può
+stare abbastanza vicina da entrare nello stesso raggio di cura. In campo aperto, con gli alleati
+sparpagliati, è il personaggio che rende meno.
+
+## Consigli per iniziare
+
+1. Usa `Pressure Jet` per decidere dove sarà il nemico, non per abbassargli i punti vita.
+2. Lancia `Circular Tide` quando **due** alleati sono nel raggio: su uno solo stai sprecando l'attesa.
+3. Tieni `Fluid Trail` come via di fuga, non come apertura: è l'unico modo che hai per uscire da un
+   corpo a corpo.
+
+## Stato nel gioco
+
+**Giocabile.** L'attacco base con bagnato e spinta funziona. La cura ad area, l'acqua lasciata dallo
+scatto e il fumo sono **in sviluppo**. La reazione di riposizionamento **non è ancora nel gioco**.
+
+## Vedi anche
+
+- [[Indice personaggi|Personaggi]]
+- [[Acqua ed elettricità|acqua-e-elettricita]]
+- [[Terreni e ambiente|mappa-terreni-e-ambiente]]
+
+---
+
+## Per sviluppatori
+
+Identità dati, statistiche complete, tag e stato di implementazione per abilità: la scheda tecnica
+resta in [[Phase (scheda dati)|riva]] finché la migrazione non è completa
+([#757](https://github.com/DegrassiAaron/refactor-tactics-main/issues/757)). L'asset visuale viene
+dallo slot Paragon **Phase** (D-037); la mappatura sta in [[Asset hero Paragon|paragon]].
