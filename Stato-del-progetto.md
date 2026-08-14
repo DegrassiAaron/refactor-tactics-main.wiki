@@ -203,15 +203,15 @@ a scorrere la figura, non a decodificarla.
 | **#165** | `CODE` | actions_reactions | `READY` | #164 | #166, #314, #512 |
 | **#166** | `CODE` | actions_reactions | `UNKNOWN` | #165 | — |
 | **#314** | `CODE` | actions_reactions | `UNKNOWN` | #165 | — |
-| **#319** | `CODE` | actions_reactions | `READY` | — | — |
+| **#319** | `CODE` | core_simulation | `READY` | — | — |
 | **#512** | `CODE` | core_simulation | `BLOCKED` | `DecisionBoundary`, #165 | #170 |
 | **#66** | `CODE` | map_environment | `DONE` | — | #170 |
 | **#75** | `CODE` | objectives_match | `READY` | — | #170 |
 | **#170** | `CODE` | tooling_data_qa | `BLOCKED` | #512, #66, #75 | #171 |
 | **#171** | `PIE` | tooling_data_qa | `UNKNOWN` | #170 | — |
-| **#625** | `CODE` | tooling_data_qa | `READY` | — | — |
+| **#625** | `CODE` | map_environment | `READY` | — | — |
 | **#649** | `CODE` | tooling_data_qa | `READY` | — | — |
-| **#687** | `CODE` | tooling_data_qa | `READY` | — | — |
+| **#687** | `CODE` | map_environment | `READY` | — | — |
 | **#287** | `CODE` | characters_content | `READY` | — | #288, #289 |
 | **#288** | `CODE` | characters_content | `UNKNOWN` | #287 | — |
 | **#289** | `CODE` | characters_content | `UNKNOWN` | #287 | — |
@@ -236,7 +236,7 @@ portera'**, che e' l'unica cosa che nessun'altra fonte sapeva.
 
 ## Diagnostica
 
-**0 errori** · **36 warning** dal validator del registry. Un errore fa fallire il gate e blocca la consegna; un warning e' una lacuna dichiarata.
+**0 errori** · **39 warning** dal validator del registry. Un errore fa fallire il gate e blocca la consegna; un warning e' una lacuna dichiarata.
 
 ---
 
