@@ -49,6 +49,7 @@
 
 ## 🛠️ Developer Zone
 * [[TurnLog e determinismo|turnlog-e-determinismo]]
+* [[Struttura del round (dettaglio)|struttura-del-round]]
 * [[Profilo tattico|Profilo-tattico]]
 * [[Stato del progetto|Stato-del-progetto]]
 * [[Stato delle feature|Stato-delle-feature]]

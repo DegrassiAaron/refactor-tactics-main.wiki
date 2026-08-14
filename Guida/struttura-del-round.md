@@ -1,5 +1,15 @@
 # Struttura del round
 
+> 🛠️ **Pagina Developer Zone.** Descrive la sequenza del round con i suoi confini interni —
+> segmenti, decision boundary, differenza fra phase boundary e finestra di decisione.
+>
+> **Se stai imparando a giocare, la pagina è un'altra**: [[Il turno simultaneo|il-turno-simultaneo]]
+> spiega le stesse fasi dal lato di chi deve deciderci sopra, senza i confini interni.
+>
+> Questa resta perché il dettaglio serve, ed è raggiunta da
+> [[Planning e coordinazione|planning-e-coordinazione]] e
+> [[TurnLog e determinismo|turnlog-e-determinismo]].
+
 > **Tipo:** guida giocatore, non normativa
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
