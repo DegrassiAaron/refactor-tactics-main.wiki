@@ -68,14 +68,26 @@ Ti irrigidisci. Ogni colpo diretto del turno fa **10 danni in meno** — non sol
 
 A differenza di `Guard`, `Brace` protegge la **persona** e non un lato: regge anche da dietro.
 
-> ⚠️ **Il confine fra Guard e Brace è una domanda aperta, non una regola stabile.**
-> Sulla carta `Guard` è «reggo il colpo» e `Brace` è «non mi sposti». In partita, oggi, la differenza sullo
-> spostamento **non si vede**: nessuna spinta del gioco supera una cella, quindi entrambe la annullano, e
-> `Guard` resta avanti di 5 danni. `Brace` conviene solo se ti colpiscono **più di una volta** nello stesso
-> turno.
+> ℹ️ **Come scegliere fra Guard e Brace.**
+> `Guard` è la difesa del **primo colpo**: toglie di più, ma una volta sola. `Brace` è la difesa dei **colpi
+> ripetuti**: toglie di meno, su ognuno. Su un colpo solo `Guard` è avanti di 5 danni; da due colpi in su
+> `Brace` recupera e passa avanti.
 >
-> È registrato come `BAL-1` e si chiude con un playtest, non con un documento. I numeri qui sopra sono quelli
-> in vigore adesso e possono cambiare.
+> **E sullo spostamento la differenza si vede — ma solo contro una spinta forte.** Quasi tutto ciò che
+> spinge, nel gioco, sposta di una cella sola: lì entrambe le difese tengono e la scelta si gioca tutta sul
+> danno. Contro una spinta di **due** celle, invece, `Guard` cede e `Brace` regge — ed è la situazione in
+> cui la seconda mostra il proprio mestiere.
+>
+> ⚔️ **Chi produce una spinta di due**: [[Phase|riva]] con la variante d'arma **Impact**, che è quella che
+> monta di default. Se la incontri, o la porti in squadra, `Brace` smette di essere solo «meno danni su più
+> colpi».
+>
+> 🔵 **Aggiornato il 2026-08-16.** Questo riquadro diceva che il confine fra le due era «una domanda
+> aperta» e che «nessuna spinta del gioco supera una cella». Nessuna delle due è più vera: la scelta di
+> design è stata presa — le due difese restano come sono, nessun numero cambia — e la spinta di due celle
+> esiste dall'equipaggiamento. Resta una sola verifica, ed è sul **feedback a schermo**: se guardando il
+> turno non si distingue «si è piantato» da «ha parato», si interviene prima sulla presentazione e solo
+> dopo, eventualmente, sui numeri.
 
 ### Move
 
