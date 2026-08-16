@@ -73,21 +73,23 @@ A differenza di `Guard`, `Brace` protegge la **persona** e non un lato: regge an
 > ripetuti**: toglie di meno, su ognuno. Su un colpo solo `Guard` è avanti di 5 danni; da due colpi in su
 > `Brace` recupera e passa avanti.
 >
-> **E sullo spostamento la differenza si vede — ma solo contro una spinta forte.** Quasi tutto ciò che
-> spinge, nel gioco, sposta di una cella sola: lì entrambe le difese tengono e la scelta si gioca tutta sul
-> danno. Contro una spinta di **due** celle, invece, `Guard` cede e `Brace` regge — ed è la situazione in
-> cui la seconda mostra il proprio mestiere.
+> **E sullo spostamento, oggi, non c'è differenza — ma è un limite temporaneo, non una regola.** Tutto ciò
+> che spinge sposta di **una** cella sola, e a quella distanza entrambe le difese tengono: la scelta si
+> gioca tutta sul danno.
 >
-> ⚔️ **Chi produce una spinta di due**: [[Phase|riva]] con la variante d'arma **Impact**, che è quella che
-> monta di default. Se la incontri, o la porti in squadra, `Brace` smette di essere solo «meno danni su più
-> colpi».
+> ⚔️ **Quando arriverà una spinta di due celle** — la variante d'arma **Impact** di [[Phase|riva]] la
+> produce sulla carta — `Guard` **cede** e `Brace` **regge**: è la situazione in cui la seconda mostra il
+> proprio mestiere, e la regola nel motore è già scritta così.
 >
-> 🔵 **Aggiornato il 2026-08-16.** Questo riquadro diceva che il confine fra le due era «una domanda
-> aperta» e che «nessuna spinta del gioco supera una cella». Nessuna delle due è più vera: la scelta di
-> design è stata presa — le due difese restano come sono, nessun numero cambia — e la spinta di due celle
-> esiste dall'equipaggiamento. Resta una sola verifica, ed è sul **feedback a schermo**: se guardando il
-> turno non si distingue «si è piantato» da «ha parato», si interviene prima sulla presentazione e solo
-> dopo, eventualmente, sui numeri.
+> ⏳ **Perché «sulla carta»**: l'equipaggiamento non viene ancora assegnato a nessuno in partita. Le varianti
+> d'arma esistono nel catalogo e sono scelte per ogni eroe, ma nessun percorso di gioco le monta —
+> misurato il 2026-08-16. Finché non succede, la spinta resta di una cella per tutti.
+>
+> 🔵 **Aggiornato il 2026-08-16.** Questo riquadro diceva che il confine fra le due difese era «una domanda
+> aperta»: non lo è più — la scelta di design è stata presa e le due restano come sono, senza cambiare un
+> numero. ⚠️ Una prima versione di questa correzione diceva invece che la spinta forte **c'era già**,
+> perché Impact è il default di Phase: è vero nel catalogo e falso in partita, e la differenza conta
+> proprio qui.
 
 ### Move
 
