@@ -73,23 +73,24 @@ A differenza di `Guard`, `Brace` protegge la **persona** e non un lato: regge an
 > ripetuti**: toglie di meno, su ognuno. Su un colpo solo `Guard` è avanti di 5 danni; da due colpi in su
 > `Brace` recupera e passa avanti.
 >
-> **E sullo spostamento, oggi, non c'è differenza — ma è un limite temporaneo, non una regola.** Tutto ciò
-> che spinge sposta di **una** cella sola, e a quella distanza entrambe le difese tengono: la scelta si
-> gioca tutta sul danno.
+> ⚔️ **E sullo spostamento la differenza c'è, da oggi.** La variante d'arma **Impact** porta la spinta di
+> [[Phase]] da una cella a **due**, e a quella distanza `Guard` **cede** mentre `Brace` **regge**: è la
+> situazione in cui la seconda mostra il proprio mestiere. Chi non monta Impact spinge di una cella sola, e
+> lì le due difese danno lo stesso esito sullo spostamento — la scelta torna a giocarsi sul danno.
 >
-> ⚔️ **Quando arriverà una spinta di due celle** — la variante d'arma **Impact** di [[Phase|riva]] la
-> produce sulla carta — `Guard` **cede** e `Brace` **regge**: è la situazione in cui la seconda mostra il
-> proprio mestiere, e la regola nel motore è già scritta così.
+> 🔵 **Aggiornato il 2026-08-16, e questo riquadro ha detto il falso in due modi opposti prima di
+> assestarsi.** Diceva che il confine fra le due difese era «una domanda aperta»: non lo è più, la scelta
+> di design è stata presa e le due restano come sono, senza cambiare un numero. Poi una prima correzione
+> ha detto che la spinta forte **c'era già**, perché Impact è il default di Phase — vero nel catalogo e
+> falso in partita. Poi una seconda ha scritto che l'equipaggiamento non veniva assegnato «a nessuno in
+> partita», che era vero **quel giorno** e ha smesso di esserlo nello stesso: da `#1054` il gioco monta i
+> default d'equipaggiamento all'ingresso in campo, quindi Phase entra con Impact e la spinta di due celle
+> è quella che il giocatore vede davvero.
 >
-> ⏳ **Perché «sulla carta»**: l'equipaggiamento non viene ancora assegnato a nessuno in partita. Le varianti
-> d'arma esistono nel catalogo e sono scelte per ogni eroe, ma nessun percorso di gioco le monta —
-> misurato il 2026-08-16. Finché non succede, la spinta resta di una cella per tutti.
->
-> 🔵 **Aggiornato il 2026-08-16.** Questo riquadro diceva che il confine fra le due difese era «una domanda
-> aperta»: non lo è più — la scelta di design è stata presa e le due restano come sono, senza cambiare un
-> numero. ⚠️ Una prima versione di questa correzione diceva invece che la spinta forte **c'era già**,
-> perché Impact è il default di Phase: è vero nel catalogo e falso in partita, e la differenza conta
-> proprio qui.
+> ⏳ **Un limite resta, ed è dichiarato**: due eroi su quattro — [[Gadget]] e [[Wraith]] — entrano ancora
+> **senza** equipaggiamento, perché il gadget che il catalogo assegna loro non esiste in v0.1 (uno è un
+> effetto passivo che il motore non sa ancora esprimere, l'altro dipende dalla conoscenza parziale). Non
+> gli è stato dato un ripiego: meglio una lacuna visibile di un default che nessuno ha scelto.
 
 ### Move
 
