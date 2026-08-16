@@ -91,10 +91,10 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-OVERWATCH` · Release: `v0.1` · Roadmap: `E14.4`  
-> Stato: **IMPLEMENTING** · Gate: `2/10`  
+> Stato: **TESTABLE** · Gate: `5/10`  
 > Scenario: `Spec.Overwatch.HoldThenFire`  
-> Le reazioni **preparate** esistono e funzionano in partita; l'**Overwatch interattivo** di questa pagina non e' ancora deciso in una finestra live.  
-> Verificato il `2026-08-10` su `c6b56b9`
+> Le reazioni **preparate** esistono e funzionano in partita; l'**Overwatch interattivo** apre la finestra e la registra nel TurnLog dal 2026-08-14, ma nessun giocatore puo' ancora rispondere: la UI e' CP 14.6.  
+> Verificato il `2026-08-15` su `53ec531f`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-OVERWATCH -->
 

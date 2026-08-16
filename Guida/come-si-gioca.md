@@ -119,9 +119,9 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-UI-TACTICAL-CAMERA` · Release: `v0.1` · Roadmap: `E11.1`  
-> Stato: **IMPLEMENTING** · Gate: `1/6`  
+> Stato: **IMPLEMENTING** · Gate: `2/6`  
 > Scenario: `—`  
-> Verificato il `2026-08-08` su `2094b86`
+> Verificato il `2026-08-14` su `a330ba79`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-UI-TACTICAL-CAMERA -->
 

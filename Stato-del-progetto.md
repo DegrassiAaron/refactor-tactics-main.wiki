@@ -12,7 +12,7 @@ percentuale: un gate `na` esce dal denominatore invece di gonfiare la frazione.
 
 | Gate | Cosa chiede | Stato |
 |---|---|:--:|
-| **G1** | Build Game + Editor senza warning nuovi | ⏳ |
+| **G1** | Build **Editor** + **Game Development** + **Game Shipping** senza warning nuovi | ⏳ |
 | **G2** | Suite automation completa verde | ⏳ |
 | **G3** | I 10 test nominati dal catalogo esistono — **nove con quei nomi, uno rinominato di proposito** | ⏳ |
 | **G4** | Determinismo: 100 ripetizioni, checksum identico | ⏳ |
@@ -23,22 +23,22 @@ percentuale: un gate `na` esce dal denominatore invece di gonfiare la frazione.
 | **G9** | Il **subset `RELEASE-V01`** delle verifiche manuali è eseguito | ⏳ **2 verdi · 7 parziali · 8 aperte** (2026-08-09) |
 | **G10** | Partita completa 2v2 su mappa multilivello, dall'avvio alla vittoria | ⏳ |
 | **G11** | KPI misurati e registrati (anche fuori target) | ⏳ |
-| **G12** | Packaging Windows Development **e** Shipping | ✅ **2026-08-10** (CP 12.5): Development 916 MB · Shipping 569 MB, entrambi `BUILD SUCCESSFUL` |
+| **G12** | Packaging Windows Development **e** Shipping | ✅ **2026-08-16** (#923): `BUILD SUCCESSFUL`, un cook e due binari · Development 336 MB · Shipping 167 MB · `.pak` 10,8 MB |
 | **G13** | Partita giocabile **senza editor** dalla build packaged | 🟡 **2026-08-10**: partita completa fino alla vittoria sul pacchetto Development (`round 6/12`, per eliminazione, zero crash) — ma sull'**arena di test**. Riserva sotto |
 | **G14** | Documentazione allineata | ⏳ |
 | **G15** | Tracciabilità delle feature verificabile | ⏳ |
 
 ## Le feature, in due tagli
 
-**110 feature** · v0.1 **74** · v0.2 **19** · v0.3 **5** · v0.4 **4** · v0.5 **1** · v0.6 **1** · v0.7 **1** · v0.8 **1** · future **4**.
+**116 feature** · v0.1 **80** · v0.2 **19** · v0.3 **5** · v0.4 **4** · v0.5 **1** · v0.6 **1** · v0.7 **1** · v0.8 **1** · future **4**.
 
 | Stato | Quante |
 |---|--:|
 | `IDEA` | 7 |
-| `DESIGNED` | 18 |
-| `SPECIFIED` | 11 |
+| `DESIGNED` | 19 |
+| `SPECIFIED` | 14 |
 | `IMPLEMENTING` | 24 |
-| `TESTABLE` | 7 |
+| `TESTABLE` | 9 |
 | `INTEGRATED` | 22 |
 | `RELEASE_READY` | 16 |
 | `DONE` | 4 |
@@ -89,16 +89,16 @@ e' il **tipo di lavoro**, non l'evidenza — `U7` e' `ASSET` e verifica anche du
 
 ## Cosa blocca cosa
 
-La fetta «THIN_SLICE» dell'execution graph: **20 nodi**, **11 dipendenze dure**, **7 relazioni molli** (ordine consigliato o navigazione, che non bloccano).
+La fetta «THIN_SLICE» dell'execution graph: **26 nodi**, **16 dipendenze dure**, **9 relazioni molli** (ordine consigliato o navigazione, che non bloccano).
 
 | Readiness | Quanti | Significa |
 |---|--:|---|
-| `READY` | 11 | nessun prerequisito duro lo trattiene |
-| `BLOCKED` | 2 | un prerequisito duro non e' risolto |
+| `READY` | 14 | nessun prerequisito duro lo trattiene |
+| `BLOCKED` | 5 | un prerequisito duro non e' risolto |
 | `DONE` | 2 | fatto |
 | `UNKNOWN` | 5 | stato non misurabile senza rete |
 
-> ⚠️ Di **14** nodi su 20 non si conosce lo **stato**: il
+> ⚠️ Di **14** nodi su 26 non si conosce lo **stato**: il
 > generatore non parla con GitHub, e il checkpoint di quei nodi non dichiara il glifo
 > nell'owner. Non e' la stessa cosa della riga `UNKNOWN` qui sopra, che ne conta **5**: quella e' la *readiness* — i nodi che non si sa se
 > siano liberi perche' **dipendono** da uno di stato ignoto. Chi non ha prerequisiti
@@ -142,6 +142,17 @@ flowchart LR
   issue_593["#593<br/>READY"]
   i_issue_593((.)) -.- issue_593
   issue_593 -.- o_issue_593((.))
+  issue_954["⏳ #954<br/>READY"]
+  i_issue_954((.)) -.- issue_954
+  issue_955["⏳ #955<br/>READY"]
+  i_issue_955((.)) -.- issue_955
+  issue_956["⏳ #956<br/>READY"]
+  i_issue_956((.)) -.- issue_956
+  issue_957["⏳ #957<br/>BLOCKED"]
+  issue_958["⏳ #958<br/>BLOCKED"]
+  issue_958 -.- o_issue_958((.))
+  issue_959["⏳ #959<br/>BLOCKED"]
+  issue_959 -.- o_issue_959((.))
   session_U7[["🟡 U7<br/>READY"]]
   i_session_U7((.)) -.- session_U7
   session_U7 -.- o_session_U7((.))
@@ -161,9 +172,16 @@ flowchart LR
   issue_170 ==> issue_171
   issue_287 ==> issue_288
   issue_287 ==> issue_289
+  issue_512 ==> issue_957
+  issue_954 ==> issue_959
+  issue_956 ==> issue_959
+  issue_955 ==> issue_958
+  issue_957 ==> issue_958
   issue_166 -. follows .-> issue_314
   issue_314 -. follows .-> issue_319
   issue_625 -. follows .-> issue_170
+  issue_954 -. follows .-> issue_955
+  issue_954 -. follows .-> issue_956
   issue_593 -. related .-> session_U7
   issue_593 -. related .-> session_U9
   issue_649 -. related .-> issue_170
@@ -178,10 +196,10 @@ flowchart LR
   classDef unknown fill:#22262f,stroke:#4a5162,color:#99a1b3;
   classDef stub fill:#0f1115,stroke:#5a6273;
   class issue_164,issue_66 done;
-  class issue_165,issue_319,issue_75,issue_625,issue_649,issue_687,issue_287,issue_593,session_U7,session_U8,session_U9 ready;
+  class issue_165,issue_319,issue_75,issue_625,issue_649,issue_687,issue_287,issue_593,issue_954,issue_955,issue_956,session_U7,session_U8,session_U9 ready;
   class issue_166,issue_314,issue_171,issue_288,issue_289 unknown;
-  class issue_512,issue_170 blocked;
-  class i_issue_164,o_issue_166,o_issue_314,i_issue_319,o_issue_319,i_issue_66,i_issue_75,o_issue_171,i_issue_625,o_issue_625,i_issue_649,o_issue_649,i_issue_687,o_issue_687,i_issue_287,o_issue_288,o_issue_289,i_issue_593,o_issue_593,i_session_U7,o_session_U7,i_session_U8,o_session_U8,i_session_U9,o_session_U9 stub;
+  class issue_512,issue_170,issue_957,issue_958,issue_959 blocked;
+  class i_issue_164,o_issue_166,o_issue_314,i_issue_319,o_issue_319,i_issue_66,i_issue_75,o_issue_171,i_issue_625,o_issue_625,i_issue_649,o_issue_649,i_issue_687,o_issue_687,i_issue_287,o_issue_288,o_issue_289,i_issue_593,o_issue_593,i_issue_954,i_issue_955,i_issue_956,o_issue_958,o_issue_959,i_session_U7,o_session_U7,i_session_U8,o_session_U8,i_session_U9,o_session_U9 stub;
 ```
 
 **Come si legge.** Freccia piena `==>` una dipendenza dura: finche' l'origine non e' fatta,
@@ -204,7 +222,7 @@ a scorrere la figura, non a decodificarla.
 | **#166** | `CODE` | actions_reactions | `UNKNOWN` | #165 | — |
 | **#314** | `CODE` | actions_reactions | `UNKNOWN` | #165 | — |
 | **#319** | `CODE` | core_simulation | `READY` | — | — |
-| **#512** | `CODE` | core_simulation | `BLOCKED` | `DecisionBoundary`, #165 | #170 |
+| **#512** | `CODE` | core_simulation | `BLOCKED` | `DecisionBoundary`, #165 | #170, #957 |
 | **#66** | `CODE` | map_environment | `DONE` | — | #170 |
 | **#75** | `CODE` | objectives_match | `READY` | — | #170 |
 | **#170** | `CODE` | tooling_data_qa | `BLOCKED` | #512, #66, #75 | #171 |
@@ -216,6 +234,12 @@ a scorrere la figura, non a decodificarla.
 | **#288** | `CODE` | characters_content | `UNKNOWN` | #287 | — |
 | **#289** | `CODE` | characters_content | `UNKNOWN` | #287 | — |
 | **#593** | `CODE` | characters_content | `READY` | — | — |
+| **#954** | `CODE` | objectives_match | `READY` | — | #959 |
+| **#955** | `CODE` | core_simulation | `READY` | — | #958 |
+| **#956** | `CODE` | ui_presentation | `READY` | — | #959 |
+| **#957** | `CODE` | tooling_data_qa | `BLOCKED` | #512 | #958 |
+| **#958** | `CODE` | core_simulation | `BLOCKED` | #955, #957 | — |
+| **#959** | `CODE` | tooling_data_qa | `BLOCKED` | #954, #956 | — |
 | **U7** | `ASSET` | characters_content | `READY` | — | — |
 | **U8** | `ASSET` | characters_content | `READY` | — | — |
 | **U9** | `PIE` | characters_content | `READY` | — | — |
@@ -236,7 +260,7 @@ portera'**, che e' l'unica cosa che nessun'altra fonte sapeva.
 
 ## Diagnostica
 
-**0 errori** · **39 warning** dal validator del registry. Un errore fa fallire il gate e blocca la consegna; un warning e' una lacuna dichiarata.
+**0 errori** · **45 warning** dal validator del registry. Un errore fa fallire il gate e blocca la consegna; un warning e' una lacuna dichiarata.
 
 ---
 

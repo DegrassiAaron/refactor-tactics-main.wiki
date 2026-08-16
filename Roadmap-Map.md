@@ -2,7 +2,7 @@
 
 > Generata dal Feature Registry, non modificare a mano. Le corsie sono i `domain_groups` di `execution-graph.yaml`, le fasce sono le release, e ogni epic sta dove stanno le feature che la dichiarano.
 
-![Roadmap Map — 35 epic su 8 corsie e 8 release](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/roadmap/charts/roadmap-map.svg)
+![Roadmap Map — 37 epic su 8 corsie e 8 release](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/roadmap/charts/roadmap-map.svg)
 
 Il **riempimento** dice lo stato dell'epic, il **bordo** la priorita', la barra i checkpoint chiusi. Un `+n` accanto al nome significa che l'epic ha feature anche in altre corsie: e' disegnata dove sta la maggioranza, non dove sta per intero.
 
@@ -46,8 +46,10 @@ flowchart TB
     E10["🟡 E10<br/>Obiettivi dinamici e fine pa"]
     E17["🟡 E17<br/>Validazione di stress 4v4"]
     E19["🟡 E19<br/>Classe di mappa e composizio"]
+    E47["E47<br/>Mini v0.1 Autobattle: la par"]
     E11["🟡 E11<br/>HUD, log e debug"]
     E20["🟡 E20<br/>HUD Icon Language"]
+    E46["E46<br/>Frontend shell e ciclo di pa"]
     E1["✅ E1<br/>Canone, cataloghi e modello "]
     E15["🟡 E15<br/>Showcase «Il Relè» e golden "]
   end
@@ -80,6 +82,28 @@ flowchart TB
   subgraph v0_8["v0.8"]
     E43["E43<br/>Misura a lotti, e il bot che"]
   end
+  click E12 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/26"
+  click E16 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/175"
+  click E2 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/16"
+  click E8 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/22"
+  click E9 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/23"
+  click E14 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/152"
+  click E18 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/225"
+  click E4 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/18"
+  click E5 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/19"
+  click E7 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/21"
+  click E13 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/151"
+  click E21 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/286"
+  click E6 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/20"
+  click E10 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/24"
+  click E17 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/221"
+  click E19 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/214"
+  click E47 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/952"
+  click E11 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/25"
+  click E20 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/217"
+  click E46 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/934"
+  click E1 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/15"
+  click E15 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/153"
   click E23 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/324"
   click E36 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/435"
   click E38 "https://github.com/DegrassiAaron/refactor-tactics-main/issues/609"

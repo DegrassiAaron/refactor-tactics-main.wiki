@@ -2,7 +2,7 @@
 
 > `GENERATO` · Vista del **Feature Registry** (`docs/roadmap/feature-registry.yaml` nel repository del gioco).
 > Non modificare a mano: si rigenera con `python scripts/feature_registry.py wiki`.
-> Feature tracciate: **110** · Ultimo audit completo: **2026-08-08** su `2094b86`.
+> Feature tracciate: **116** · Ultimo audit completo: **2026-08-08** su `2094b86`.
 
 Questa pagina dice **cosa esiste davvero**. Una meccanica descritta altrove nella Wiki e
 marcata qui come `SPECIFIED` o `DESIGNED` e' progettata, non giocabile: la Wiki racconta
@@ -32,7 +32,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 |---|---|---|---|---:|---|
 | `RT-FEAT-ACTION-BASIC-ATTACK-PROFILES` | Profili di attacco base per eroe | E4 | **RELEASE_READY** | 7/9 | `Combat.BasicAttack` · `Combat.BastionImpactShotSlows` |
 | `RT-FEAT-ACTION-COOLDOWNS` | Cooldown ed economia delle risorse | E4.4 | **TESTABLE** | 6/9 | `Spec.ActionEconomy.CooldownBlocksWithSlotFree` |
-| `RT-FEAT-ACTION-DASH-DISPLACEMENT` | Dash e spostamento forzato | E2.5, E2.5 | **RELEASE_READY** | 8/9 | `Visual.Combat.PushResistance` |
+| `RT-FEAT-ACTION-DASH-DISPLACEMENT` | Dash e spostamento forzato | E2.5, E2.5 | **RELEASE_READY** | 8/9 | `Visual.Combat.PushResistance` · `Spec.Movement.DashDiscardsPlannedMove` |
 | `RT-FEAT-ACTION-ENGINE` | Motore delle azioni a priorità intera | E4.1, E4.3, E4.8 | **RELEASE_READY** | 8/9 | `Movement.Collision` · `Movement.SwapRejectedByPlanning` |
 | `RT-FEAT-ACTION-EQUIPMENT` | Equipaggiamento e loadout | E7.1, E7.2, E7.3, E7.4, E7.5 | **IMPLEMENTING** | 1/8 | `Spec.Reaction.AnchorCancelsPush` |
 | `RT-FEAT-ACTION-GENERIC` | Azioni generiche del catalogo | E4.4, E4.6, E4.7 | **IMPLEMENTING** | 3/9 | `Combat.BasicAttack` · `Movement.Basic` |
@@ -102,6 +102,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
+| `RT-FEAT-MATCH-AUTOBATTLE` | Partita non presidiata — bot contro bot, dall'avvio al vincitore | E47.1, E47.6 | **DESIGNED** | 0/8 | _pianificato_ |
 | `RT-FEAT-MATCH-END-CONDITIONS` | Fine partita a tre vie | E10.3 | **RELEASE_READY** | 7/9 | `Visual.Combat.Defeat` · `RT_Showcase_Relay_v01` |
 | `RT-FEAT-MATCH-FORMAT` | Formato di partita e classe di mappa | E19.1, E19.2 | **TESTABLE** | 5/8 | — |
 | `RT-FEAT-MATCH-PACING` | Pacing del turno e del match | E12.4 | **TESTABLE** | 5/8 | — |
@@ -129,10 +130,10 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-REACTION-CLASH` | Reaction Clash (opportunity contested) | E14.7 | **SPECIFIED** | 1/10 | `Spec.Clash.ReadBeatsStand` · `Spec.Clash.StandBeatsShift` |
-| `RT-FEAT-REACTION-FAST` | Fast Reaction con finestra limitata | E14.5, E14.6 | **SPECIFIED** | 1/10 | — |
+| `RT-FEAT-REACTION-FAST` | Fast Reaction con finestra limitata | E14.5, E14.6 | **TESTABLE** | 5/10 | — |
 | `RT-FEAT-REACTION-FAST-ACTION` | Fast Action come continuazione della propria azione | E14.6 | **DESIGNED** | 0/10 | — |
-| `RT-FEAT-REACTION-OPPORTUNITY` | Modello Opportunity → Commit | E14.3 | **IMPLEMENTING** | 3/10 | — |
-| `RT-FEAT-REACTION-OVERWATCH` | Overwatch universale profilabile | E14.4 | **IMPLEMENTING** | 2/10 | `Spec.Overwatch.HoldThenFire` |
+| `RT-FEAT-REACTION-OPPORTUNITY` | Modello Opportunity → Commit | E14.3 | **IMPLEMENTING** | 4/10 | — |
+| `RT-FEAT-REACTION-OVERWATCH` | Overwatch universale profilabile | E14.4 | **TESTABLE** | 5/10 | `Spec.Overwatch.HoldThenFire` |
 | `RT-FEAT-REACTION-PREPARED` | Reazioni preparate in planning | E5.1, E5.2, E5.3, E5.4, E5.5 | **INTEGRATED** | 7/9 | `Combat.CounterStrikesBack` · `Combat.NoCounterWhenUnarmed` |
 | `RT-FEAT-REACTION-PROFILE` | Reaction Profile armato da Brace | E14.7 | **IMPLEMENTING** | 1/9 | `Visual.Combat.BraceReducesEveryHit` · `Spec.Facing.BraceHoldsFromBehind` |
 
@@ -155,14 +156,19 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-UI-ACTION-GHOSTS` | Action Ghosts e Ghost Timeline | E11.5, E11.6 | **SPECIFIED** | 1/8 | — |
+| `RT-FEAT-UI-BOARD-GRAMMAR` | Grammatica visiva della board — colore e forma, mai solo il colore | E47.3 | **IMPLEMENTING** | 0/7 | — |
 | `RT-FEAT-UI-CERTAINTY` | Livelli di certezza degli intenti alleati | E11.2 | **IMPLEMENTING** | 3/8 | — |
 | `RT-FEAT-UI-COMBAT-LOG` | Combat log e spiegabilità | E11.3 | **RELEASE_READY** | 6/7 | `Visual.Core.PhaseOrder` |
+| `RT-FEAT-UI-FRONTEND-MAIN-MENU` | Main Menu, e l'avvio del pacchetto | E46.3 | **SPECIFIED** | 1/5 | — |
+| `RT-FEAT-UI-FRONTEND-MATCH-FLOW` | Play, Result e il ritorno al menu | E46.4, E46.5 | **SPECIFIED** | 1/6 | — |
+| `RT-FEAT-UI-FRONTEND-PAUSE` | Pause, e lo smontaggio della partita | E46.6 | **SPECIFIED** | 1/5 | — |
+| `RT-FEAT-UI-FRONTEND-SHELL` | Frontend root, navigation controller e stati comuni | E46.1, E46.2 | **SPECIFIED** | 1/6 | — |
 | `RT-FEAT-UI-ICON-LANGUAGE` | HUD Icon Language | E20.1, E20.2, E20.3 | **IMPLEMENTING** | 1/7 | — |
 | `RT-FEAT-UI-PLANNING` | HUD di planning, selezione e preview | E11.1 | **RELEASE_READY** | 6/7 | `Movement.SwapRejectedByPlanning` · `Visual.Core.PhaseOrder` |
 | `RT-FEAT-UI-POINTER-INTERACTION` | Contratto del puntatore — Hover, LMB, RMB | E11.8 | **IMPLEMENTING** | 1/8 | _pianificato_ |
 | `RT-FEAT-UI-SCENARIO-BROWSER` | Selettore e indice degli scenari | fuori scope | **INTEGRATED** | 6/8 | `Movement.Basic` |
 | `RT-FEAT-UI-SCREEN-HUD` | Screen HUD in UMG (layer §4.1) | E11.7 | **IMPLEMENTING** | 1/7 | — |
-| `RT-FEAT-UI-TACTICAL-CAMERA` | Camera tattica | E11.1 | **IMPLEMENTING** | 1/6 | — |
+| `RT-FEAT-UI-TACTICAL-CAMERA` | Camera tattica | E11.1 | **IMPLEMENTING** | 2/6 | — |
 | `RT-FEAT-UI-WARNINGS` | Avvisi di collisione, fuoco amico e risorse | E11.1, E11.2 | **IMPLEMENTING** | 3/7 | `Combat.FriendlyFire` · `Combat.SplashHitsAlliesNotSelf` |
 
 ## Release v0.2

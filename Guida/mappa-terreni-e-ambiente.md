@@ -4,6 +4,16 @@
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-BOARD-GRAMMAR -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-UI-BOARD-GRAMMAR` · Release: `v0.1` · Roadmap: `E47.3`  
+> Stato: **IMPLEMENTING** · Gate: `0/7`  
+> Scenario: `—`  
+> Verificato il `2026-08-16` su `80d967ee`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-BOARD-GRAMMAR -->
+
 ![La mappa è un'arma: superfici, oggetti, coperture e transizioni su una scena esagonale isometrica](images/wiki/core/05_mappa-e-un-arma.png)
 
 ## La mappa è un grafo tattico
