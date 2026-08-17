@@ -10,7 +10,10 @@
 > [[Planning e coordinazione|planning-e-coordinazione]] e
 > [[TurnLog e determinismo|turnlog-e-determinismo]].
 
-> **Tipo:** guida giocatore, non normativa
+> **Tipo:** pagina tecnica, non normativa. È la **gemella** di
+> [[Il turno simultaneo|il-turno-simultaneo]]: quella risponde a «cosa decido in partita», questa a
+> «dov'è esattamente il confine». Vale la stessa convenzione delle schede dati, sotto un nome più
+> vecchio — vedi le coppie `*-scheda-dati`.
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 

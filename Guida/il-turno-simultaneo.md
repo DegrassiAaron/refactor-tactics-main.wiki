@@ -52,7 +52,7 @@ arriverai. E se un nemico decide di andarsene con un Dash, quando i colpi parton
 Non è una penalità: è la leva. Chi capisce quale fase occupa ogni azione può far arrivare la propria
 prima di quella avversaria.
 
-## Esempio di round
+## Esempio
 
 **Prima** · Due unità si fronteggiano a distanza media, con una copertura in mezzo. Tu hai un'unità in
 posizione arretrata, l'avversario una davanti alla copertura.
@@ -113,14 +113,37 @@ fase si incontrano davvero — due unità che entrano nella stessa cella nello s
 essere risolte da una regola, non dal caso. È lì che nascono le collisioni, le spinte e le situazioni
 in cui nessuno dei due ottiene quello che voleva.
 
-## Stato nel gioco
-
-**Giocabile.** L'ordine delle fasi e il planning simultaneo sono il cuore della v0.1. Le finestre di
-reazione interattive sono **in sviluppo**: alcune si comportano già così, altre si risolvono da sole
-con una scelta automatica.
-
 ## Vedi anche
 
 - [[La tua prima partita|la-tua-prima-partita]]
 - [[Azioni e movimento|azioni-e-movimento]]
 - [[Reazioni, Overwatch e predizione|reazioni-overwatch-e-previsioni]]
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-TURN -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CORE-TURN` · Release: `v0.1` · Roadmap: `E2.2, E2.1`  
+> Stato: **RELEASE_READY** · Gate: `8/9`  
+> Scenario: `Visual.Core.PhaseOrder`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-TURN -->
+
+## Fonti normative
+
+- `docs/gameplay/spec-sequenza-turno.md`
+- `docs/decisions/adr-0003-modello-azioni-v01.md`
+- `docs/decisions/adr-0004-finestre-di-reazione.md`
+
+---
+
+## Per sviluppatori
+
+I confini interni del round — segmenti, `phase boundary` contro `decision boundary`, e il ciclo
+`snapshot → segmento → boundary`: la pagina tecnica è
+[[Struttura del round|struttura-del-round]], ed è un documento **separato per scelta**. Questa pagina
+risponde a «cosa decido in partita»; quella risponde a «dov'è esattamente il confine».
