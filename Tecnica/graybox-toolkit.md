@@ -36,6 +36,8 @@ La regola che li tiene insieme: **niente si distingue dal solo colore.** Se due 
 
 > ⚠️ **È una scala d'arte, non di design.** Serve a dimensionare mesh e proporzioni — *quanto è grande questo modello*. **Non** si usa per dimensionare mappe: quelle si misurano contando i **Move** necessari ad attraversarle, non i metri.
 
+> 🔴 **E non è la scala a cui gira il gioco oggi.** Nessuna mappa del progetto imposta quel valore: girano tutte al default, che è un lato di **1,00 m** — cella larga `~1,73 m` invece di `~2,60 m`. Le due scale divergono di **1,5×**, e quale delle due debba governare è una domanda aperta. Chi modella oggi sta autorando per una cella che nessuna mappa ha.
+
 ## Quello che l'immagine dice e il progetto no
 
 L'infografica qui sopra è una vista d'insieme, e su **tre** punti semplifica in modo che contraddice le regole del gioco. Vale la pena saperlo prima di usarla come riferimento.
@@ -46,7 +48,7 @@ L'infografica qui sopra è una vista d'insieme, e su **tre** punti semplifica in
 | «Pivot centrato» | Il pivot è **in basso al centro** per gli oggetti che stanno *dentro* una cella, e al **centro del bordo** per quelli che stanno *fra* due celle |
 | «Niente sbordo oltre il volume cella» | Vale solo per gli oggetti legati a una cella. Una **copertura o una porta stanno sul bordo**, che appartiene a due celle: sporgono da entrambe, ed è corretto |
 
-E l'**ingombro dell'unità** indicato — `1,10–1,20 m` — è la misura del cilindro **di oggi**, non un obiettivo: occupa quasi la metà della larghezza della cella, e lasciare spazio leggibile a coperture, percorsi e superfici richiederebbe di ridurlo. È una domanda ancora aperta.
+E l'**ingombro dell'unità** indicato — `1,10–1,20 m` — è la misura del cilindro **di oggi**, non un obiettivo. Misurato nella scala a cui le mappe girano davvero, occupa il **69%** della larghezza della cella: lasciare spazio leggibile a coperture, percorsi e superfici richiederebbe di ridurlo a circa un terzo di quanto è. È una domanda ancora aperta.
 
 ## Architettura — una proposta, non il codice di oggi
 
