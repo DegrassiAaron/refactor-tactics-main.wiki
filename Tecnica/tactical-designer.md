@@ -2,16 +2,6 @@
 
 > **Tipo:** pagina della Developer Zone, orientata a chi **usa** gli strumenti. Non è normativa.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-MAP-EDITOR -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-TOOL-MAP-EDITOR` · Release: `v0.1` · Roadmap: `M9`  
-> Stato: **INTEGRATED** · Gate: `5/6`  
-> Scenario: `—`  
-> Verificato il `2026-08-12` su `4fce92ca`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-MAP-EDITOR -->
-
 Questa pagina risponde a una domanda pratica: *come faccio a costruire una situazione tattica, farla girare e
 capire perché è finita così?*
 
@@ -44,7 +34,7 @@ non vivono dentro il modulo dell'editor: quel modulo non ha test, e ciò che nas
 
 ---
 
-## 1. Disegnare una mappa — *esiste*
+## 1. Disegnare una mappa
 
 La mappa si costruisce dentro Unreal con la **modalità Hex Map**, che ha cinque strumenti.
 
@@ -81,7 +71,7 @@ quelle dipinte a mano. Un rebake non cancella il tuo lavoro manuale.
 
 ---
 
-## 2. Costruire una situazione — *parziale*
+## 2. Costruire una situazione
 
 Uno **scenario** è un file JSON in `Scenarios/`: chi c'è in campo, cosa fa turno per turno, e cosa deve
 risultare vero alla fine. Il runner lo esegue attraverso il percorso di gioco reale — piani sulle unità,
@@ -106,7 +96,7 @@ Uno scenario può dichiarare:
 
 ---
 
-## 3. Farla girare e leggerla — *esiste*
+## 3. Farla girare e leggerla
 
 Dalla console del gioco:
 
@@ -139,7 +129,7 @@ ricalcolare nulla.
 
 ---
 
-## 4. Capire *perché* — ⏳ in gran parte da costruire
+## 4. Capire *perché*
 
 Quello che il gioco già sa dire, e che l'editor non mostra ancora:
 
@@ -153,7 +143,7 @@ Oggi per rispondere a queste domande si esegue una partita o uno scenario e si l
 
 ---
 
-## 5. Provare un bilanciamento diverso — ⏳ non esiste
+## 5. Provare un bilanciamento diverso
 
 Non c'è modo di configurare una **variante** di un'abilità senza toccare il dato di produzione, né di
 confrontare due configurazioni su una serie di scenari.
@@ -178,3 +168,66 @@ che lo compone non è una misura, è un'opinione con i decimali.
 | A che punto è ciascuna feature | [[Stato delle feature|Stato-delle-feature]] |
 | Il modello e i confini fra editor e runtime | `docs/technical/spec-tactical-designer.md` |
 | Che lavoro è aperto | [#1105](https://github.com/DegrassiAaron/refactor-tactics-main/issues/1105) |
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+Le cinque sezioni qui sopra sono cinque workspace, e ognuna ha la propria riga: è il motivo per cui
+i titoli non portano più un'etichetta scritta a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-VALIDATION -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-TOOL-VALIDATION` · Release: `v0.1` · Roadmap: `E1.4`  
+> Stato: **DONE** · Gate: `5/5`  
+> Scenario: `—`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-VALIDATION -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-DEBUG-CONSOLE -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-TOOL-DEBUG-CONSOLE` · Release: `v0.1` · Roadmap: `E11.4`  
+> Stato: **IMPLEMENTING** · Gate: `3/6`  
+> Scenario: `—`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-DEBUG-CONSOLE -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-BALANCE-GROUND -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-TOOL-BALANCE-GROUND` · Release: `v0.1` · Roadmap: `E1.2`  
+> Stato: **IMPLEMENTING** · Gate: `3/6`  
+> Scenario: `—`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-BALANCE-GROUND -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-SCENARIO-COMPOSER -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-TOOL-SCENARIO-COMPOSER` · Release: `future` · Roadmap: `M9`  
+> Stato: **DESIGNED** · Gate: `0/7`  
+> Scenario: `—`  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-SCENARIO-COMPOSER -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-MAP-EDITOR -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-TOOL-MAP-EDITOR` · Release: `v0.1` · Roadmap: `M9`  
+> Stato: **INTEGRATED** · Gate: `5/6`  
+> Scenario: `—`  
+> Verificato il `2026-08-12` su `4fce92ca`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-MAP-EDITOR -->
+
+## Fonti normative
+
+- `docs/technical/spec-tactical-designer.md` — il modello e i confini fra editor e runtime
+- `docs/technical/scenario-map.md` — owner del conteggio degli scenari
+- `docs/technical/architettura-codice.md`
