@@ -47,7 +47,9 @@ La regola che li tiene insieme: **niente si distingue dal solo colore.** Se due 
 >
 > ⏱️ **Il cambio non è ancora atterrato.** Finché la issue di migrazione è aperta il gioco gira ancora a `1,00 m`, quindi un asset modellato adesso è **corretto per il canone e 1,5× grande per la mappa di oggi**. Modella comunque a `2,60 m`: rifarlo alla scala vecchia significherebbe rifarlo due volte.
 >
-> Il costo è più piccolo di quanto sembri — **due righe di default e zero asset**, perché nessuna mappa serializza quel valore e cambiarlo le migra tutte insieme. La parte cara è un'altra: ciò che è posato a mano in coordinate mondo dentro i livelli **non scala**, e si vede solo aprendoli.
+> Il costo è più piccolo di quanto sembri — **due righe di default e zero asset**, perché nessuna mappa serializza quel valore e cambiarlo le migra tutte insieme. C'è anche un test da aggiornare, e vale la pena saperlo: qualcuno aveva scritto una guardia che *pinna* quel default, con accanto la frase «non si cambia senza migrazione». Ha fatto esattamente il suo lavoro.
+>
+> La parte cara è un'altra: ciò che è posato a mano in coordinate mondo dentro i livelli **non scala**, e si vede solo aprendoli.
 
 ## Quello che l'immagine dice e il progetto no
 
