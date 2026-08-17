@@ -129,6 +129,16 @@ Da leggere in `docs/DOC_CONFLICT_MATRIX.md` e `docs/OPEN_DECISIONS.md` — **non
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-EQUIPMENT -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-EQUIPMENT` · Release: `v0.1` · Roadmap: `E7.1, E7.2, E7.3, E7.4, E7.5`  
+> Stato: **IMPLEMENTING** · Gate: `1/8`  
+> Scenario: `Spec.Reaction.AnchorCancelsPush`  
+> Verificato il `2026-08-11` su `891534c`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-EQUIPMENT -->
+
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-PATHFINDING -->
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  

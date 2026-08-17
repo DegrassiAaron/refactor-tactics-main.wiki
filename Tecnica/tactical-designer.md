@@ -173,6 +173,16 @@ che lo compone non è una misura, è un'opinione con i decimali.
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-SCENARIO-BROWSER -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-UI-SCENARIO-BROWSER` · Release: `v0.1` · Roadmap: `fuori scope`  
+> Stato: **INTEGRATED** · Gate: `6/8`  
+> Scenario: `Movement.Basic`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-SCENARIO-BROWSER -->
+
 Le cinque sezioni qui sopra sono cinque workspace, e ognuna ha la propria riga: è il motivo per cui
 i titoli non portano più un'etichetta scritta a mano.
 
