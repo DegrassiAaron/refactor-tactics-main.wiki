@@ -9,6 +9,16 @@
 > Nella figura «HOLD / COMMIT» accosta due cose diverse: il **Commit** chiude il piano a fine Planning,
 > mentre `HOLD` è la risposta di default quando una finestra scade. Il testo qui sotto è quello valido.
 
+## In breve
+
+Reagire vuol dire **decidere in un momento diverso**, e i momenti sono tre: prepari la risposta in
+pianificazione e parte da sola; scegli dal vivo mentre il turno si risolve; oppure decidi tutto in
+anticipo e scommetti su dove sarà l'avversario. Il Reaction Clash è il caso in cui la scelta dal vivo
+la fate **in due, in cieco**.
+
+L'Overwatch è la reazione che incontrerai più spesso: costa l'azione principale, e se nessuno entra
+nella tua linea l'hai spesa per niente.
+
 ## Tre concetti diversi
 
 ### Prepared Reaction
@@ -202,13 +212,27 @@ scelto: un difensore regge male una sconfitta ma vince poco, un duellante vince 
 Il reveal avviene **allo scadere del tempo**, sempre: nessuno dei due può capire dall'attesa quando l'altro
 ha deciso.
 
-## Automatic, Conditional, FastSelect
+## Esempio
 
-Non sono tre sistemi diversi:
+Lo scenario che il gioco esegue per questa regola è `Spec.Overwatch.HoldThenFire`, e racconta due
+turni con la stessa unità armata.
 
-- **Automatic:** resta una sola risposta valida;
-- **Conditional:** una condizione scelta nel Planning riduce le risposte al trigger;
-- **FastSelect:** restano più risposte e il giocatore sceglie live.
+Wraith arma l'Overwatch e copre un corridoio. Gadget ci entra per primo: la finestra si apre e la
+risposta è `HOLD` — l'Overwatch **resta armato** e la charge non si spende. Poi entra Phase, e questa
+volta la risposta è `FIRE`: il colpo parte e il movimento di Phase **si tronca nella cella
+raggiunta**, invece di proseguire fino a dove era pianificato.
+
+Due domande, due risposte diverse, e alla fine nessuna decisione rimasta in sospeso. È il caso che
+mostra la cosa da capire: tenere il fuoco è una **scelta**, non un rinvio.
+
+## Cosa deve ricordare il giocatore
+
+- Se vuoi tenere l'Overwatch armato, **premi `HOLD`**. Lasciar scadere dà lo stesso esito in campo,
+  ma ti costa l'intera finestra di riserva: il gioco non distingue chi ha aspettato da chi non c'era.
+- **Dichiarare una condizione conviene sempre.** Non ti toglie opzioni: toglie le domande. Se dopo la
+  condizione resta una sola risposta legale, la finestra non si apre e la partita non si ferma.
+- **Armare l'Overwatch spende l'azione principale.** Se nessuno entra nella tua linea, quel turno non
+  hai attaccato — ed è voluto: la previsione deve avere un costo.
 
 ## Stato di sviluppo
 
@@ -325,3 +349,13 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 - `docs/decisions/adr-0004-finestre-di-reazione.md`
 - `docs/gameplay/spec-reaction-clash-e14.md`
 - `docs/gameplay/spec-decision-time-bank.md`
+
+---
+
+## Per sviluppatori
+
+Identità dei tipi, cardinalità delle risposte, parametri, contratto di TurnLog e privacy, e cosa
+separa una decisione **presa** da una **implementata**: la scheda tecnica è
+[[Reazioni (scheda dati)|reazioni-overwatch-e-previsioni-scheda-dati]], ed è un documento **separato
+per scelta**. Questa pagina risponde a «cosa decido in partita»; quella risponde a «qual è il modello,
+e chi ne è owner».
