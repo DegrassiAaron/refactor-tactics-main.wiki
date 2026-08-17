@@ -33,13 +33,15 @@ La regola che li tiene insieme: **niente si distingue dal solo colore.** Se due 
 | Larghezza della cella (lato a lato) | ~2,60 m |
 | Da vertice a vertice | 3,00 m |
 | Raggio interno | ~1,30 m |
-| **Quota fra un piano e il successivo** | **2,50 m** |
+| **Altezza del volume-cella** | **2,50 m** |
 
 > ⚠️ **È una scala d'arte, non di design.** Serve a dimensionare mesh e proporzioni — *quanto è grande questo modello*. **Non** si usa per dimensionare mappe: quelle si misurano contando i **Move** necessari ad attraversarle, non i metri.
 
-> 🔵 **La quota di piano non si deriva dal lato della cella**, ed è una scelta. Quando il lato è passato da 1,00 a 1,50 m, la quota è rimasta a 2,50: chi modella in verticale ha **due riferimenti indipendenti**, la pianta e l'alzato.
+> 🔑 **Una cella non è un pavimento esagonale: è un volume.** Un prisma di lato 1,50 m e alto 2,50 m, e i prismi si toccano anche in verticale — sopra il soffitto di una cella c'è il pavimento di quella del piano sopra, senza intercapedine.
 >
-> L'effetto è che la cella smette di sembrare un pozzo — era più alta che larga (rapporto `1,44`), ora è quasi quadrata in sezione (`0,96`) — e **tutto ciò che ci sta dentro si rimpicciolisce senza che nessuna misura cambi**: una copertura alta resta il 22% dell'altezza di piano ma passa dal 32% al 21% della larghezza, e l'unità dal 69% al 46%. È metà di quello che il kit chiedeva, ottenuto non facendo nulla.
+> Le due dimensioni sono **indipendenti**: quando il lato è passato da 1,00 a 1,50 m, l'altezza è rimasta 2,50. Chi modella ha due riferimenti, la pianta e l'alzato, e non deriva l'uno dall'altro. **Le larghezze si misurano sulla larghezza, le altezze sull'altezza** — sembra ovvio detto così, ma il contratto ha misurato le altezze contro la larghezza fino al 2026-08-17, e il modo in cui l'errore si è mostrato vale la pena raccontarlo: la guida chiamata *«massima»* valeva il **69%** del volume con la scala vecchia e il **104%** con quella nuova. Una massima che sfora ciò che delimita, e che cambia segno quando cambia la scala, è la firma di un denominatore sbagliato.
+>
+> L'effetto della cella più larga a parità di altezza è che smette di sembrare un pozzo — era più alta che larga (rapporto `1,44`), ora è quasi quadrata in sezione (`0,96`) — e **tutto ciò che ci sta dentro si rimpicciolisce senza che nessuna misura cambi**: una copertura alta resta il 22% dell'altezza ma passa dal 32% al 21% della larghezza, e l'unità dal 69% al 46%. È metà di quello che il kit chiedeva, ottenuto non facendo nulla.
 
 > ✅ **Ed è la scala che governa anche il mondo — deciso il 2026-08-17.** Per otto giorni non lo era: nessuna mappa impostava quel valore, giravano tutte al default di **1,00 m**, e le due scale divergevano di **1,5×**. La decisione (`D-163`) sceglie la scala d'arte, e le mappe si adeguano.
 >
