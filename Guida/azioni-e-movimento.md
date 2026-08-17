@@ -10,6 +10,15 @@
 > speciale**, con cooldown, non una fondamentale garantita a ogni eroe. E accorpa `Brace / Guard` in una
 > sola voce: sono **due azioni distinte**. Fa testo l'elenco qui sotto.
 
+## In breve
+
+Ogni turno ti dà **un movimento, un'azione principale e una reazione**. Non sono punti da spendere:
+sono posti da occupare, e due azioni leggere non valgono una pesante. Per questo la domanda vera non è
+*quanto* posso fare, ma **quando mi muovo** — schivo e sparo, oppure sparo e mi riparo.
+
+Se un'azione ti è vietata, guarda **quale** limite te la sta vietando: lo slot, i punti movimento, la
+rotazione o la ricarica sono quattro cose diverse e portano a quattro mosse diverse.
+
 ## Le azioni generiche
 
 La grammatica comune del gioco è di **sette** voci:
@@ -232,6 +241,24 @@ Da questo segue una cosa che vale la pena tenere a mente: **la stessa cella vale
 lato da cui la raggiungi**, e un percorso più lungo può essere la mossa migliore perché ti fa arrivare
 guardando dalla parte giusta. Un movimento bloccato non ti regala una rotazione.
 
+## Esempio
+
+Lo scenario `Spec.ActionEconomy.CooldownBlocksWithSlotFree` racconta il caso in una riga: **l'azione
+principale è libera, e l'abilità resta comunque illegale**, perché non è ancora ricaricata.
+
+Il punto non è che sia vietata: è che il gioco te lo dice con una ragione **diversa** da «slot
+occupato». Sullo schermo le due situazioni si somigliano, ma portano a mosse opposte — con lo slot
+occupato cambi azione, con la ricarica in corso cambi turno, o cambi personaggio.
+
+## Cosa deve ricordare il giocatore
+
+- **Non c'è un totale da far quadrare.** Guardia e attacco non convivono perché sono lo stesso posto,
+  non perché sforerebbero: chiedersi come «spendere meglio» il turno è la domanda sbagliata.
+- **Quando ti muovi conta più di quanto ti muovi.** Schivo-e-sparo e sparo-e-riparati aprono due turni
+  diversi, e nessuno dei due domina l'altro.
+- **Se un'azione è più forte, cerca cosa paga.** Lo svantaggio è dichiarato sull'azione e lo vedi
+  prima di sceglierla: è lì che sta la differenza fra due azioni che sembrano fare la stessa cosa.
+
 ## Stato di sviluppo
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
@@ -344,3 +371,13 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 - specifica dell'economia del turno — come i limiti si tengono insieme
 - specifica della sequenza del turno — l'ordine delle fasi
 - brief delle azioni generiche e dell'Overwatch
+
+---
+
+## Per sviluppatori
+
+Mappa slot → fase, forma di un piano completo, le quattro forme di drawback col criterio di revisione
+del catalogo, e i conflitti ancora aperti sull'economia delle risorse: la scheda tecnica è
+[[Azioni e movimento (scheda dati)|azioni-e-movimento-scheda-dati]], ed è un documento **separato per
+scelta**. Questa pagina risponde a «cosa decido in partita»; quella risponde a «quali sono i numeri, e
+chi ne è owner».
