@@ -2,7 +2,7 @@
 
 > `GENERATO` · Vista del **Feature Registry** (`docs/roadmap/feature-registry.yaml` nel repository del gioco).
 > Non modificare a mano: si rigenera con `python scripts/feature_registry.py wiki`.
-> Feature tracciate: **118** · Ultimo audit completo: **2026-08-08** su `2094b86`.
+> Feature tracciate: **120** · Ultimo audit completo: **2026-08-08** su `2094b86`.
 
 Questa pagina dice **cosa esiste davvero**. Una meccanica descritta altrove nella Wiki e
 marcata qui come `SPECIFIED` o `DESIGNED` e' progettata, non giocabile: la Wiki racconta
@@ -324,3 +324,5 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-TOOL-CONTROL-CENTER` | Project Control Center — la UI web del registry | — | **IMPLEMENTING** | 2/6 | — |
+| `RT-FEAT-TOOL-SCENARIO-COMPOSER` | Scenario Composer — authoring visuale sopra il formato scenario canonico | M9 | **DESIGNED** | 0/7 | — |
+| `RT-FEAT-TOOL-SKILL-WORKBENCH` | Skill Workbench — varianti di abilita' separate dal dato di produzione | M9 | **DESIGNED** | 0/7 | — |

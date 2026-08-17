@@ -30,12 +30,12 @@ percentuale: un gate `na` esce dal denominatore invece di gonfiare la frazione.
 
 ## Le feature, in due tagli
 
-**118 feature** · v0.1 **82** · v0.2 **19** · v0.3 **5** · v0.4 **4** · v0.5 **1** · v0.6 **1** · v0.7 **1** · v0.8 **1** · future **4**.
+**120 feature** · v0.1 **82** · v0.2 **19** · v0.3 **5** · v0.4 **4** · v0.5 **1** · v0.6 **1** · v0.7 **1** · v0.8 **1** · future **6**.
 
 | Stato | Quante |
 |---|--:|
 | `IDEA` | 7 |
-| `DESIGNED` | 19 |
+| `DESIGNED` | 21 |
 | `SPECIFIED` | 13 |
 | `IMPLEMENTING` | 27 |
 | `TESTABLE` | 9 |
