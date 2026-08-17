@@ -9,6 +9,15 @@
 Il Planning è la fase in cui si decide tutto. Dura al massimo **30 s** nel 2v2 della v0.1 — è un parametro di
 formato, non una costante del gioco — e finisce quando tutti sono `Ready` oppure quando il timer scade.
 
+## In breve
+
+Pianificate **tutti insieme e in segreto**: vedi il tuo piano e quello della tua squadra, mai quello
+avversario. Non è nascosto dalla grafica — non arriva proprio al tuo computer.
+
+Dentro la squadra invece si vede tutto, e serve: i piani degli alleati appaiono come ghost disposti
+per fase, e l'anteprima ti dice **quanto fidarti** di ciò che mostra, distinguendo ciò che è certo da
+ciò che dipende da un alleato e da ciò che dipende dal nemico.
+
 ## Cosa vedi e cosa non vedi
 
 Questa è la regola più importante della fase, e non è una scelta di interfaccia:
@@ -59,9 +68,29 @@ Nella v0.1 *incerto* copre ciò che dipende davvero dall'avversario — un bersa
 collisione possibile, una reazione nemica. Non copre la visibilità: la mappa statica resta nota e la
 conoscenza parziale arriva con la sua epic dedicata.
 
+## Esempio
+
+Pianifichi un tiro su un nemico fermo. Il tuo compagno, nello stesso momento, dichiara uno
+spostamento che gli passa davanti alla linea.
+
+L'anteprima ti dà due righe con due valori diversi. Il tuo tiro è **Previsto**: dipende da un intento
+alleato, che conosci ma che può ancora cambiare. La reazione del nemico che copre quel corridoio resta
+**Incerto**, perché dipende da qualcuno che non puoi vedere.
+
+Se il compagno toglie il `Ready` e cambia percorso, la prima riga cambia con lui — e te ne accorgi
+prima del Commit. La seconda non cambierà mai prima della Resolution, e nessuna informazione in tuo
+possesso può migliorarla: è lì che si decide se il piano vale il rischio.
+
 ## Cosa deve ricordare il giocatore
 
 > **La coordinazione è informazione condivisa dentro la squadra, non informazione rubata all'avversario.**
+
+- **Guarda i ghost prima di scegliere il bersaglio.** Sono disposti per fase: dove sarà l'alleato nel
+  Dash, da dove sparerà nel Blast, dove finirà nel Move. Metà delle collisioni fra alleati si evitano lì.
+- **Tratta «Previsto» e «Incerto» in modo diverso.** Il primo lo puoi risolvere parlando con la squadra;
+  il secondo no, e insistere è come pianificare due volte lo stesso turno.
+- **`Ready` non è un tasto di cortesia.** Chiude il tuo piano per il round: dopo il Commit non si
+  riscrive niente.
 
 ## Collegamenti
 
@@ -88,3 +117,13 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 - `docs/technical/brief-planning-visuale.md`
 - `docs/gameplay/spec-durata-partita-e-scala-mappe.md`
 - `docs/decisions/RT_PDR_00_Decision_Log.md` (D-010, D-030)
+
+---
+
+## Per sviluppatori
+
+Il testo dell'invariante #6, il tipo che lo implementa, perché `Status.Reveal` non lo viola e cosa
+succede quando la rete arriva a M10: la scheda tecnica è
+[[Planning e coordinazione (scheda dati)|planning-e-coordinazione-scheda-dati]], ed è un documento
+**separato per scelta**. Questa pagina risponde a «cosa decido in partita»; quella risponde a «qual è
+il modello, e chi ne è owner».
