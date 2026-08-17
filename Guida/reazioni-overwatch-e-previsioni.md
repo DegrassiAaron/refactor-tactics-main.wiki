@@ -119,6 +119,51 @@ finestre successive ti lasciano solo un margine molto breve, poi si applica la r
 > numeri definitivi. La riserva iniziale non è un numero fisso: si ricava dalla lunghezza del formato, quindi
 > una partita più lunga ne ha di più.
 
+### E se comandi più di un personaggio
+
+Alcuni formati possono assegnarti **due unità** invece di una. Non è il caso della prima versione, dove ne
+comandi una sola per volta, ma la regola c'è già ed è breve:
+
+- la **riserva cresce**, perché ti verranno poste più domande nello stesso turno, e cresce anche il margine
+  iniziale di ogni finestra;
+- la **singola finestra non si allunga mai**. Comandare due personaggi non ti dà più secondi per rispondere a
+  una domanda: te ne dà di più *in totale*.
+
+La seconda riga è deliberata. Allungare la finestra allungherebbe la risoluzione per tutti, a ogni domanda —
+cioè renderebbe peggiore proprio il problema che la riserva esiste per contenere.
+
+## Decidere in anticipo: la risposta preferita
+
+> Come il resto di questa pagina, fa parte del modello e **non è ancora esercitabile in una partita**: arriva
+> con la finestra live.
+
+Il fallback preselezionato ti fa confermare **il default** con un tasto. La risposta preferita ti fa
+preselezionare **quello che vuoi tu**.
+
+Quando prepari una reazione in pianificazione puoi dichiarare quale risposta preferiresti dare, se la finestra
+si aprirà. Al momento della domanda:
+
+```
+REACTION
+> FIRE <        ← la tua preferita, ancora legale: è già selezionata
+  HOLD
+[CONFERMA]      ← un tasto, e spara
+```
+
+Se nel frattempo quella risposta non è più legale — il bersaglio è uscito dalle opzioni — la selezione torna a
+una scelta sicura, e il gioco te lo dice invece di cambiarla in silenzio.
+
+Tre cose che **non** succedono, e sono la parte importante:
+
+| Cosa non succede | Perché |
+|---|---|
+| Il timeout **non** applica la preferita | Se lasci scadere si applica sempre la risposta di default, che per l'Overwatch è `HOLD`. Un input mancato non spende una risorsa che non torna indietro — e questo non cambia perché avevi dichiarato una preferenza |
+| Vedere `FIRE` selezionato **non** spende la charge | Preselezionato non è confermato: finché non premi, non è successo niente |
+| La preferenza **non** ti toglie opzioni | L'elenco delle risposte legali è lo stesso con e senza: la preferenza decide cosa è già evidenziato, non cosa puoi scegliere |
+
+> La tua preferenza è **privata**. L'avversario non la vede, non la deduce dai tempi, e non può accorgersi che
+> hai risposto in fretta perché avevi previsto la situazione.
+
 ## Irrigidirsi prepara una reazione
 
 `Brace` non è solo «incasso meglio». Prepara il personaggio a **reagire**, e *come* reagisce dipende da lui.
