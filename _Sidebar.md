@@ -49,6 +49,7 @@
 
 ## 🛠️ Developer Zone
 * [[Tactical Designer|tactical-designer]]
+* [[Graybox Toolkit|graybox-toolkit]]
 * [[TurnLog e determinismo|turnlog-e-determinismo]]
 * [[Struttura del round (dettaglio)|struttura-del-round]]
 * [[Profilo tattico|Profilo-tattico]]
