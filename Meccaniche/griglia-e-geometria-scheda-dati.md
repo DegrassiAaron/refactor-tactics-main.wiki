@@ -1,0 +1,148 @@
+# Griglia esagonale e geometria del mondo — scheda dati
+
+> **Tipo:** scheda tecnica, non normativa. Gemella di [[Griglia esagonale e geometria del mondo|griglia-e-geometria]].
+> Quella pagina risponde a «cosa decido in partita»; questa risponde a «qual è il modello, e chi ne è owner».
+
+> **Già giocabile?** Lo stato di sviluppo delle feature citate qui è [in fondo alla pagina](#stato-di-sviluppo).
+
+> ⚠️ **Questa pagina non decide niente.** Ogni riga ha un owner nel repository del gioco. Se una frase
+> qui contraddice l'owner, ha ragione l'owner e la contraddizione va in `docs/DOC_CONFLICT_MATRIX.md`.
+
+## Chi possiede cosa
+
+| Domanda | Owner |
+|---|---|
+| Ingombro, pivot, presentazione degli oggetti di mappa | `docs/technical/spec-graybox-placement-contract.md` |
+| Inventario degli asset graybox | `docs/technical/asset-map.md` |
+| Calpestabilità e passaggi ricavati dalla geometria | `docs/roadmap/plans/handoff-geometry-reazioni-conflict-report-2026-08-10.md` |
+| Grammatica visiva degli stati | `D-146` — il contratto la **estende**, non la duplica |
+
+> ⚠️ L'owner apre dichiarando qual è **il difetto più caro di quest'area: il secondo owner.** Un
+> secondo contratto di ingombro, scritto altrove in buona fede, è il modo tipico in cui questo dominio
+> si rompe. Questa pagina è una **vista**, non una fonte: se serve una regola nuova, va nel contratto.
+
+## La distinzione che regge tutto
+
+**`Safe Placement Volume` ≠ clearance** (§1.1 del contratto). Sono due domande diverse e non si
+sostituiscono:
+
+| | |
+|---|---|
+| **Safe Placement Volume** | dove un oggetto può essere *piazzato* senza rompere la lettura della cella |
+| **clearance** | quanto spazio serve per *passare* |
+
+Confonderle produce mappe che sembrano corrette all'autore e non lo sono per il pathfinding.
+
+### Cell Placement Volume
+
+| | |
+|---|---|
+| `outer footprint` | il **100%** della cella |
+| `safe footprint` | un **inset**, misurato in frazione di `C` — ⚠️ il valore è **aperto** (§9 del contratto) |
+
+`CellBound`: il pivot è il **bottom-center del footprint**. Le parti mobili di un oggetto **non
+spostano l'identità logica** (§4.1): una porta che si apre resta la stessa porta, nella stessa cella.
+
+## Le misure sono relative, mai in centimetri
+
+La dimension grammar del contratto (§6) è espressa in frazioni di `C`, non in unità metriche. Non è
+purismo: le mappe **si dimensionano contando i `Move`**, non i metri, e alla domanda «quanto vale `C`
+in metri» il contratto risponde che le risposte sono **due**, a seconda di cosa stai misurando (§6.1).
+
+Chiunque scriva un numero in centimetri in un documento di mappa sta creando il secondo owner di cui
+sopra.
+
+## La mesh non è autorità
+
+È il principio più importante del dominio, e il contratto tiene a precisare che **non è nuovo** (§2).
+
+La pagina del giocatore lo dice in forma leggibile — *«se una copertura ti protegge non è perché la
+scatola grigia è in mezzo»*. La forma tecnica è: il resolver interroga il **dato dichiarato sulla
+cella e sul bordo**, mai la geometria di presentazione. Il giorno in cui la scatola grigia diventa
+cemento, nessun numero cambia, e nessun test cambia.
+
+Corollario operativo: una regressione visiva non può produrre una regressione di gameplay. Se la
+produce, qualcuno ha letto la mesh.
+
+## Stati e integrità
+
+La grammatica visiva estende `D-146` (§7). Due precisazioni che è facile sbagliare:
+
+- **l'integrità è un intero; gli stati sono una lettura** di quell'intero (§7.2). Il numero di stati
+  visivi non è un dato di gioco;
+- **«acceso/spento» non basta**, e il numero di stati **non lo fissa** il contratto (§7.3).
+
+## Come si autorano le mappe oggi
+
+Il principio — la griglia non vincola la geometria del mondo — è **deciso e definitivo** da quando
+l'ingombro è fissato al cerchio inscritto.
+
+Quello che non esiste ancora è la pipeline che lo mette in pratica: **calpestabilità ricavata
+automaticamente** dalla forma dei muri, e **passaggi chiusi** che non passino per una copertura.
+
+Oggi le mappe si costruiscono **dichiarando a mano** quali celle sono bloccate e quali bordi hanno una
+copertura. Il risultato in partita è lo stesso; il lavoro per l'autore della mappa è di più — ed è la
+ragione per cui `RT-FEAT-MAP-STANDABILITY` e `RT-FEAT-MAP-TRANSITION-CLEARANCE` esistono. Il loro
+stato è nei blocchi in fondo, **non** in questa frase.
+
+## Aperto
+
+- **Porta chiusa contro porta bloccata**: entrambe impediscono il passaggio e hanno la stessa forma,
+  ma la seconda non si apre. Come distinguerle **senza affidarsi al solo colore** è una domanda
+  ancora aperta — e la regola «niente si distingue solo dal colore» la rende una domanda vera, non un
+  dettaglio di UI.
+- Il valore del `safe footprint` (§9 del contratto).
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-STANDABILITY -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MAP-STANDABILITY` · Release: `v0.1` · Roadmap: `E23.6`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `Spec.Map.WallCrossesCellStillStandable (pianificato)`  
+> La pagina Wiki spiega il **principio** (la griglia non vincola i muri); il dato cotto e la pipeline di cottura non esistono ancora.  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-STANDABILITY -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-TRANSITION-CLEARANCE -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MAP-TRANSITION-CLEARANCE` · Release: `v0.1` · Roadmap: `E23.7`  
+> Stato: **DESIGNED** · Gate: `0/8`  
+> Scenario: `Spec.Map.ValidCellsBlockedTransition (pianificato)`  
+> Il caso «due celle valide, passaggio chiuso» è già spiegabile; il dato che lo esprime senza passare da una copertura non esiste ancora.  
+> Verificato il `—` su `—`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-TRANSITION-CLEARANCE -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-GRAYBOX-KIT -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-UI-GRAYBOX-KIT` · Release: `v0.1` · Roadmap: `E21`  
+> Stato: **DESIGNED** · Gate: `0/5`  
+> Scenario: `—`  
+> La pagina spiega che la griglia non vincola i muri — cioe' il principio da cui discende `EdgeBound`. L'ingombro degli asset che stanno sulla griglia non e' spiegato da nessuna parte.  
+> Verificato il `2026-08-17` su `9677bbd4`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-GRAYBOX-KIT -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-MAP-GEOMETRY -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-TOOL-MAP-GEOMETRY` · Release: `v0.1` · Roadmap: `M9`  
+> Stato: **IMPLEMENTING** · Gate: `4/7`  
+> Scenario: `Spec.Map.ConstrainedCellCostsMore`  
+> Verificato il `2026-08-13` su `5f11a88f`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-MAP-GEOMETRY -->
+
+## Fonti normative
+
+- `docs/technical/spec-graybox-placement-contract.md`
+- `docs/technical/asset-map.md`
+- `docs/roadmap/plans/handoff-geometry-reazioni-conflict-report-2026-08-10.md`
+- `docs/decisions/RT_PDR_00_Decision_Log.md` — `D-146`

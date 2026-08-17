@@ -4,27 +4,6 @@
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-GRAYBOX-KIT -->
-
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-UI-GRAYBOX-KIT` · Release: `v0.1` · Roadmap: `E21`  
-> Stato: **DESIGNED** · Gate: `0/5`  
-> Scenario: `—`  
-> La pagina spiega che la griglia non vincola i muri — cioe' il principio da cui discende `EdgeBound`. L'ingombro degli asset che stanno sulla griglia non e' spiegato da nessuna parte.  
-> Verificato il `2026-08-17` su `9677bbd4`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-GRAYBOX-KIT -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-MAP-GEOMETRY -->
-
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-TOOL-MAP-GEOMETRY` · Release: `v0.1` · Roadmap: `M9`  
-> Stato: **IMPLEMENTING** · Gate: `4/7`  
-> Scenario: `Spec.Map.ConstrainedCellCostsMore`  
-> Verificato il `2026-08-13` su `5f11a88f`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-MAP-GEOMETRY -->
-
 ## In breve
 
 > **La griglia esagonale dice dove una unità può stare e come può spostarsi. Non dice che forma devono avere muri, stanze, edifici e porte.**
@@ -220,15 +199,15 @@ dire quando è successo.
 > una *bloccata* impediscono entrambe il passaggio, e hanno la stessa forma. La differenza è che la seconda
 > non si apre. Come mostrarla senza affidarsi al solo colore è una domanda ancora aperta.
 
-## Lo stato di questa pagina
+## Cosa deve ricordare il giocatore
 
-Il **principio** descritto qui è deciso e non cambia: la griglia non vincola la geometria del mondo.
-
-Da quando l'ingombro è deciso — è il cerchio inscritto — la regola qui sopra è **definitiva**, non una proposta.
-
-Quello che **non esiste ancora** è la parte che lo mette in pratica sulle mappe — la calpestabilità ricavata automaticamente dalla forma dei muri e i passaggi chiusi che non sono coperture. È lavoro previsto per la **v0.2**, e i riquadri in cima alla pagina ne dicono lo stato aggiornato.
-
-Oggi le mappe si costruiscono dichiarando a mano quali celle sono bloccate e quali bordi hanno una copertura: il risultato in partita è lo stesso, il lavoro per l'autore della mappa è di più.
+- **Il muro non segue i lati dell'esagono.** Una cella attraversata da un muro può restare buona, e
+  due celle buone possono avere il passaggio chiuso: guarda il passaggio, non la casella.
+- **La forma non decide niente.** Se una copertura ti protegge non è perché la scatola grigia è in
+  mezzo, ma perché la mappa lo dichiara su quel bordo. Il giorno in cui la scatola diventerà cemento,
+  la protezione sarà identica.
+- **Niente si distingue solo dal colore.** Una copertura distrutta cambia **forma**: se ti stai
+  affidando alla tinta per capire com'è messo qualcosa, stai leggendo la cosa sbagliata.
 
 ## Pagine collegate
 
@@ -242,6 +221,27 @@ Oggi le mappe si costruiscono dichiarando a mano quali celle sono bloccate e qua
 ## Stato di sviluppo
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-GRAYBOX-KIT -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-UI-GRAYBOX-KIT` · Release: `v0.1` · Roadmap: `E21`  
+> Stato: **DESIGNED** · Gate: `0/5`  
+> Scenario: `—`  
+> La pagina spiega che la griglia non vincola i muri — cioe' il principio da cui discende `EdgeBound`. L'ingombro degli asset che stanno sulla griglia non e' spiegato da nessuna parte.  
+> Verificato il `2026-08-17` su `9677bbd4`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-GRAYBOX-KIT -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-MAP-GEOMETRY -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-TOOL-MAP-GEOMETRY` · Release: `v0.1` · Roadmap: `M9`  
+> Stato: **IMPLEMENTING** · Gate: `4/7`  
+> Scenario: `Spec.Map.ConstrainedCellCostsMore`  
+> Verificato il `2026-08-13` su `5f11a88f`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-MAP-GEOMETRY -->
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-STANDABILITY -->
 
@@ -264,3 +264,19 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 > Verificato il `—` su `—`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-TRANSITION-CLEARANCE -->
+
+## Fonti normative
+
+- `docs/technical/spec-graybox-placement-contract.md` — contratto di ingombro, pivot e presentazione
+- `docs/technical/asset-map.md`
+- `docs/roadmap/plans/handoff-geometry-reazioni-conflict-report-2026-08-10.md` — calpestabilità e passaggi
+
+---
+
+## Per sviluppatori
+
+Il contratto di ingombro (`Safe Placement Volume` ≠ clearance), perché le misure sono relative e mai
+in centimetri, come si autorano oggi le mappe e cosa manca alla cottura automatica: la scheda tecnica
+è [[Griglia e geometria (scheda dati)|griglia-e-geometria-scheda-dati]], ed è un documento **separato
+per scelta**. Questa pagina risponde a «cosa decido in partita»; quella risponde a «qual è il modello,
+e chi ne è owner».
