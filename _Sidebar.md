@@ -57,3 +57,12 @@
 * [[Stato delle feature|Stato-delle-feature]]
 * [[Percorso di release|Percorso-di-release]]
 * [[Asset hero Paragon|paragon]]
+
+### 📄 Schede dati
+* [[Azioni e movimento|azioni-e-movimento-scheda-dati]]
+* [[Reazioni e Overwatch|reazioni-overwatch-e-previsioni-scheda-dati]]
+* [[Griglia e geometria|griglia-e-geometria-scheda-dati]]
+* [[Facing e direzionalità|facing-e-direzionalita-scheda-dati]]
+* [[Visibilità e rumore|visibilita-rumore-e-informazione-scheda-dati]]
+* [[Planning e coordinazione|planning-e-coordinazione-scheda-dati]]
+* [[TurnLog e determinismo|turnlog-e-determinismo-scheda-dati]]
