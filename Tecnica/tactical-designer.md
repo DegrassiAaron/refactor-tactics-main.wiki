@@ -100,7 +100,9 @@ Uno scenario può dichiarare:
   che rosso — così una partita dimostrativa può essere versionata prima che tutti i suoi sistemi esistano.
 
 > ⏳ **Non esiste ancora**: un'interfaccia per comporre tutto questo. Oggi gli scenari si scrivono a mano nel
-> JSON, e sono 79.
+> JSON, e sono decine. Quanti esattamente, e chi li verifica fra macchina e persona, lo dice
+> `docs/technical/scenario-map.md`: è l'owner di quel conteggio, e ripeterlo qui creerebbe un secondo numero
+> da tenere allineato.
 
 ---
 
@@ -108,19 +110,23 @@ Uno scenario può dichiarare:
 
 Dalla console del gioco:
 
+Le descrizioni qui sotto sono **quelle che i comandi dichiarano di sé**, non parafrasi: sono l'help che
+Unreal stampa, copiato dal codice.
+
 | Comando | Cosa fa |
 |---|---|
-| `rt.Test.List` | elenca gli scenari disponibili |
-| `rt.Test.Scenario` | esegue uno scenario per nome |
-| `rt.Test.Run` | esegue una selezione |
-| `rt.Test.DumpResult` | scrive il risultato in un file autosufficiente |
-| `rt.Test.RegenerateGolden` | riscrive il riferimento di confronto |
-| `rt.Arena.Check` | dice se l'arena caricata ha davvero delle celle |
-| `rt.Map.Source` | sceglie da dove viene la mappa |
-| `rt.Debug.DrawCells` | disegna le celle in partita |
-| `rt.Debug.Pacing` | misura il ritmo del turno |
-| `rt.Match.Autobattle` | fa giocare entrambe le squadre al bot |
-| `rt.Match.PlanningSeconds` | accorcia o allunga la fase di pianificazione |
+| `rt.Test.List` | elenca gli scenari versionati |
+| `rt.Test.Run <ScenarioId>` | esegue lo scenario **nel mondo corrente** e scrive `Saved/RTTests/<Id>/<Run>/result.json` |
+| `rt.Test.DumpResult [ScenarioId]` | **stampa** l'ultimo `result.json` — non lo scrive: lo scrive `Run` |
+| `rt.Test.Scenario <Id>` | ⚠️ **variabile, non comando**: lo scenario da eseguire **automaticamente** all'avvio della partita. Si imposta *prima* di premere Play |
+| `rt.Test.RegenerateGolden` | `1` = riscrive il corpus golden invece di confrontarlo. *«Mai in automatico: la PR dichiara il perché»* |
+| `rt.Arena.Check` | misura i tre criteri dell'arena — copertura, costo, due rotte — sulla mappa esagonale del livello |
+| `rt.Map.Source` | sorgente della mappa: scavalca `MapSource` del GameMode. Vuoto = vale la proprietà |
+| `rt.Debug.DrawCells` | overlay di leggibilità: superficie, blocchi del movimento e della vista |
+| `rt.Debug.Pacing` | sommario del pacing della sessione — **telemetria: nessun effetto sul gioco** |
+| `rt.Match.Autobattle` | partita non presidiata, entrambe le squadre al bot. `-1` non impostata · `0` normale · `1` autobattle |
+| `rt.Match.PlanningSeconds` | secondi della fase di Planning. Negativo = non impostata |
+| `rt.Reaction.Condition` | dichiara la condizione sulla reazione armata dell'unità selezionata |
 
 Ogni esecuzione produce un **TurnLog** — intenti accettati, eventi risolti, stato finale — che è la fonte da
 cui si ricostruisce il turno. Come si legge sta in [[TurnLog e determinismo|turnlog-e-determinismo]].
