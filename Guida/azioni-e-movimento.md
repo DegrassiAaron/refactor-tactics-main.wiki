@@ -320,8 +320,8 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 > Stato: **IMPLEMENTING** · Gate: `3/9`  
 > Scenario: `Combat.BasicAttack`  
 > I pezzi che mancano li porta: `RT-FEAT-REACTION-OVERWATCH` · `RT-FEAT-OBJECTIVE-SYSTEM`  
-> Quattro azioni generiche su sette sono complete: `Wait`, `Move`, `BasicAttack`, `Guard`. `Brace` funziona ma come reazione; `Interact` è a catalogo **senza effetto**; `Overwatch` non esiste ancora.  
-> Verificato il `2026-08-08` su `2094b86`
+> Quattro azioni generiche su sette sono complete: `Wait`, `Move`, `BasicAttack`, `Guard`. `Brace` funziona ma come reazione; `Interact` dichiara l'apertura della porta ma non ha ancora un produttore lato giocatore; di `Overwatch` il resolver costruisce le opportunity, e quello che manca è la UI con cui rispondere.  
+> Verificato il `2026-08-17` su `a3affe04`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-GENERIC -->
 

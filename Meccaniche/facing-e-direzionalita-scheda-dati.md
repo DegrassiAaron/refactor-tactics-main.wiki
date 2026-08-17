@@ -62,7 +62,7 @@ Una sola forma è condivisa da difesa, vista e Overwatch: **niente tre definizio
 
 ## Copertura degli scenari — fotografia del 2026-08-13
 
-![Mappa di copertura degli scenari del facing](../images/wiki/technical/23_facing-scenario-coverage-snapshot.png)
+![Mappa di copertura degli scenari del facing](images/wiki/technical/23_facing-scenario-coverage-snapshot.png)
 
 > 🔴 **Questa immagine è una fotografia datata, non un cruscotto.** È stata disegnata il 2026-08-13 e
 > conteneva **già allora** due righe superate: dà per «da fare» uno scenario sul percorso curvo che
