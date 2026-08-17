@@ -45,8 +45,8 @@ Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 
 | Fazione | FactionId | Release iniziale | Membri | Affinità sistemica |
 | --- | --- | --- | --- | --- |
-| [[Conflux\|conflux]] | `Faction.Conflux` | v0.1 | [[Gadget\|flux]], [[Phase\|riva]] | Wet → Electric / ambiente → conduzione |
-| [[Constrine\|constrine]] | `Faction.Constrine` | v0.1 | [[Riktor\|bastion]], [[Wraith\|vektor]] | Route Control → Prediction |
+| [[Conflux\|conflux]] | `Faction.Conflux` | v0.1 | [[Gadget\|gadget]], [[Phase\|phase]] | Wet → Electric / ambiente → conduzione |
+| [[Constrine\|constrine]] | `Faction.Constrine` | v0.1 | [[Riktor\|riktor]], [[Wraith\|wraith]] | Route Control → Prediction |
 | [[Sentinel Directorate\|sentinel-directorate]] | `Faction.Sentinel` | v0.2 | [[Steel\|steel]], [[Murdock\|murdock]] | Protection → Fire Sector |
 | [[Resonance\|resonance]] | `Faction.Resonance` | v0.2 | [[Aurora\|aurora]], [[Kwang\|kwang]] | Terrain Shaping → Anchor Geometry |
 
@@ -68,8 +68,8 @@ Le abilità **non** appartengono alle fazioni e non vengono raggruppate per copp
 
 | Fazione | ScenarioId | Stato Wiki |
 | --- | --- | --- |
-| Conflux | `Team.Conflux.FluxRiva.ConductiveFlood` | Gated |
-| Constrine | `Team.Constrine.BastionVektor.OnlyExit` | Gated |
+| Conflux | `Team.Conflux.GadgetPhase.ConductiveFlood` | Gated |
+| Constrine | `Team.Constrine.RiktorWraith.OnlyExit` | Gated |
 | Sentinel Directorate | `Team.Sentinel.SteelMurdock.HoldTheLine` | Gated |
 | Resonance | `Team.Resonance.AuroraKwang.FrozenAnchor` | Gated |
 
@@ -94,7 +94,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-FACTION-SCENARIOS` · Release: `v0.2` · Roadmap: `—`  
 > Stato: **DESIGNED** · Gate: `0/7`  
-> Scenario: `Team.Conflux.FluxRiva.ConductiveFlood (pianificato)`  
+> Scenario: `Team.Conflux.GadgetPhase.ConductiveFlood (pianificato)`  
 > Gli scenari di fazione sono **dichiarati ma non esistono** in `Scenarios/`: non si possono ancora giocare.  
 > Verificato il `2026-08-08` su `2094b86`
 

@@ -10,12 +10,20 @@ I nomi Paragon identificano la **base asset / slot di roster**. CharacterId, nom
 
 Decisione **D-037** (2026-08-08). **Questa tabella è l'unica fonte del mapping**: le altre pagine la referenziano, non la copiano.
 
+> 🔵 **Per il roster v0.1 la prima e la terza colonna dicono ora lo stesso nome, e non è un errore di
+> copia.** Fino a D-120 l'identità RefactorTactics e lo slot Paragon erano nomi diversi — `Flux` contro
+> `Gadget` — e questa tabella esisteva per tenerli insieme. D-120 ha adottato i nomi Paragon come identità
+> del roster, e D-130 ha rimosso i precedenti da tutto il repository: le due colonne coincidono **perché
+> la decisione è stata eseguita**. Le righe v0.2 mostrano che la tabella non è per questo ridondante — lì
+> i nomi di lavoro e gli slot sono ancora distinti, ed è il caso che la colonna centrale serve a
+> disambiguare.
+
 | Identità RefactorTactics | `RT Character ID` | Slot asset Paragon | Release |
 |---|---|---|---|
-| [[Gadget\|flux]] | `Hero.Flux` | [[Gadget\|gadget]] | v0.1 |
-| [[Phase\|riva]] | `Hero.Riva` | [[Phase\|phase]] | v0.1 |
-| [[Riktor\|bastion]] | `Hero.Bastion` | [[Riktor\|riktor]] | v0.1 |
-| [[Wraith\|vektor]] | `Hero.Vektor` | [[Wraith\|wraith]] | v0.1 |
+| [[Gadget\|gadget]] | `Hero.Gadget` | [[Gadget\|gadget]] | v0.1 |
+| [[Phase\|phase]] | `Hero.Phase` | [[Phase\|phase]] | v0.1 |
+| [[Riktor\|riktor]] | `Hero.Riktor` | [[Riktor\|riktor]] | v0.1 |
+| [[Wraith\|wraith]] | `Hero.Wraith` | [[Wraith\|wraith]] | v0.1 |
 | Steel *(nome di lavoro)* | `TBD` | [[Steel\|steel]] | v0.2 |
 | Aurora *(nome di lavoro)* | `TBD` | [[Aurora\|aurora]] | v0.2 |
 | Murdock *(nome di lavoro)* | `TBD` | [[Murdock\|murdock]] | v0.2 |
@@ -31,7 +39,7 @@ Per i quattro slot v0.2 il nome coincide con quello di lavoro. **Coincidere non 
 
 > **Si scrive `Paragon.Gadget`, mai `Gadget` nudo.** Nel progetto `Gadget` è già una categoria di equipaggiamento (voci `Gadget.Medkit`, `Gadget.Sensor` dei cataloghi): un mapping scritto senza qualificatore produrrebbe due significati per la stessa parola nella stessa pagina.
 
-Il mapping **non rinomina niente nel gameplay**: `Hero.Flux` resta `Hero.Flux`, e uno slot Paragon usato come base visuale non diventa un personaggio RefactorTactics.
+Il mapping **non rinomina niente nel gameplay**: `Hero.Gadget` resta `Hero.Gadget`, e uno slot Paragon usato come base visuale non diventa un personaggio RefactorTactics.
 
 ## Immagini
 

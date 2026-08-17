@@ -143,7 +143,8 @@ funzionano. La cella conduttiva e l'interferenza sui dispositivi sono **in svilu
 
 ## Per sviluppatori
 
-Identità dati, statistiche complete, tag e stato di implementazione per abilità: la scheda tecnica
-resta in [[Gadget (scheda dati)|flux]] finché la migrazione non è completa
-([#757](https://github.com/DegrassiAaron/refactor-tactics-main/issues/757)). L'asset visuale viene
+Identità dati, statistiche complete, tag e stato di implementazione per abilità: la scheda
+tecnica è [[Gadget (scheda dati)|gadget-scheda-dati]], ed è un documento **separato per scelta**.
+Questa pagina risponde a «come si gioca»; quella risponde a «quali sono i numeri», e tenerle
+distinte è la ragione per cui la ristrutturazione player-first le ha scritte in due posti. L'asset visuale viene
 dallo slot Paragon **Gadget** (D-037); la mappatura sta in [[Asset hero Paragon|paragon]].

@@ -24,8 +24,8 @@ Sinergia
 
 Quindi:
 
-- `Riva` può applicare `Wet` perché è una proprietà del suo kit;
-- `Flux.LinearDischarge` legge `Wet` perché è una proprietà della sua abilità;
+- `Phase` può applicare `Wet` perché è una proprietà del suo kit;
+- `Hero.Gadget.LinearDischarge` legge `Wet` perché è una proprietà della sua abilità;
 - **Phase + Gadget** è un esempio di sinergia, non una nuova abilità e non un legame hard-coded fra i due eroi.
 
 ## Tre livelli distinti
@@ -62,13 +62,13 @@ La regola deve vivere nel sistema proprietario: terreno, status, movement, cover
 > (Wet, spinta, terreno pericoloso, copertura) che due kit indipendenti riescono a sfruttare. La stessa riga
 > funzionerebbe con qualunque altra sorgente valida dello stesso stato.
 >
-> Un nome è storico: la scarica elettrica di Gadget si chiama `Flux.LinearDischarge` — *Scarica lineare* — non
-> «Arc Lance». Gli altri corrispondono al catalogo: `Riva.PressureJet`, `Riva.CircularTide`, `Bastion.Ram`,
-> `Flux.ConductiveNode`, `Bastion.KineticPanel`, `Vektor.InterceptShot`.
+> Un nome è storico: la scarica elettrica di Gadget si chiama `Hero.Gadget.LinearDischarge` — *Scarica lineare* — non
+> «Arc Lance». Gli altri corrispondono al catalogo: `Hero.Phase.PressureJet`, `Hero.Phase.CircularTide`, `Hero.Riktor.Ram`,
+> `Hero.Gadget.ConductiveNode`, `Hero.Riktor.KineticPanel`, `Hero.Wraith.InterceptShot`.
 
 ### Gadget + Phase — Wet → Electric
 
-Phase può creare `Wet`; Gadget può sfruttarlo con `LinearDischarge`. La dipendenza è **dallo stato Wet**, non da `Hero.Riva`.
+Phase può creare `Wet`; Gadget può sfruttarlo con `LinearDischarge`. La dipendenza è **dallo stato Wet**, non da `Hero.Phase`.
 
 ### Riktor + Wraith — Route Control → Prediction
 
@@ -90,7 +90,7 @@ Le pagine fazione mostrano quindi **esempi di sinergia**, non "abilità della fa
 
 ## Scenari
 
-Uno scenario può dimostrare una combinazione specifica, per esempio `Team.Conflux.FluxRiva.ConductiveFlood`, ma lo scenario è soltanto una **fixture dimostrativa**:
+Uno scenario può dimostrare una combinazione specifica, per esempio `Team.Conflux.GadgetPhase.ConductiveFlood`, ma lo scenario è soltanto una **fixture dimostrativa**:
 
 ```text
 Scenario
@@ -103,7 +103,7 @@ Scenario
 Il percorso è quello normale — `Planning → Commit → Snapshot → Resolver → TurnLog` — senza scorciatoie
 riservate allo scenario.
 
-Lo scenario non deve contenere una seconda implementazione dell'abilità o una regola speciale `if Flux && Riva`.
+Lo scenario non deve contenere una seconda implementazione dell'abilità o una regola speciale `if Gadget && Phase`.
 
 ## Regola per la Wiki
 

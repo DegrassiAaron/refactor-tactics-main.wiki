@@ -51,7 +51,7 @@ Non esiste un raggio per ogni sistema. Sei dimensioni si leggono, dodici no.
 ## ⚠️ I valori non sono ancora pubblicati
 
 Questa pagina descrive **come** si legge un profilo. I punteggi dei personaggi del roster
-([[Gadget|flux]], [[Phase|riva]], [[Riktor|bastion]], [[Wraith|vektor]]) **non sono ancora definiti**, e
+([[Gadget|gadget]], [[Phase|phase]], [[Riktor|riktor]], [[Wraith|wraith]]) **non sono ancora definiti**, e
 finché non lo saranno non compariranno qui.
 
 È una scelta: un grafico con dei buchi non si distingue da un grafico che dichiara delle debolezze, e

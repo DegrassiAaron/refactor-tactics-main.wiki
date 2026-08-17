@@ -36,10 +36,10 @@ I ruoli sono quattro, e sapere quale ha in mano cambia come si gioca:
 
 | Ruolo | Che cosa vuol dire | Chi lo ha in v0.1 |
 |---|---|---|
-| **Arma primaria** | Lo userai spesso: è una parte vera della tua pressione, e il resto del kit serve a creare le occasioni in cui conviene premerlo | [[Wraith\|vektor]] |
-| **Motore** | Non conta solo per il danno: alimenta o prepara una meccanica del personaggio | [[Gadget\|flux]] — *in v0.1 il motore elettrico passa dalle sue abilità, non dall'attacco base* |
-| **Preparazione** | Il danno è basso di proposito: serve a creare la condizione che qualcun altro sfrutta | [[Phase\|riva]] — applica `Wet`, e la scarica di Gadget vale di più su un bersaglio bagnato |
-| **Utilità / emergenza** | Danno modesto, ma resta la mossa giusta in situazioni precise: finire un bersaglio, rallentare chi passa, rispondere senza spendere niente | [[Riktor\|bastion]] — applica `Slow` |
+| **Arma primaria** | Lo userai spesso: è una parte vera della tua pressione, e il resto del kit serve a creare le occasioni in cui conviene premerlo | [[Wraith\|wraith]] |
+| **Motore** | Non conta solo per il danno: alimenta o prepara una meccanica del personaggio | [[Gadget\|gadget]] — *in v0.1 il motore elettrico passa dalle sue abilità, non dall'attacco base* |
+| **Preparazione** | Il danno è basso di proposito: serve a creare la condizione che qualcun altro sfrutta | [[Phase\|phase]] — applica `Wet`, e la scarica di Gadget vale di più su un bersaglio bagnato |
+| **Utilità / emergenza** | Danno modesto, ma resta la mossa giusta in situazioni precise: finire un bersaglio, rallentare chi passa, rispondere senza spendere niente | [[Riktor\|riktor]] — applica `Slow` |
 
 **Danno basso non significa pulsante finto.** È la regola di design che tiene insieme le quattro famiglie: se
 l'attacco base di un personaggio è *sempre* la scelta sbagliata, è il profilo a essere rotto, non il

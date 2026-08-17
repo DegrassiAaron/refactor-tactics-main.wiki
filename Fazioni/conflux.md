@@ -6,7 +6,7 @@
 
 > **FactionId:** `Faction.Conflux`  
 > **Prima apparizione:** `v0.1`  
-> **Membri iniziali:** [[Gadget|flux]] · [[Phase|riva]]  
+> **Membri iniziali:** [[Gadget|gadget]] · [[Phase|phase]]  
 > **Stato Wiki:** identità filosofica/tattica e visual language definiti; lore storica dettagliata `TBD`
 
 ## Sintesi
@@ -97,14 +97,14 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 
 | Personaggio | Signature | Faction Mark |
 | --- | --- | --- |
-| [[Gadget\|flux]] | Conductive Network | `#16C7B7` |
-| [[Phase\|riva]] | Wet Territory | `#16C7B7` |
+| [[Gadget\|gadget]] | Conductive Network | `#16C7B7` |
+| [[Phase\|phase]] | Wet Territory | `#16C7B7` |
 
 ## Esempio di sinergia
 
 ### Conductive Flood
 
-**ScenarioId:** `Team.Conflux.FluxRiva.ConductiveFlood`  
+**ScenarioId:** `Team.Conflux.GadgetPhase.ConductiveFlood`  
 **Status:** `GATED / non trovato nel registry corrente`
 
 Phase modifica il terreno e prepara Wet Territory; Gadget trasforma quella preparazione in rete conduttiva e payoff elettrico.
@@ -154,7 +154,7 @@ La fazione è identità narrativa e visiva. Il colore squadra dipende invece dal
 ## Collegamenti
 
 - [[Fazioni|Fazioni]]
-- [[Gadget|flux]] · [[Phase|riva]]
+- [[Gadget|gadget]] · [[Phase|phase]]
 - [[Meccaniche|Meccaniche]]
 - [[Sinergie e combinazioni|sinergie-e-combinazioni]]
 - [[Come si gioca|come-si-gioca]]

@@ -1,19 +1,19 @@
-# Gadget
+# Phase
 
-> **Asset base:** Paragon — Gadget  
-> **Hero_Key:** `ASSET_FLUX`  
-> **RT Character ID:** `Hero.Flux`  
+> **Asset base:** Paragon — Phase  
+> **Hero_Key:** `ASSET_RIVA`  
+> **RT Character ID:** `Hero.Phase`  
 > **Release:** `v0.1`  
 > **Roster status:** Release v0.1  
-> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Gadget** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità del personaggio.
+> **Provenienza visuale:** mesh e animazioni vengono dallo slot Paragon **Phase** (decisione **D-037**, tabella owner in [[Personaggi-Paragon|paragon]]). L'asset è la base visuale del prototipo, non l'identità del personaggio.
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
-![Gadget — elettro-tecnico, control e danno a distanza](images/roster/26_flux-card-v0.1.png)
+![Phase — manipolatrice dell'acqua, supporto e controllo](images/roster/27_riva-card-v0.1.png)
 
 ## Profilo tattico
 
-![Gadget — Controller — Profile Radar: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/gadget-profile.svg)
+![Phase — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/phase-profile.svg)
 
 La forma conta più dei singoli valori: dice **come si gioca**, non quanto è forte. I punteggi si
 calcolano dal catalogo eroi a ogni generazione e non si correggono a mano — si corregge il catalogo,
@@ -26,79 +26,78 @@ o la formula. [[Come si legge un profilo|Profilo-tattico]] · [[confronto con gl
 | Fazione | [[Conflux\|conflux]] |
 | FactionId | `Faction.Conflux` |
 | Faction Mark | `#16C7B7` |
-| Scenario dimostrativo | `Team.Conflux.FluxRiva.ConductiveFlood` |
+| Scenario dimostrativo | `Team.Conflux.GadgetPhase.ConductiveFlood` |
 | Scenario status | `GATED` |
 
 Il colore di fazione è un accento identitario e non sostituisce la palette individuale o il colore runtime della squadra.
 
 ## Panoramica
 
-Tecnico della conduzione: fragile, controlla il campo e converte setup elettrici e bersagli Wet in pressione offensiva.
+Support/controller dell'acqua: bagna bersagli, cura, riposiziona e prepara il terreno per interazioni sistemiche e sinergie di squadra.
 
 ## Identità tattica
 
 | Campo | Valore |
 | --- | --- |
-| Ruolo primario | Controller |
-| Ruolo secondario | Striker |
-| Macro ruolo Signature | Controller |
-| Specializzazione | Electro Conduction Technician |
+| Ruolo primario | Support |
+| Ruolo secondario | Controller |
+| Macro ruolo Signature | Support |
+| Specializzazione | Water Terrain Manipulator |
 | Profilo range | Medium |
-| Tipo danno | Electric |
+| Tipo danno | Water |
 | Complessità gameplay | TBD |
 | Complessità tecnica (1–5) | TBD |
-| Risorsa firma | Carica Conduttiva |
-| Signature primaria | Conduction |
-| Signature secondaria | Water-Electric Combo |
-| Framework principali | Resource, Environment, Status, AoE |
-| Dipendenze tecniche | Wet, electric propagation, device interactions |
-| Player question | Come preparo la conduzione migliore? |
+| Risorsa firma | Riserva Idrica |
+| Signature primaria | Water Shaping |
+| Signature secondaria | Wet Setup |
+| Framework principali | Environment, Support, Movement, Status |
+| Dipendenze tecniche | Water, Wet, smoke, reposition |
+| Player question | Dove preparo il terreno per la squadra? |
 
-> **Nota bilanciamento:** Canonico v0.1. 90 HP, 5 MP, vista 6; bonus +8 di LinearDischarge contro Wet.
-> **Nota su `Water-Electric Combo`:** è un'etichetta storica della meccanica secondaria. Indica l'interazione sistemica acqua/Wet ↔ elettricità, **non** una coppia obbligatoria Gadget+Phase.
+> **Nota bilanciamento:** Canonico v0.1. 95 HP, 5 MP, vista 5; valore massimo quando abilita interazioni e controllo terreno.
 
 ## Meccanica firma
 
 ### Descrizione della meccanica
 
-**Conduction** è il nucleo del gameplay di Gadget. Il personaggio non ottiene il massimo valore sparando semplicemente al primo bersaglio disponibile: prepara invece condizioni conduttive e cerca il momento in cui trasformarle in pressione offensiva. La meccanica combina la **Carica Conduttiva** con stati e superfici che rendono l'elettricità più efficace, in particolare `Wet`.
+**Water Shaping** fa di Phase il principale personaggio di setup ambientale della v0.1. La sua acqua non è solo un tema visivo: serve a applicare `Wet`, spostare unità, sostenere gli alleati e preparare interazioni successive, soprattutto con l'elettricità.
 
-La Carica Conduttiva ha cap 4 e si rigenera di 1 tramite un'interazione elettrica; il valore iniziale non è ancora specificato. Nel kit v0.1 la parte più concreta della meccanica è `LinearDischarge`, che ottiene +8 danni contro un bersaglio `Wet`. `ConductiveNode` estende il concetto alle celle conduttive, ma la sua rappresentazione runtime è ancora parziale.
+La **Riserva Idrica** ha cap 4 e recupera 1 tramite interazioni con l'acqua; il valore iniziale non è ancora specificato. Il kit alterna effetti immediati (`PressureJet`, `CircularTide`) a trasformazioni del campo (`FluidTrail`, `MistVeil`) e a un riposizionamento reattivo (`FlowReaction`, rinviato a E14).
 
-Il controgioco è leggibile: evitare o rimuovere `Wet`, spezzare il setup ambientale e mettere pressione su Gadget prima che possa convertire il campo preparato in un vantaggio.
+Il suo payoff cresce quando la squadra sfrutta le celle e gli stati che Phase ha preparato. Il controgioco consiste nel non restare nelle zone predisposte, interrompere la continuità del setup e sfruttare il fatto che l'acqua può diventare un vettore utile anche all'elettricità avversaria.
 
 ### Lettura tattica
 
-**Obiettivo del giocatore.** Preparare `Wet` o condizioni conduttive e scegliere quando convertire quel setup in danno/pressione. Quando il setup non è disponibile, `ArcPulse` mantiene una pressione stabile.
+**Obiettivo del giocatore.** Creare valore di squadra attraverso `Wet`, spinta, cura, acqua e fumo. Phase è più efficace quando il turno successivo o un alleato possono sfruttare ciò che ha preparato.
 
-**Counterplay / rischio.** È il personaggio più fragile del roster v0.1. Se il nemico evita `Wet`, rompe il setup o lo costringe a spendere azioni difensive, la sua meccanica firma rende meno.
+**Counterplay / rischio.** Il setup può essere evitato o sfruttato dall'avversario. Inoltre `FlowReaction` non è ancora attiva nella v0.1 corrente perché dipende dalle decision boundary di E14.
 
 ### Dati della meccanica
 
 | Campo | Valore |
 | --- | --- |
-| Mechanic ID | `MECH_FLUX_CONDUCTION` |
-| Nome | Conduction |
+| Mechanic ID | `MECH_RIVA_WATER_SHAPING` |
+| Nome | Water Shaping |
 | Scope | Exclusive |
 | Tipo | Primary Signature |
-| Secondaria | Water-Electric Combo |
-| Framework | Resource, Environment, Status |
-| Dipendenze tecniche | Wet, electric interactions, propagation |
-| Player question | Come preparo la conduzione migliore? |
-| State | Carica Conduttiva + stato Wet / celle conduttive |
-| Activation / Trigger | Interazioni elettriche e abilità di setup |
-| Payoff | Trasforma setup ambientali in pressione, incluso +8 su Wet con LinearDischarge |
-| Counterplay | Uscire da Wet, interrompere setup, pressione sul fragile Gadget |
-| Telegraphing | Stato pubblico/ambientale; risorsa team-visible |
+| Secondaria | Wet Setup |
+| Framework | Environment, Support, Movement |
+| Dipendenze tecniche | Water, Wet, smoke, reposition |
+| Player question | Dove preparo il terreno per la squadra? |
+| State | Riserva Idrica + superfici/stati d'acqua |
+| Activation / Trigger | Interazioni con acqua e abilità di setup |
+| Payoff | Cura, Wet, controllo terreno e riposizionamento |
+| Counterplay | Disperdere il setup, elettricità nemica, uscire dalle zone preparate |
+| Telegraphing | Stato ambientale pubblico/observed; risorsa team-visible |
 | Design Status | IMPLEMENTED |
 
-> Etichetta editoriale della meccanica; i numeri canonici vivono nei cataloghi v0.1.
+> FlowReaction resta rinviata a E14; il resto del kit è catalogato.
 
 ## Statistiche base
 
 | Campo | Valore |
 | --- | --- |
-| HP | 90 |
+| HP | 95 |
 | Armatura | — |
 | Resistenza | — |
 | Movimento base | 5 |
@@ -112,13 +111,13 @@ Il controgioco è leggibile: evitare o rimuovere `Wet`, spezzare il setup ambien
 | Budget Punti | — |
 | Delta Budget | — |
 
-**Stato dati:** `CANONICAL_PARTIAL` — Canonico: HP 90, Move 5. Altri attributi di questa matrice non sono definiti nel catalogo v0.1.
+**Stato dati:** `CANONICAL_PARTIAL` — Canonico: HP 95, Move 5. Altri attributi di questa matrice non sono definiti nel catalogo v0.1.
 
 ## Visione e stealth
 
 | Campo | Valore |
 | --- | --- |
-| Sight Range (hex) | 6 |
+| Sight Range (hex) | 5 |
 | Detection (0–100) | 48 |
 | Identification (0–100) | 45 |
 | Tracking (turni) | 1 |
@@ -131,7 +130,7 @@ Il controgioco è leggibile: evitare o rimuovere `Wet`, spezzare il setup ambien
 | Sensor Resist (1–10) | — |
 | Contatto Default | — |
 
-> Vista 6 canonica. Detection 48 / Identification 45 / Stealth 2 / Tracking 1 sono baseline catalogo, non attive nello slice binario v0.1.
+> Vista 5 canonica. Detection 48 / Identification 45 / Stealth 2 / Tracking 1 sono baseline catalogo, non attive nello slice binario v0.1.
 
 **Stato dati:** `CANONICAL_BASELINE` — Percezione avanzata da differenziare via playtest.
 
@@ -155,179 +154,180 @@ Il controgioco è leggibile: evitare o rimuovere `Wet`, spezzare il setup ambien
 
 > Move 5 MP e Push Resistance 0 canonici. Altri modificatori di mobilità non sono definiti per eroe.
 
-**Stato dati:** `CANONICAL_PARTIAL` — Sprint/Dash usano le regole comuni del catalogo azioni.
+**Stato dati:** `CANONICAL_PARTIAL` — FluidTrail è un Dash 3 specifico dell'eroe.
 
 ## Risorsa firma
 
 | Resource_ID | Nome | Cap | Start | Regen | Regen_Trigger | Spesa | Regola | Audience | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RES_FLUX_CONDUCTIVE | Carica Conduttiva | 4 | — | 1 | Interazione elettrica | Abilità firma | Cap 4; start non specificato | Team-visible | CANONICAL_PARTIAL |
+| RES_RIVA_WATER | Riserva Idrica | 4 | — | 1 | Interazione con acqua | Abilità firma | Cap 4; start non specificato | Team-visible | CANONICAL_PARTIAL |
 
 > **Ownership del kit:** le abilità di questa pagina appartengono esclusivamente a questo personaggio. Le sinergie con altri eroi sono esempi derivati da stati, superfici, geometria e altre regole comuni; non sono abilità condivise. Vedi [[Sinergie e combinazioni|sinergie-e-combinazioni]].
 
 ## Abilità
 
-### Arc Pulse
+### Pressure Jet
 
 #### Descrizione
 
-Arc Pulse è l'attacco base affidabile di Gadget. Infligge 22 danni a range 4 e non richiede setup ambientale: serve come opzione stabile quando non conviene investire una risorsa o preparare un payoff sistemico.
+Pressure Jet è l'attacco base tematico di Phase: una linea a range 5 che infligge 16 danni, applica `Wet` per 1 turno e `Push 1`.
 
 | Campo | Valore |
 | --- | --- |
-| Ability ID | `Flux.ArcPulse` |
-| Categoria | Attacco base |
+| Ability ID | `Hero.Phase.PressureJet` |
+| Categoria | Attacco base lineare |
 | Priorità | 50 |
 | Costo risorsa | — |
 | Cooldown (turni) | 0 |
-| Range (hex) | 4 |
+| Range (hex) | 5 |
 | AoE Radius | 0 |
-| Danno base | 22 |
+| Danno base | 16 |
+| Control Strength | 1 |
+| Durata (turni) | 1 |
+| Loss/Contact Policy | Fallback.AttackCell |
+| Interazione terreno | Applica Wet 1 e Push 1 |
+| Gameplay Tags | `Ability.Offense.Line.Water` |
+| Implementation Status | IMPLEMENTED |
+| Data Status | CANONICAL |
+
+> Attacco base tematico: 16 danni, range 5.
+
+#### Uso tattico e limiti
+
+Fa tre cose con una sola azione leggibile: danno leggero, spostamento e setup. Il suo valore principale è spesso la posizione finale o il `Wet` lasciato al team, non il danno grezzo.
+
+### Circular Tide
+
+#### Descrizione
+
+Circular Tide è l'AoE di supporto di Phase. A range 4 e raggio 1, cura 18 agli alleati e applica `Wet` ai nemici per 1 turno.
+
+| Campo | Valore |
+| --- | --- |
+| Ability ID | `Hero.Phase.CircularTide` |
+| Categoria | AoE support |
+| Priorità | 60 |
+| Costo risorsa | — |
+| Cooldown (turni) | 2 |
+| Range (hex) | 4 |
+| AoE Radius | 1 |
+| Danno base | 0 |
+| Control Strength | 0 |
+| Durata (turni) | 1 |
+| Loss/Contact Policy | Fallback.AttackCell |
+| Interazione terreno | Cura 18 agli alleati e applica Wet ai nemici |
+| Gameplay Tags | `Ability.Support.AOE.Water` |
+| Implementation Status | PARTIAL |
+| Data Status | CANONICAL |
+
+> Resolver ally/enemy differenziato nella stessa AoE è limite dichiarato.
+
+#### Uso tattico e limiti
+
+La specifica è `PARTIAL` perché il resolver corrente non differenzia ancora pienamente effetti alleati/nemici nella stessa AoE. Le varianti scelgono fra più cura (`Healing`) o più controllo (`Impact`).
+
+### Fluid Trail
+
+#### Descrizione
+
+Fluid Trail è un Dash lineare di 3 celle che dovrebbe lasciare acqua lungo il percorso. Il movimento è la parte già rappresentata; la creazione dinamica dell'acqua lungo il path resta parziale.
+
+| Campo | Valore |
+| --- | --- |
+| Ability ID | `Hero.Phase.FluidTrail` |
+| Categoria | Dash |
+| Priorità | 30 |
+| Costo risorsa | — |
+| Cooldown (turni) | 2 |
+| Range (hex) | 3 |
+| AoE Radius | 0 |
+| Danno base | 0 |
+| Control Strength | 0 |
+| Durata (turni) | 0 |
+| Loss/Contact Policy | Fallback.Stop |
+| Interazione terreno | Dash 3 e crea acqua lungo il percorso |
+| Gameplay Tags | `Ability.Mobility.Dash.Water` |
+| Implementation Status | PARTIAL |
+| Data Status | CANONICAL |
+
+> Movimento lineare dichiarato; creazione acqua lungo path dipende dal terreno dinamico.
+
+#### Uso tattico e limiti
+
+È insieme mobilità e setup: Phase cambia posizione mentre prepara celle utili a Wet, conduzione e controllo ambientale. Il fallback è `Stop` se il Dash non può essere completato.
+
+### Mist Veil
+
+#### Descrizione
+
+Mist Veil è un'azione di Prep che crea fumo in un'area di raggio 1. È pensata per modificare la leggibilità e le linee di visione del campo, non per infliggere danno.
+
+| Campo | Valore |
+| --- | --- |
+| Ability ID | `Hero.Phase.MistVeil` |
+| Categoria | Prep/AoE |
+| Priorità | 35 |
+| Costo risorsa | — |
+| Cooldown (turni) | 3 |
+| Range (hex) | 0 |
+| AoE Radius | 1 |
+| Danno base | 0 |
 | Control Strength | 0 |
 | Durata (turni) | 0 |
 | Loss/Contact Policy | Fallback.Cancel |
-| Interazione terreno | Attacco base medio raggio |
-| Gameplay Tags | `Ability.Offense.Electric` |
-| Implementation Status | IMPLEMENTED |
+| Interazione terreno | Crea fumo raggio 1; range 0 è placeholder tecnico corrente |
+| Gameplay Tags | `Ability.Vision.Smoke` |
+| Implementation Status | PARTIAL |
 | Data Status | CANONICAL |
 
-> MakeBasicAttack(4): 22 danni, range 4.
+> Effetto cella dinamico non completamente rappresentato nell'azione.
 
 #### Uso tattico e limiti
 
-È la scelta a basso impegno del kit: mantiene pressione a medio raggio senza consumare cooldown. Non riceve il bonus `Wet` di `LinearDischarge`.
+L'effetto dinamico sulla cella è ancora `PARTIAL`; il range 0 corrente è un placeholder tecnico. Il valore tattico è proteggere un attraversamento, rompere una linea o preparare un cambio di posizione.
 
-### Linear Discharge
-
-#### Descrizione
-
-Linear Discharge è l'attacco lineare firma di Gadget. Infligge 24 danni a range 5 e, se il bersaglio è `Wet`, aggiunge +8 danni. Il fallback è `AttackCell`, quindi la linea dichiarata resta rilevante anche se la situazione cambia durante la resolution.
-
-| Campo | Valore |
-| --- | --- |
-| Ability ID | `Flux.LinearDischarge` |
-| Categoria | Attacco lineare |
-| Priorità | 55 |
-| Costo risorsa | — |
-| Cooldown (turni) | 2 |
-| Range (hex) | 5 |
-| AoE Radius | 0 |
-| Danno base | 24 |
-| Control Strength | 0 |
-| Durata (turni) | 0 |
-| Loss/Contact Policy | Fallback.AttackCell |
-| Interazione terreno | +8 danni contro bersaglio Wet |
-| Gameplay Tags | `Ability.Offense.Line.Electric` |
-| Implementation Status | IMPLEMENTED |
-| Data Status | CANONICAL |
-
-> Bonus Wet gestito separatamente dal danno base.
-
-#### Uso tattico e limiti
-
-Premia il setup di Phase o di altre fonti di `Wet`. Le varianti spostano l'abilità verso burst singolo (`Concentrated`) o pressione multi-target (`Branched`).
-
-### Conductive Node
+### Flow Reaction
 
 #### Descrizione
 
-Conductive Node è un'azione di setup in Prep che rende conduttiva una cella per 2 turni. Serve a estendere il concetto di Conduction dalla sola condizione `Wet` alla topologia ambientale.
+Flow Reaction prevede un `Reposition 1` dopo che Phase subisce un attacco. È una reazione di movimento e quindi richiede una decision boundary durante la resolution.
 
 | Campo | Valore |
 | --- | --- |
-| Ability ID | `Flux.ConductiveNode` |
-| Categoria | Setup/Prep |
-| Priorità | 35 |
+| Ability ID | `Hero.Phase.FlowReaction` |
+| Categoria | Reazione/Reposition |
+| Priorità | 36 |
 | Costo risorsa | — |
-| Cooldown (turni) | 2 |
+| Cooldown (turni) | 3 |
 | Range (hex) | 0 |
 | AoE Radius | 0 |
 | Danno base | 0 |
 | Control Strength | 0 |
-| Durata (turni) | 2 |
-| Loss/Contact Policy | Fallback.Cancel |
-| Interazione terreno | Rende conduttiva una cella per 2 turni; range 0 è placeholder tecnico corrente |
-| Gameplay Tags | `Ability.Environment.Setup` |
-| Implementation Status | PARTIAL |
-| Data Status | CANONICAL |
-
-> Effetto di conduttività non completamente rappresentato nel modello dell'azione.
-
-#### Uso tattico e limiti
-
-Il comportamento completo della cella conduttiva è ancora `PARTIAL`; il range 0 nel dato corrente è un placeholder tecnico e non va interpretato come scelta di bilanciamento finale.
-
-### Overload
-
-#### Descrizione
-
-Overload è l'AoE di Gadget: 18 danni, range 3, raggio 1 e cooldown 3. La specifica prevede anche un'interruzione dei dispositivi, ma questa parte dipende da sistemi non ancora completati.
-
-| Campo | Valore |
-| --- | --- |
-| Ability ID | `Flux.Overload` |
-| Categoria | AoE |
-| Priorità | 65 |
-| Costo risorsa | — |
-| Cooldown (turni) | 3 |
-| Range (hex) | 3 |
-| AoE Radius | 1 |
-| Danno base | 18 |
-| Control Strength | 0 |
 | Durata (turni) | 0 |
-| Loss/Contact Policy | Fallback.AttackCell |
-| Interazione terreno | Interrupt dispositivi previsto; danno AoE implementabile |
-| Gameplay Tags | `Ability.Offense.AOE.Electric` |
-| Implementation Status | PARTIAL |
+| Loss/Contact Policy | DecisionBoundary.E14 |
+| Interazione terreno | Reposition 1 dopo un attacco subito |
+| Gameplay Tags | `Ability.Reaction.Movement` |
+| Implementation Status | DEFERRED_E14 |
 | Data Status | CANONICAL |
 
-> Danno 18/raggio1; interrupt dispositivi dipende da sistemi futuri.
+> Slot None nel dato corrente per evitare false attivazioni.
 
 #### Uso tattico e limiti
 
-È il payoff ad area del kit quando più bersagli o elementi del campo sono raccolti nello stesso spazio. Oggi il danno AoE è la parte più definita; l'interazione con dispositivi resta `PARTIAL`.
-
-### Reactive Capacitor
-
-#### Descrizione
-
-Reactive Capacitor è la reazione difensiva/offensiva di Gadget. Quando subisce un attacco diretto, applica scudo 15 a Gadget e 10 danni all'attaccante, con cooldown 3.
-
-| Campo | Valore |
-| --- | --- |
-| Ability ID | `Flux.ReactiveCapacitor` |
-| Categoria | Reazione/Counter |
-| Priorità | 20 |
-| Costo risorsa | — |
-| Cooldown (turni) | 3 |
-| Range (hex) | 0 |
-| AoE Radius | 0 |
-| Danno base | 10 |
-| Control Strength | 0 |
-| Durata (turni) | 0 |
-| Loss/Contact Policy | Reaction.Trigger.DirectHit |
-| Interazione terreno | Scudo 15 a sé + 10 danni all'attaccante |
-| Gameplay Tags | `Ability.Reaction.Counter` |
-| Implementation Status | IMPLEMENTED |
-| Data Status | CANONICAL |
-
-> Riusa Action.Counter con effetti componibili.
-
-#### Uso tattico e limiti
-
-Nella v0.1 attuale è una reazione deterministica che riusa `Action.Counter`; non apre ancora una finestra live di scelta. Il modello `opportunity → commit` arriva con E14.
+Per evitare TurnLog falsi è esplicitamente `DEFERRED_E14`: nel dato corrente non occupa ancora uno slot Reaction attivo.
 
 ## Fast Reactions / Reaction
 
 ### Descrizione delle reazioni
 
-- **`Flux.ReactiveCapacitor`** — Si attiva quando Gadget subisce un attacco diretto. Nella v0.1 corrente il commit è automatico: applica scudo 15 e 10 danni all'attaccante. È già descritta anche fra le abilità.
+- **`Hero.Phase.FlowReaction`** — Dopo un attacco subito, la specifica prevede `Reposition 1`. Richiede una decision boundary e resta `DEFERRED_E14`; la baseline di 3 s appartiene al modello futuro, non al comportamento runtime corrente.
 
 | Reaction_ID | Trigger | Tipo | Finestra_sec_SOURCE | Costo | Priorità | Scelta_A | Scelta_B | Default_Timeout | Tradeoff | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `Flux.ReactiveCapacitor` | Subisce un attacco diretto | Counter | — | — | 20 | Commit automatico (v0.1 attuale) | — | — | Scudo 15 + 10 danni all'attaccante | IMPLEMENTED |
+| `Hero.Phase.FlowReaction` | Dopo un attacco subito | Movement reaction | 3 | — | 36 | Reposition 1 | Hold | Hold | Movimento dentro decision boundary | DEFERRED_E14 |
 
-> `Flux.ReactiveCapacitor` — Reazione deterministica attuale: nessuna finestra live; il modello opportunity→commit arriva con E14.
+> ⚠️ **Review required:** una o più finestre temporali sono valori sorgente/storici. Il modello corrente di Fast Reaction usa una baseline di 3,0 s; questi valori vanno riallineati prima dell'implementazione.
+> `Hero.Phase.FlowReaction` — Rinviata a E14; durata 3 s è baseline del modello Fast Reaction, non implementazione corrente.
 
 ## Equipaggiamento
 
@@ -361,8 +361,8 @@ Per la v0.1 il workbook assegna agli eroi il **catalogo generico canonico**: var
 
 | Variant_ID | Nome | Vantaggio | Svantaggio | Incompatibile_Con | Specializzazione | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `Flux.LinearDischarge.Concentrated` | Scarica concentrata | +6 danni (30 totali) | Non si propaga a un secondo bersaglio | `Flux.LinearDischarge.Branched` | Burst | CANONICAL |
-| `Flux.LinearDischarge.Branched` | Scarica ramificata | Un bersaglio aggiuntivo | −6 danni per bersaglio (18 ciascuno) | `Flux.LinearDischarge.Concentrated` | Multi-target | CANONICAL |
+| `Hero.Phase.CircularTide.Healing` | Marea curativa | Cura 24 invece di 18 | Non applica Wet ai nemici | `Hero.Phase.CircularTide.Impact` | Support | CANONICAL |
+| `Hero.Phase.CircularTide.Impact` | Marea d'urto | Applica Push 1 ai nemici | Cura solo 10 | `Hero.Phase.CircularTide.Healing` | Control | CANONICAL |
 
 ## Talenti
 
@@ -401,16 +401,15 @@ Questa pagina è **operativa per la v0.1**: numeri e semantiche competitive deri
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-ELECTRIC -->
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-WATER -->
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ENV-ELECTRIC` · Release: `v0.1` · Roadmap: `E8.3`  
+> Feature: `RT-FEAT-ENV-WATER` · Release: `v0.1` · Roadmap: `E8.1, E8.4`  
 > Stato: **INTEGRATED** · Gate: `6/9`  
-> Scenario: `Visual.Combat.WaterElectric`  
-> Dal 2026-08-09 la scarica ha un **owner nel roster**: `Flux.ConductiveNode` **e'** `Action.Electrify` (D-046, nata come D-039). Prima nessun eroe la possedeva e il motore era verde ma non innescabile in partita.  
-> Verificato il `2026-08-09` su `f1f85b1`
+> Scenario: `Visual.Environment.WetExtinguishesFire`  
+> Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-ELECTRIC -->
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-WATER -->
 
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-SYSTEMIC-COMBOS -->
 

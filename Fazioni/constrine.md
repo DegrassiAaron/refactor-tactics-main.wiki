@@ -6,7 +6,7 @@
 
 > **FactionId:** `Faction.Constrine`  
 > **Prima apparizione:** `v0.1`  
-> **Membri iniziali:** [[Riktor|bastion]] · [[Wraith|vektor]]  
+> **Membri iniziali:** [[Riktor|riktor]] · [[Wraith|wraith]]  
 > **Stato Wiki:** identità filosofica/tattica e visual language definiti; lore storica dettagliata `TBD`
 
 ## Sintesi
@@ -98,14 +98,14 @@ L'icona Wiki segue questo simbolo concettuale e usa la palette della fazione.
 
 | Personaggio | Signature | Faction Mark |
 | --- | --- | --- |
-| [[Riktor\|bastion]] | Directional Structures | `#D7A83E` |
-| [[Wraith\|vektor]] | Prediction / Interception | `#D7A83E` |
+| [[Riktor\|riktor]] | Directional Structures | `#D7A83E` |
+| [[Wraith\|wraith]] | Prediction / Interception | `#D7A83E` |
 
 ## Esempio di sinergia
 
 ### The Only Exit
 
-**ScenarioId:** `Team.Constrine.BastionVektor.OnlyExit`  
+**ScenarioId:** `Team.Constrine.RiktorWraith.OnlyExit`  
 **Status:** `GATED / non trovato nel registry corrente`
 
 Riktor restringe o protegge le linee; Wraith usa la rotta rimasta più probabile per prediction e interception.
@@ -155,7 +155,7 @@ La fazione è identità narrativa e visiva. Il colore squadra dipende invece dal
 ## Collegamenti
 
 - [[Fazioni|Fazioni]]
-- [[Riktor|bastion]] · [[Wraith|vektor]]
+- [[Riktor|riktor]] · [[Wraith|wraith]]
 - [[Meccaniche|Meccaniche]]
 - [[Sinergie e combinazioni|sinergie-e-combinazioni]]
 - [[Come si gioca|come-si-gioca]]

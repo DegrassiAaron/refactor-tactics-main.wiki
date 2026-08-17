@@ -20,7 +20,7 @@ Non sono la stessa cosa.
 Wet ha due interazioni importanti nella v0.1:
 
 - rimuove `Burning`;
-- `Flux.LinearDischarge` ottiene **+8 danni** contro un bersaglio Wet.
+- `Hero.Gadget.LinearDischarge` ottiene **+8 danni** contro un bersaglio Wet.
 
 ## Conduttività
 
@@ -49,11 +49,11 @@ Un ponte spento o distrutto interrompe la catena.
 
 ## Stato reale del roster
 
-Dal **2026-08-09** la scarica ha un owner nel roster: `Flux.ConductiveNode` **è** `Action.Electrify`
+Dal **2026-08-09** la scarica ha un owner nel roster: `Hero.Gadget.ConductiveNode` **è** `Action.Electrify`
 (**D-046**). Fino a quel giorno il motore era implementato, verificato e **non innescabile in partita** —
 nessun eroe possedeva l'azione, quindi la propagazione arrivava solo dall'ambiente.
 
-L'altra via resta e non è cambiata: **`Wet → Flux.LinearDischarge`**, che ottiene `+8` contro un bersaglio
+L'altra via resta e non è cambiata: **`Wet → Hero.Gadget.LinearDischarge`**, che ottiene `+8` contro un bersaglio
 bagnato. Phase è una possibile sorgente di `Wet`, ma il bonus dipende dallo **stato della cella**, non
 dall'identità di chi l'ha applicato — è la proprietà registrata da **D-029**.
 
@@ -84,7 +84,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 > Feature: `RT-FEAT-ENV-ELECTRIC` · Release: `v0.1` · Roadmap: `E8.3`  
 > Stato: **INTEGRATED** · Gate: `6/9`  
 > Scenario: `Visual.Combat.WaterElectric`  
-> Dal 2026-08-09 la scarica ha un **owner nel roster**: `Flux.ConductiveNode` **e'** `Action.Electrify` (D-046, nata come D-039). Prima nessun eroe la possedeva e il motore era verde ma non innescabile in partita.  
+> Dal 2026-08-09 la scarica ha un **owner nel roster**: `Hero.Gadget.ConductiveNode` **e'** `Action.Electrify` (D-046, nata come D-039). Prima nessun eroe la possedeva e il motore era verde ma non innescabile in partita.  
 > Verificato il `2026-08-09` su `f1f85b1`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-ELECTRIC -->
