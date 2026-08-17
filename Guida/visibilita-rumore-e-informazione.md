@@ -10,14 +10,26 @@ RefactorTactics non vuole che il giocatore conosca automaticamente tutto ciò ch
 
 ![Facing, line of sight, cover e percezione: i quattro sistemi che definiscono l'informazione disponibile](images/wiki/core/07_facing-los-cover-percezione.png)
 
+## In breve
+
+Non sai tutto di ciò che fa l'avversario, e non è casualità: posizione, facing, linea di vista e
+rumore producono **informazione parziale**. Quello che sa la tua squadra vale per tutti — un alleato
+che vede un bersaglio lo rende bersagliabile anche per te, anche se tu non lo vedi.
+
+Il rumore è il secondo canale, e non sostituisce la vista: ti dà un'**area**, mai una cella. Per
+sapere dove qualcuno è esattamente, devi vederlo.
+
 ## Tre livelli di conoscenza
 
-Il modello ridotto della v0.1 usa:
+Il modello ridotto della v0.1 usa tre stati:
 
 - **Nascosto:** la squadra non ha contatto utile;
 - **Contatto Incerto:** sa che qualcosa è presente, ma non ha un bersaglio pienamente affidabile;
-- **Rilevato:** il bersaglio è noto alla squadra;
-- **Ultimo Contatto:** memoria temporanea dell'ultima posizione conosciuta.
+- **Rilevato:** il bersaglio è noto alla squadra.
+
+A questi si aggiunge l'**Ultimo Contatto**, che non è un quarto stato ma la **memoria** dell'ultima
+posizione conosciuta, e dura **un turno**. È l'unica cosa che il gioco ricorda per te: tutto il resto
+si ricava dalla situazione presente.
 
 L'identificazione completa e sistemi di stealth più profondi restano fuori dallo slice iniziale.
 
@@ -62,9 +74,26 @@ Un attacco fa eccezione su un punto solo: rivela almeno la **direzione** da cui 
 
 Il fumo limita il contatto/targeting a corto raggio: la regola attuale usa un cap di **2 celle** attraverso il fumo.
 
-## Stato reale nella v0.1
+## Esempio
 
-Questa pagina descrive il **modello deciso**, non un sistema già completamente giocabile. LOS esiste; conoscenza parziale, facing percettivo e rumore sono ancora nella catena di implementazione E16 → E13 → E14.
+Lo scenario `Spec.Perception.CannotShootWhatYouCannotSee` mette alla prova la regola più importante
+della pagina: **il bersaglio lo decide la squadra, non l'unità che spara.**
+
+Il tuo tiratore è dietro un angolo e non vede niente. Un compagno, dall'altro lato della piazza, ha il
+nemico nell'arco frontale: il bersaglio è `Rilevato` per la squadra, e il tiratore può prenderlo di
+mira senza essersi mai esposto. Toglietelo di mezzo — o fategli girare la testa — e il bersaglio torna
+a essere non ingaggiabile, anche se non si è spostato di una cella.
+
+È la ragione per cui conviene avere qualcuno che guarda invece di due che sparano.
+
+## Cosa deve ricordare il giocatore
+
+- **Chi vede non deve essere chi spara.** Un alleato in posizione vale come mirino: spostare gli occhi
+  è spesso più utile che spostare il fuoco.
+- **Il rumore non ti dà una cella.** Ti dà un'area, e quanto è stretta dipende da **quanto forte** l'hai
+  sentito — non da cosa era. Se ti serve la posizione, ti serve la vista.
+- **Ti ricordi una cosa sola, e per un turno.** Passato quello, l'ultimo contatto svanisce: se stai
+  pianificando su una posizione vecchia, stai pianificando su niente.
 
 ## Stato di sviluppo
 
@@ -117,3 +146,13 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 - `docs/decisions/RT_PDR_00_Decision_Log.md` — `D-113` (precisione del contatto acustico)
 - `docs/decisions/adr-0005-orientamento.md`
 - `docs/gameplay/spec-terreni-e8.md`
+
+---
+
+## Per sviluppatori
+
+Dove vive la conoscenza nello snapshot, come si propaga il rumore sul grafo, cosa il TurnLog filtra e
+che cosa resta esplicitamente fuori dalla v0.1: la scheda tecnica è
+[[Visibilità e rumore (scheda dati)|visibilita-rumore-e-informazione-scheda-dati]], ed è un documento
+**separato per scelta**. Questa pagina risponde a «cosa decido in partita»; quella risponde a «qual è
+il modello, e chi ne è owner».

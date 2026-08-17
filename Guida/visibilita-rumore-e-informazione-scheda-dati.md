@@ -1,0 +1,136 @@
+# Visibilità, rumore e informazione — scheda dati
+
+> **Tipo:** scheda tecnica, non normativa. Gemella di [[Visibilità, rumore e informazione|visibilita-rumore-e-informazione]].
+> Quella pagina risponde a «cosa decido in partita»; questa risponde a «qual è il modello, e chi ne è owner».
+
+> **Già giocabile?** Lo stato di sviluppo delle feature citate qui è [in fondo alla pagina](#stato-di-sviluppo).
+
+> ⚠️ **Questa pagina non decide niente.** Ogni riga ha un owner nel repository del gioco. Se una frase
+> qui contraddice l'owner, ha ragione l'owner e la contraddizione va in `docs/DOC_CONFLICT_MATRIX.md`.
+
+## Chi possiede cosa
+
+| Domanda | Owner |
+|---|---|
+| Conoscenza parziale, stati, rumore, perimetro della v0.1 | `docs/gameplay/brief-conoscenza-parziale.md` |
+| Precisione del contatto acustico | `D-113` (2026-08-12) |
+| Tre stati invece di cinque, il rumore non localizza | `D13` |
+| L'ultimo contatto è memoria, non stato derivato | `D3` |
+| Orientamento e arco frontale | `docs/decisions/adr-0005-orientamento.md` |
+| Terreni, fumo, opacità | `docs/gameplay/spec-terreni-e8.md` |
+
+## Tre stati, più una memoria — e perché la distinzione conta
+
+`Nascosto` · `ContattoIncerto` · `Rilevato` sono **derivati**: funzione pura dello stato corrente. Il
+brief adotta tre stati invece dei cinque del documento sorgente.
+
+`UltimoContatto` **no**, ed è l'eccezione dichiarata: è l'**unica cosa non deducibile dallo stato
+corrente**. Per questo `D3` la fissa in un **campo per squadra nello snapshot**, con versione di formato
+incrementata, esplicito e nel TurnLog — invece che in un componente a lato che potrebbe divergere dal
+replay. Persistenza: **1 turno**.
+
+Il confine fra i due è la cosa che si sfuma con l'uso, e ha un test che lo tiene fermo:
+`Vision.PermutationInvariant`. Tutto ciò che non è quel campo resta funzione pura.
+
+## Rumore
+
+La propagazione usa il **grafo della mappa e costi interi**, non una sfera 3D attorno al personaggio. Un
+muro non ferma il suono: lo attenua, e attenuandolo allarga l'incertezza invece di cancellarla.
+
+> **`D13`** — il rumore produce `ContattoIncerto`, **mai** una cella esatta. La ragione è dichiarata: un
+> rumore che localizza con precisione non è un canale informativo diverso, è solo un **secondo raggio di
+> rilevamento**.
+
+**Due ampiezze** — [D-113](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/decisions/RT_PDR_00_Decision_Log.md),
+2026-08-12, che porta il contatto acustico da una ampiezza a due:
+
+| Ampiezza | Raggio | Scelta da |
+|---|---|---|
+| larga | `4` | margine sopra soglia **basso** |
+| stretta | `2` | margine sopra soglia **alto** |
+
+⚠️ A scegliere l'ampiezza è il **margine sopra la soglia d'udito**, **mai il tipo di evento**.
+Riconoscere il tipo di un rumore è il *Livello 5* del documento sorgente e richiede un personaggio
+specializzato: è fuori dalla v0.1, e confondere le due cose reintrodurrebbe dalla finestra i cinque
+livelli che `D13` ha tolto dalla porta.
+
+Il raggio si misura in **costo di propagazione**, non in linea d'aria. L'attacco è l'unica eccezione:
+rivela almeno la **direzione**.
+
+## Il perimetro della v0.1, dichiarato
+
+**Dentro:** soglia d'udito per eroe · contatto incerto ad area con due ampiezze (`4` / `2`, scelte dal
+margine sopra soglia) · l'attacco rivela almeno la direzione · **TurnLog filtrato**.
+
+**Fuori:** tunnel · i cinque livelli di precisione · identificazione della sorgente · abilità sonore
+(`Sonar Pulse`, `Resonance …`).
+
+Il brief è **vincolante** — lo è diventato quando i suoi CP sono entrati in `roadmap-v0.1.md`, e
+`CP 13.1–13.5` ci sono. Allargare il perimetro senza toccarlo lascerebbe il documento a dire una cosa e
+il codice a farne un'altra.
+
+## Privacy, bot e HUD leggono la stessa conoscenza
+
+La privacy è quella dell'**invariante #6**: il TurnLog è filtrato, e l'informazione non nota a una
+squadra non le arriva. Non è una regola di UI — è la stessa fonte che alimenta tre consumatori:
+
+| Consumatore | Vincolo | Verifica |
+|---|---|---|
+| Bot | `URTHexBotLibrary` pianifica sulla conoscenza della **propria** squadra; nessuna mossa che presupponga informazioni non note | `Bot.PlansOnPartialKnowledge` · `Bot.DoesNotTargetUnknown` |
+| HUD | mostra il marker d'ultimo contatto, e i tre livelli **confermato / previsto / incerto** | `PIE-V01-VISION` |
+| Targeting | usa la conoscenza di squadra, non quella dell'unità che spara | `Spec.Perception.CannotShootWhatYouCannotSee` |
+
+Un bot che pianificasse sulla conoscenza globale non sarebbe «più forte»: sarebbe un bot che gioca a un
+gioco diverso, e i suoi risultati non varrebbero come evidenza di balance.
+
+## Stato di sviluppo
+
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-PERCEPTION-TEAM-KNOWLEDGE -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-PERCEPTION-TEAM-KNOWLEDGE` · Release: `v0.1` · Roadmap: `E13.1`  
+> Stato: **TESTABLE** · Gate: `5/9`  
+> Scenario: `Spec.Perception.CannotShootWhatYouCannotSee`  
+> Modello deciso per la v0.1 e **implementato** con CP 13.2: la conoscenza di squadra decide chi si puo' bersagliare. La coppia di scenari e' la specifica eseguibile del gate.  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-PERCEPTION-TEAM-KNOWLEDGE -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-PERCEPTION-VISION -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-PERCEPTION-VISION` · Release: `v0.1` · Roadmap: `E13.1, E13.2`  
+> Stato: **IMPLEMENTING** · Gate: `3/9`  
+> Scenario: `—`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-PERCEPTION-VISION -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-PERCEPTION-NOISE -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-PERCEPTION-NOISE` · Release: `v0.1` · Roadmap: `E13.3, E13.4`  
+> Stato: **SPECIFIED** · Gate: `3/9`  
+> Scenario: `Spec.Perception.HeardNotSeen`  
+> Verificato il `2026-08-12` su `9a92375`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-PERCEPTION-NOISE -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-PERCEPTION-MEMORY -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-PERCEPTION-MEMORY` · Release: `v0.1` · Roadmap: `E13.2`  
+> Stato: **TESTABLE** · Gate: `4/9`  
+> Scenario: `—`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-PERCEPTION-MEMORY -->
+
+## Fonti normative
+
+- `docs/gameplay/brief-conoscenza-parziale.md`
+- `docs/decisions/RT_PDR_00_Decision_Log.md` — `D-113`, `D3`, `D13`
+- `docs/decisions/adr-0005-orientamento.md`
+- `docs/gameplay/spec-terreni-e8.md`
