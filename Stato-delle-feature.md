@@ -87,10 +87,14 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-MAP-FACING` | Facing come stato di gioco autorevole | E16.1, E16.2 | **IMPLEMENTING** | 6/10 | `Spec.Facing.RearHitOnCoverIsTraced` · `Spec.Facing.FrontHitOnCoverIsSilent` |
 | `RT-FEAT-MAP-HEXGRAPH` | FRTCellId e grafo esagonale multilivello | E2.1 | **RELEASE_READY** | 8/9 | `Visual.Map.MultiLevel` |
 | `RT-FEAT-MAP-HIGH-GROUND` | Altura senza bonus numerico alla vista | E9.1 | **INTEGRATED** | 6/8 | `Visual.Map.HighGroundNoBonus` |
+| `RT-FEAT-MAP-INTERACTION-GRAPH` | Interaction graph: la relazione sorgente -> bersaglio e' un dato | E23.4 | **DESIGNED** | 0/10 | _pianificato_ |
 | `RT-FEAT-MAP-INTERACTIVE-EDGES` | Porte e bordi commutabili | E9.3 | **INTEGRATED** | 7/9 | `Visual.Map.ClosedDoor` |
 | `RT-FEAT-MAP-LOS` | LOS, targeting e traiettoria separati | E2.4 | **RELEASE_READY** | 6/7 | `Combat.BlockedByWall` · `Combat.LineHitsThrough` |
 | `RT-FEAT-MAP-PATHFINDING` | A* esagonale autorevole | E2.2 | **RELEASE_READY** | 6/7 | `Movement.Basic` · `Movement.Blocked` |
 | `RT-FEAT-MAP-SPECIAL-TRANSITIONS` | Ponti, archi e transizioni multilivello | E9.4 | **INTEGRATED** | 7/9 | `Visual.Map.MultiLevel` · `Spec.Map.BridgeBreaksThePath` |
+| `RT-FEAT-MAP-STANDABILITY` | Standability derivata da anchor, footprint e clearance | E23.6 | **DESIGNED** | 0/8 | _pianificato_ |
+| `RT-FEAT-MAP-STRUCTURE-IDENTITY` | Identita' stabile di una struttura attraverso cook, scenari e replay | E23.3 | **DESIGNED** | 0/8 | — |
+| `RT-FEAT-MAP-TRANSITION-CLEARANCE` | Validità della transizione distinta da quella della cella | E23.7 | **DESIGNED** | 0/8 | _pianificato_ |
 
 ### Networking
 
@@ -170,6 +174,7 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-UI-REPLAY-VIEWER` | Replay viewer — la lista delle partite e una riproduzione che dice dove si e' | E46 | **IMPLEMENTING** | 1/5 | — |
 | `RT-FEAT-UI-SCENARIO-BROWSER` | Selettore e indice degli scenari | fuori scope | **INTEGRATED** | 6/8 | `Movement.Basic` |
 | `RT-FEAT-UI-SCREEN-HUD` | Screen HUD in UMG (layer §4.1) | E11.7 | **IMPLEMENTING** | 1/7 | — |
+| `RT-FEAT-UI-STRUCTURE-READABILITY` | Leggibilita' delle strutture: etichette tattiche e relazioni sorgente/bersaglio | E23.5 | **DESIGNED** | 0/7 | — |
 | `RT-FEAT-UI-TACTICAL-CAMERA` | Camera tattica | E11.1 | **IMPLEMENTING** | 2/6 | — |
 | `RT-FEAT-UI-WARNINGS` | Avvisi di collisione, fuoco amico e risorse | E11.1, E11.2 | **IMPLEMENTING** | 3/7 | `Combat.FriendlyFire` · `Combat.SplashHitsAlliesNotSelf` |
 
@@ -213,26 +218,11 @@ il gioco che sara', questa tabella dice a che punto e'.
 | `RT-FEAT-FACTION-SCENARIOS` | Scenari di cooperazione per fazione | — | **DESIGNED** | 0/7 | _pianificato_ |
 | `RT-FEAT-FACTION-SYSTEM` | Fazioni, identità e iconografia | E35 | **DESIGNED** | 0/7 | — |
 
-### Map
-
-| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
-|---|---|---|---|---:|---|
-| `RT-FEAT-MAP-INTERACTION-GRAPH` | Interaction graph: la relazione sorgente -> bersaglio e' un dato | E23.4 | **DESIGNED** | 0/10 | _pianificato_ |
-| `RT-FEAT-MAP-STANDABILITY` | Standability derivata da anchor, footprint e clearance | E23.6 | **DESIGNED** | 0/8 | _pianificato_ |
-| `RT-FEAT-MAP-STRUCTURE-IDENTITY` | Identita' stabile di una struttura attraverso cook, scenari e replay | E23.3 | **DESIGNED** | 0/8 | — |
-| `RT-FEAT-MAP-TRANSITION-CLEARANCE` | Validità della transizione distinta da quella della cella | E23.7 | **DESIGNED** | 0/8 | _pianificato_ |
-
 ### Tools
 
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-BOT-TACTICAL` | Team Planner — piano di squadra, ruoli dinamici e sinergie | E26 | **DESIGNED** | 0/8 | _pianificato_ |
-
-### UI
-
-| Feature | Titolo | Roadmap | Stato | Gate | Scenario |
-|---|---|---|---|---:|---|
-| `RT-FEAT-UI-STRUCTURE-READABILITY` | Leggibilita' delle strutture: etichette tattiche e relazioni sorgente/bersaglio | E23.5 | **DESIGNED** | 0/7 | — |
 
 ## Release v0.3
 

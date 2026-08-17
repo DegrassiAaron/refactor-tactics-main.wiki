@@ -7,7 +7,7 @@
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-STRUCTURE-IDENTITY -->
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-MAP-STRUCTURE-IDENTITY` · Release: `v0.2` · Roadmap: `E23.3`  
+> Feature: `RT-FEAT-MAP-STRUCTURE-IDENTITY` · Release: `v0.1` · Roadmap: `E23.3`  
 > Stato: **DESIGNED** · Gate: `0/8`  
 > Scenario: `—`  
 > Il giocatore vede una porta e il suo stato; che quella porta abbia un nome stabile e' un fatto di formato, non di gioco.  
@@ -18,7 +18,7 @@
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-INTERACTION-GRAPH -->
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-MAP-INTERACTION-GRAPH` · Release: `v0.2` · Roadmap: `E23.4`  
+> Feature: `RT-FEAT-MAP-INTERACTION-GRAPH` · Release: `v0.1` · Roadmap: `E23.4`  
 > Stato: **DESIGNED** · Gate: `0/10`  
 > Scenario: `Spec.Map.Interaction.SwitchOpensDoor (pianificato)`  
 > La pagina spiega che una porta cambia la topologia; che qualcuno possa aprirla da lontano non esiste ancora.  

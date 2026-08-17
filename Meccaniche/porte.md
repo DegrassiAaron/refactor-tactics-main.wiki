@@ -7,7 +7,7 @@
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-STRUCTURE-READABILITY -->
 
 > ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-UI-STRUCTURE-READABILITY` · Release: `v0.2` · Roadmap: `E23.5`  
+> Feature: `RT-FEAT-UI-STRUCTURE-READABILITY` · Release: `v0.1` · Roadmap: `E23.5`  
 > Stato: **DESIGNED** · Gate: `0/7`  
 > Scenario: `—`  
 > La pagina descrive che cosa fa una porta; le etichette tattiche e il legame con chi la comanda non esistono ancora.  
