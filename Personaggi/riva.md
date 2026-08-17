@@ -13,7 +13,7 @@
 
 ## Profilo tattico
 
-![Phase — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg)
+![Phase — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/phase-profile.svg)
 
 La forma conta più dei singoli valori: dice **come si gioca**, non quanto è forte. I punteggi si
 calcolano dal catalogo eroi a ogni generazione e non si correggono a mano — si corregge il catalogo,

@@ -71,9 +71,9 @@ Vedi anche: [[Personaggi|Personaggi]] · [[Sinergie e combinazioni|sinergie-e-co
 
 | | |
 |:--:|:--:|
-| ![Gadget — Controller — Profile Radar: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-profile.svg) | ![Phase — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-profile.svg) |
+| ![Gadget — Controller — Profile Radar: Offesa 5, Durabilità 7, Mobilità 7, Controllo 2, Supporto 1, Informazione 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/gadget-profile.svg) | ![Phase — Support — Profile Radar: Offesa 1, Durabilità 7, Mobilità 8, Controllo 7, Supporto 8, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/phase-profile.svg) |
 | **Gadget** — Controller | **Phase** — Support |
-| ![Riktor — Guardian — Profile Radar: Offesa 3, Durabilità 8, Mobilità 6, Controllo 9, Supporto 2, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-profile.svg) | ![Wraith — Striker — Profile Radar: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-profile.svg) |
+| ![Riktor — Guardian — Profile Radar: Offesa 3, Durabilità 8, Mobilità 6, Controllo 9, Supporto 2, Informazione 5](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riktor-profile.svg) | ![Wraith — Striker — Profile Radar: Offesa 4, Durabilità 7, Mobilità 9, Controllo 4, Supporto 1, Informazione 6](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/wraith-profile.svg) |
 | **Riktor** — Guardian | **Wraith** — Striker |
 
 | Eroe | Offesa | Durabilità | Mobilità | Controllo | Supporto | Informazione |
@@ -105,9 +105,9 @@ e **Potenza**, e mobilità e informazione non compaiono.
 
 | | |
 |:--:|:--:|
-| ![Gadget — Controller — Balance Radar: Precisione 7, Potenza 6, Controllo 2, Supporto 1, Durabilità 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/flux-balance.svg) | ![Phase — Support — Balance Radar: Precisione 4, Potenza 2, Controllo 7, Supporto 8, Durabilità 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riva-balance.svg) |
+| ![Gadget — Controller — Balance Radar: Precisione 7, Potenza 6, Controllo 2, Supporto 1, Durabilità 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/gadget-balance.svg) | ![Phase — Support — Balance Radar: Precisione 4, Potenza 2, Controllo 7, Supporto 8, Durabilità 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/phase-balance.svg) |
 | **Gadget** | **Phase** |
-| ![Riktor — Guardian — Balance Radar: Precisione 10, Potenza 3, Controllo 9, Supporto 2, Durabilità 8](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/bastion-balance.svg) | ![Wraith — Striker — Balance Radar: Precisione 8, Potenza 4, Controllo 4, Supporto 1, Durabilità 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/vektor-balance.svg) |
+| ![Riktor — Guardian — Balance Radar: Precisione 10, Potenza 3, Controllo 9, Supporto 2, Durabilità 8](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/riktor-balance.svg) | ![Wraith — Striker — Balance Radar: Precisione 8, Potenza 4, Controllo 4, Supporto 1, Durabilità 7](https://raw.githubusercontent.com/DegrassiAaron/refactor-tactics-main/main/docs/characters/radar/wraith-balance.svg) |
 | **Riktor** | **Wraith** |
 
 I tre assi che le due viste condividono — Controllo, Supporto, Durabilità — sono **lo stesso calcolo**,
