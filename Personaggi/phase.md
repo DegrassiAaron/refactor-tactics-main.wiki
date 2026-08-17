@@ -1,35 +1,5 @@
 # Phase
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-WATER -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ENV-WATER` · Release: `v0.1` · Roadmap: `E8.1, E8.4`  
-> Stato: **INTEGRATED** · Gate: `6/9`  
-> Scenario: `Visual.Environment.WetExtinguishesFire`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-WATER -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-SYSTEMIC-COMBOS -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ENV-SYSTEMIC-COMBOS` · Release: `v0.1` · Roadmap: `E8.5`  
-> Stato: **INTEGRATED** · Gate: `7/9`  
-> Scenario: `Visual.Combat.WaterElectric`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-SYSTEMIC-COMBOS -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-V01-ROSTER -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CHAR-V01-ROSTER` · Release: `v0.1` · Roadmap: `E6.1, E6.2, E6.3, E6.4, E6.5, E6.6, E6.7`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
-> Scenario: `Combat.BasicAttack`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-V01-ROSTER -->
-
 ## Support · manipolatrice dell'acqua
 
 > «Non contate i danni che faccio io. Contate quelli che fate voi, dopo.»
@@ -170,10 +140,46 @@ sparpagliati, è il personaggio che rende meno.
 3. Tieni `Fluid Trail` come via di fuga, non come apertura: è l'unico modo che hai per uscire da un
    corpo a corpo.
 
-## Stato nel gioco
+## Stato di sviluppo
 
-**Giocabile.** L'attacco base con bagnato e spinta funziona. La cura ad area, l'acqua lasciata dallo
-scatto e il fumo sono **in sviluppo**. La reazione di riposizionamento **non è ancora nel gioco**.
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+> ✋ **Nota scritta a mano, aggiornata al 2026-08-17.** I blocchi qui sotto valgono per la
+> pagina; questa nota vale per le **singole abilità**, che il Feature Registry non distingue.
+> Se le due cose divergono, ha ragione il generato.
+>
+> **Giocabile.** L'attacco base con bagnato e spinta funziona. La cura ad area, l'acqua lasciata dallo
+> scatto e il fumo sono **in sviluppo**. La reazione di riposizionamento **non è ancora nel gioco**.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-WATER -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ENV-WATER` · Release: `v0.1` · Roadmap: `E8.1, E8.4`  
+> Stato: **INTEGRATED** · Gate: `6/9`  
+> Scenario: `Visual.Environment.WetExtinguishesFire`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-WATER -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-SYSTEMIC-COMBOS -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ENV-SYSTEMIC-COMBOS` · Release: `v0.1` · Roadmap: `E8.5`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
+> Scenario: `Visual.Combat.WaterElectric`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-SYSTEMIC-COMBOS -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-V01-ROSTER -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CHAR-V01-ROSTER` · Release: `v0.1` · Roadmap: `E6.1, E6.2, E6.3, E6.4, E6.5, E6.6, E6.7`  
+> Stato: **INTEGRATED** · Gate: `6/8`  
+> Scenario: `Combat.BasicAttack`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-V01-ROSTER -->
 
 ## Vedi anche
 

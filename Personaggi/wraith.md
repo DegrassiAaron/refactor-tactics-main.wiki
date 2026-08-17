@@ -1,35 +1,5 @@
 # Wraith
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PREDICTIVE -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-ACTION-PREDICTIVE` · Release: `v0.1` · Roadmap: `E18.1, E18.2`  
-> Stato: **INTEGRATED** · Gate: `7/9`  
-> Scenario: `Spec.Predictive.WhiffOnEmptyCell`  
-> Verificato il `2026-08-10` su `800b83a`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-PREDICTIVE -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-REACTION-PREPARED -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-REACTION-PREPARED` · Release: `v0.1` · Roadmap: `E5.1, E5.2, E5.3, E5.4, E5.5`  
-> Stato: **INTEGRATED** · Gate: `7/9`  
-> Scenario: `Combat.CounterStrikesBack`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-PREPARED -->
-
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-V01-ROSTER -->
-
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
-> Feature: `RT-FEAT-CHAR-V01-ROSTER` · Release: `v0.1` · Roadmap: `E6.1, E6.2, E6.3, E6.4, E6.5, E6.6, E6.7`  
-> Stato: **INTEGRATED** · Gate: `6/8`  
-> Scenario: `Combat.BasicAttack`  
-> Verificato il `2026-08-08` su `2094b86`
-
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-V01-ROSTER -->
-
 ## Striker · duellante predittivo
 
 > «Non ti colpisco dove sei. Ti colpisco dove stai andando.»
@@ -176,11 +146,47 @@ qualunque, che non è.
 3. Dopo aver colpito, spendi il movimento che ti resta per uscire dalla portata degli altri: il
    round in cui rimani fermo accanto a chi hai attaccato è quello in cui perdi il personaggio.
 
-## Stato nel gioco
+## Stato di sviluppo
 
-**Giocabile, ma incompleto.** Attacco base, scatto che attraversa e riduzione del danno funzionano.
-La finta è **in sviluppo**. L'intercetto predittivo — la sua abilità più caratteristica — **non è
-ancora nel gioco**: aspetta il sistema delle finestre di risposta.
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+> ✋ **Nota scritta a mano, aggiornata al 2026-08-17.** I blocchi qui sotto valgono per la
+> pagina; questa nota vale per le **singole abilità**, che il Feature Registry non distingue.
+> Se le due cose divergono, ha ragione il generato.
+>
+> **Giocabile, ma incompleto.** Attacco base, scatto che attraversa e riduzione del danno funzionano.
+> La finta è **in sviluppo**. L'intercetto predittivo — la sua abilità più caratteristica — **non è
+> ancora nel gioco**: aspetta il sistema delle finestre di risposta.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PREDICTIVE -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-ACTION-PREDICTIVE` · Release: `v0.1` · Roadmap: `E18.1, E18.2`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
+> Scenario: `Spec.Predictive.WhiffOnEmptyCell`  
+> Verificato il `2026-08-10` su `800b83a`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-PREDICTIVE -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-REACTION-PREPARED -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-REACTION-PREPARED` · Release: `v0.1` · Roadmap: `E5.1, E5.2, E5.3, E5.4, E5.5`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
+> Scenario: `Combat.CounterStrikesBack`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-PREPARED -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-V01-ROSTER -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-CHAR-V01-ROSTER` · Release: `v0.1` · Roadmap: `E6.1, E6.2, E6.3, E6.4, E6.5, E6.6, E6.7`  
+> Stato: **INTEGRATED** · Gate: `6/8`  
+> Scenario: `Combat.BasicAttack`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-V01-ROSTER -->
 
 ## Vedi anche
 

@@ -71,11 +71,19 @@ Il formato competitivo definitivo non è ancora deciso, e le pagine dichiarano s
 Se vuoi giocare subito, la pagina che serve è una sola: **[[La tua prima partita|la-tua-prima-partita]]**.
 Se preferisci capire prima il meccanismo, comincia da **[[Il turno simultaneo|il-turno-simultaneo]]**.
 
-## Stato nel gioco
+## Stato di sviluppo
 
-**In sviluppo.** Il turno simultaneo, la mappa esagonale multilivello e il 2v2 contro bot sono
-giocabili. Percezione, reazioni interattive e presentazione sono in lavorazione, e ogni pagina lo
-dichiara nella propria sezione *Stato nel gioco*.
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MATCH-FORMAT -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MATCH-FORMAT` · Release: `v0.1` · Roadmap: `E19.1, E19.2, E19.3`  
+> Stato: **TESTABLE** · Gate: `5/8`  
+> Scenario: `—`  
+> Verificato il `2026-08-09` su `0bbc4c5`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MATCH-FORMAT -->
 
 ## Vedi anche
 

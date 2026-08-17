@@ -113,10 +113,29 @@ frapposto, oppure la tua azione è arrivata dopo la sua.
 
 ---
 
-## Stato nel gioco
+## Stato di sviluppo
 
-**Giocabile.** La v0.1 è una partita 2v2 contro avversari controllati dal gioco, su mappa esagonale
-multilivello.
+Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MATCH-FORMAT -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MATCH-FORMAT` · Release: `v0.1` · Roadmap: `E19.1, E19.2, E19.3`  
+> Stato: **TESTABLE** · Gate: `5/8`  
+> Scenario: `—`  
+> Verificato il `2026-08-09` su `0bbc4c5`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MATCH-FORMAT -->
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MATCH-PACING -->
+
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-MATCH-PACING` · Release: `v0.1` · Roadmap: `E12.4`  
+> Stato: **TESTABLE** · Gate: `5/8`  
+> Scenario: `—`  
+> Verificato il `2026-08-08` su `2094b86`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-MATCH-PACING -->
 
 ## Vedi anche
 
