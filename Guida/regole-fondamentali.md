@@ -31,7 +31,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 > Feature: `RT-FEAT-CORE-DETERMINISM` · Release: `v0.1` · Roadmap: `E12.1, E12.6`  
 > Stato: **INTEGRATED** · Gate: `6/8`  
 > Scenario: `RT_Showcase_Relay_v01`  
-> Verificato il `2026-08-08` su `2094b86`
+> Verificato il `2026-08-16` su `79633a3`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-DETERMINISM -->
 

@@ -4,6 +4,17 @@
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-GRAYBOX-KIT -->
+
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-UI-GRAYBOX-KIT` · Release: `v0.1` · Roadmap: `E21`  
+> Stato: **DESIGNED** · Gate: `0/5`  
+> Scenario: `—`  
+> La pagina spiega che la griglia non vincola i muri — cioe' il principio da cui discende `EdgeBound`. L'ingombro degli asset che stanno sulla griglia non e' spiegato da nessuna parte.  
+> Verificato il `2026-08-17` su `9677bbd4`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-GRAYBOX-KIT -->
+
 <!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-MAP-GEOMETRY -->
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
@@ -165,6 +176,49 @@ Un errore facile è pensare che siano la stessa cosa. Non lo sono:
 Si può passare da un punto e non vederci attraverso. Si può vedere un bersaglio e non avere traiettoria libera. Una copertura bassa lascia passare la vista e riduce il danno; una alta chiude il bordo del tutto.
 
 Vedi [[Coperture|coperture]] e [[Collisioni|collisioni]].
+
+## Perché tutto sembra fatto di scatole grigie
+
+Perché lo è, per adesso — e non è pigrizia: è un **contratto**.
+
+Gli oggetti che vedi sulla mappa — coperture, muri, porte, macchinari — sono forme semplici in grigio.
+Servono a tre cose insieme: farti capire cosa hai davanti senza spiegazioni, dare a chi costruisce le mappe
+un ingombro di riferimento, e **dire all'arte finale quanto spazio potrà occupare** quando arriverà a
+sostituirle. Un oggetto definitivo potrà essere bellissimo e completamente diverso, ma dovrà stare nello
+stesso spazio e comportarsi allo stesso modo: altrimenti cambierebbe il gioco, non l'aspetto.
+
+### La forma dice cosa è, il colore dice come sta
+
+```text
+FORMA      che cos'è          una copertura bassa è bassa, una alta è alta
+COLORE     in che stato è     integro, danneggiato, in crisi
+MOVIMENTO  cosa è successo    una porta aperta è aperta perché il pannello si è spostato
+```
+
+La regola che tiene insieme le tre righe è una sola: **niente si distingue solo dal colore.** Se l'unica
+differenza fra due cose fosse la tinta, chi non distingue quei due colori — o chi guarda uno screenshot in
+bianco e nero, o un video ricompresso — non perderebbe un dettaglio: perderebbe **l'informazione**.
+
+Per questo una copertura distrutta non diventa «la stessa copertura, rossa». **Cambia forma**: quello che
+era in piedi non c'è più, e al suo posto restano macerie basse. Lo vedi anche senza guardare i colori, ed è
+il punto.
+
+### Quello che vedi non è quello che decide
+
+Vale la pena dirlo perché è controintuitivo: **la forma di un oggetto non stabilisce le regole.**
+
+Se una copertura ti protegge, non è perché la scatola grigia è fisicamente fra te e chi spara. È perché la
+mappa dichiara che su quel bordo c'è una copertura, e il gioco legge quella dichiarazione. La scatola è il
+modo di **mostrartelo**.
+
+Sembra un cavillo, e invece è la ragione per cui il gioco resta uguale a sé stesso: il giorno in cui la
+scatola grigia diventerà un muro di cemento con le crepe, la protezione sarà **identica**. Se le regole
+dipendessero dalla forma dell'oggetto, cambiare l'aspetto cambierebbe il bilanciamento — e nessuno saprebbe
+dire quando è successo.
+
+> ⚠️ **Una cosa che oggi non si distingue ancora, e lo diciamo invece di nasconderlo**: una porta *chiusa* e
+> una *bloccata* impediscono entrambe il passaggio, e hanno la stessa forma. La differenza è che la seconda
+> non si apre. Come mostrarla senza affidarsi al solo colore è una domanda ancora aperta.
 
 ## Lo stato di questa pagina
 

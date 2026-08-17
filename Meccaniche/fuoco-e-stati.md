@@ -72,7 +72,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 > **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-ENV-FIRE` · Release: `v0.1` · Roadmap: `E8.1, E8.4`  
-> Stato: **INTEGRATED** · Gate: `6/9`  
+> Stato: **INTEGRATED** · Gate: `7/9`  
 > Scenario: `Visual.Environment.FireOnEnter`  
 > Verificato il `2026-08-08` su `2094b86`
 

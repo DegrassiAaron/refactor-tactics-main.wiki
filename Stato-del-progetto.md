@@ -30,14 +30,14 @@ percentuale: un gate `na` esce dal denominatore invece di gonfiare la frazione.
 
 ## Le feature, in due tagli
 
-**116 feature** · v0.1 **80** · v0.2 **19** · v0.3 **5** · v0.4 **4** · v0.5 **1** · v0.6 **1** · v0.7 **1** · v0.8 **1** · future **4**.
+**118 feature** · v0.1 **82** · v0.2 **19** · v0.3 **5** · v0.4 **4** · v0.5 **1** · v0.6 **1** · v0.7 **1** · v0.8 **1** · future **4**.
 
 | Stato | Quante |
 |---|--:|
 | `IDEA` | 7 |
 | `DESIGNED` | 19 |
-| `SPECIFIED` | 14 |
-| `IMPLEMENTING` | 24 |
+| `SPECIFIED` | 13 |
+| `IMPLEMENTING` | 27 |
 | `TESTABLE` | 9 |
 | `INTEGRATED` | 22 |
 | `RELEASE_READY` | 16 |
@@ -68,13 +68,14 @@ e' il **tipo di lavoro**, non l'evidenza — `U7` e' `ASSET` e verifica anche du
 | **U9** Leggibilita' e riferimento visivo | `PIE` | 🟡 | il video (o gli screenshot) di riferimento — DoD di milestone di M8 |
 | **U15** HUD, intenti, log e comandi debug | `PIE` | 🟡 | verdetto su leggibilita' e osservabilita' |
 
-### READY — Si puo' fare (3)
+### READY — Si puo' fare (4)
 
 | Seduta | Lane | Stato | Produce |
 |---|:--:|:--:|---|
 | **U18** Verifiche senza prerequisiti | `PIE` | 🟡 | verdetto su quindici voci che non attendono nulla |
 | **U20** Confine fra Guard e Brace | `PIE` | ⏳ | verdetto di leggibilita' — un dato per `BAL-1`, non un difetto da correggere |
 | **U21** Luci del graybox e inquadratura della mappa | `PIE` | ⏳ | verdetto su leggibilita' della scena e inquadratura, piu' il livello illuminato committato |
+| **U24** I `WBP_RT_*` del frontend — banner, modale d'errore, loading e root | `PIE` | 🟡 | i primi cinque widget del frontend, sotto `/Game/RT/UI/Framework/` |
 
 ### WAITING — Aspetta qualcosa (6)
 
@@ -89,18 +90,18 @@ e' il **tipo di lavoro**, non l'evidenza — `U7` e' `ASSET` e verifica anche du
 
 ## Cosa blocca cosa
 
-La fetta «THIN_SLICE» dell'execution graph: **26 nodi**, **16 dipendenze dure**, **9 relazioni molli** (ordine consigliato o navigazione, che non bloccano).
+La fetta «THIN_SLICE» dell'execution graph: **27 nodi**, **15 dipendenze dure**, **10 relazioni molli** (ordine consigliato o navigazione, che non bloccano).
 
 | Readiness | Quanti | Significa |
 |---|--:|---|
-| `READY` | 14 | nessun prerequisito duro lo trattiene |
-| `BLOCKED` | 5 | un prerequisito duro non e' risolto |
-| `DONE` | 2 | fatto |
-| `UNKNOWN` | 5 | stato non misurabile senza rete |
+| `READY` | 15 | nessun prerequisito duro lo trattiene |
+| `BLOCKED` | 3 | un prerequisito duro non e' risolto |
+| `DONE` | 3 | fatto |
+| `UNKNOWN` | 6 | stato non misurabile senza rete |
 
-> ⚠️ Di **14** nodi su 26 non si conosce lo **stato**: il
+> ⚠️ Di **15** nodi su 27 non si conosce lo **stato**: il
 > generatore non parla con GitHub, e il checkpoint di quei nodi non dichiara il glifo
-> nell'owner. Non e' la stessa cosa della riga `UNKNOWN` qui sopra, che ne conta **5**: quella e' la *readiness* — i nodi che non si sa se
+> nell'owner. Non e' la stessa cosa della riga `UNKNOWN` qui sopra, che ne conta **6**: quella e' la *readiness* — i nodi che non si sa se
 > siano liberi perche' **dipendono** da uno di stato ignoto. Chi non ha prerequisiti
 > resta `READY` anche senza stato proprio, perche' nulla lo trattiene comunque.
 
@@ -116,7 +117,7 @@ flowchart LR
   issue_319["#319<br/>READY"]
   i_issue_319((.)) -.- issue_319
   issue_319 -.- o_issue_319((.))
-  issue_512["🟡 #512<br/>BLOCKED"]
+  issue_512["🟡 #512<br/>UNKNOWN"]
   issue_66["✅ #66<br/>DONE"]
   i_issue_66((.)) -.- issue_66
   issue_75["#75<br/>READY"]
@@ -144,11 +145,15 @@ flowchart LR
   issue_593 -.- o_issue_593((.))
   issue_954["⏳ #954<br/>READY"]
   i_issue_954((.)) -.- issue_954
-  issue_955["⏳ #955<br/>READY"]
+  issue_955["✅ #955<br/>DONE"]
   i_issue_955((.)) -.- issue_955
   issue_956["⏳ #956<br/>READY"]
   i_issue_956((.)) -.- issue_956
-  issue_957["⏳ #957<br/>BLOCKED"]
+  issue_957["⏳ #957<br/>READY"]
+  i_issue_957((.)) -.- issue_957
+  issue_542["#542<br/>READY"]
+  i_issue_542((.)) -.- issue_542
+  issue_542 -.- o_issue_542((.))
   issue_958["⏳ #958<br/>BLOCKED"]
   issue_958 -.- o_issue_958((.))
   issue_959["⏳ #959<br/>BLOCKED"]
@@ -172,7 +177,6 @@ flowchart LR
   issue_170 ==> issue_171
   issue_287 ==> issue_288
   issue_287 ==> issue_289
-  issue_512 ==> issue_957
   issue_954 ==> issue_959
   issue_956 ==> issue_959
   issue_955 ==> issue_958
@@ -180,6 +184,7 @@ flowchart LR
   issue_166 -. follows .-> issue_314
   issue_314 -. follows .-> issue_319
   issue_625 -. follows .-> issue_170
+  issue_542 -. follows .-> issue_957
   issue_954 -. follows .-> issue_955
   issue_954 -. follows .-> issue_956
   issue_593 -. related .-> session_U7
@@ -195,11 +200,11 @@ flowchart LR
   classDef done fill:#1e2b24,stroke:#4ec98a,color:#99a1b3;
   classDef unknown fill:#22262f,stroke:#4a5162,color:#99a1b3;
   classDef stub fill:#0f1115,stroke:#5a6273;
-  class issue_164,issue_66 done;
-  class issue_165,issue_319,issue_75,issue_625,issue_649,issue_687,issue_287,issue_593,issue_954,issue_955,issue_956,session_U7,session_U8,session_U9 ready;
-  class issue_166,issue_314,issue_171,issue_288,issue_289 unknown;
-  class issue_512,issue_170,issue_957,issue_958,issue_959 blocked;
-  class i_issue_164,o_issue_166,o_issue_314,i_issue_319,o_issue_319,i_issue_66,i_issue_75,o_issue_171,i_issue_625,o_issue_625,i_issue_649,o_issue_649,i_issue_687,o_issue_687,i_issue_287,o_issue_288,o_issue_289,i_issue_593,o_issue_593,i_issue_954,i_issue_955,i_issue_956,o_issue_958,o_issue_959,i_session_U7,o_session_U7,i_session_U8,o_session_U8,i_session_U9,o_session_U9 stub;
+  class issue_164,issue_66,issue_955 done;
+  class issue_165,issue_319,issue_75,issue_625,issue_649,issue_687,issue_287,issue_593,issue_954,issue_956,issue_957,issue_542,session_U7,session_U8,session_U9 ready;
+  class issue_166,issue_314,issue_512,issue_171,issue_288,issue_289 unknown;
+  class issue_170,issue_958,issue_959 blocked;
+  class i_issue_164,o_issue_166,o_issue_314,i_issue_319,o_issue_319,i_issue_66,i_issue_75,o_issue_171,i_issue_625,o_issue_625,i_issue_649,o_issue_649,i_issue_687,o_issue_687,i_issue_287,o_issue_288,o_issue_289,i_issue_593,o_issue_593,i_issue_954,i_issue_955,i_issue_956,i_issue_957,i_issue_542,o_issue_542,o_issue_958,o_issue_959,i_session_U7,o_session_U7,i_session_U8,o_session_U8,i_session_U9,o_session_U9 stub;
 ```
 
 **Come si legge.** Freccia piena `==>` una dipendenza dura: finche' l'origine non e' fatta,
@@ -222,7 +227,7 @@ a scorrere la figura, non a decodificarla.
 | **#166** | `CODE` | actions_reactions | `UNKNOWN` | #165 | — |
 | **#314** | `CODE` | actions_reactions | `UNKNOWN` | #165 | — |
 | **#319** | `CODE` | core_simulation | `READY` | — | — |
-| **#512** | `CODE` | core_simulation | `BLOCKED` | `DecisionBoundary`, #165 | #170, #957 |
+| **#512** | `CODE` | core_simulation | `UNKNOWN` | `DecisionBoundary`, #165 | #170 |
 | **#66** | `CODE` | map_environment | `DONE` | — | #170 |
 | **#75** | `CODE` | objectives_match | `READY` | — | #170 |
 | **#170** | `CODE` | tooling_data_qa | `BLOCKED` | #512, #66, #75 | #171 |
@@ -235,9 +240,10 @@ a scorrere la figura, non a decodificarla.
 | **#289** | `CODE` | characters_content | `UNKNOWN` | #287 | — |
 | **#593** | `CODE` | characters_content | `READY` | — | — |
 | **#954** | `CODE` | objectives_match | `READY` | — | #959 |
-| **#955** | `CODE` | core_simulation | `READY` | — | #958 |
+| **#955** | `CODE` | core_simulation | `DONE` | — | #958 |
 | **#956** | `CODE` | ui_presentation | `READY` | — | #959 |
-| **#957** | `CODE` | tooling_data_qa | `BLOCKED` | #512 | #958 |
+| **#957** | `CODE` | tooling_data_qa | `READY` | — | #958 |
+| **#542** | `CODE` | tooling_data_qa | `READY` | — | — |
 | **#958** | `CODE` | core_simulation | `BLOCKED` | #955, #957 | — |
 | **#959** | `CODE` | tooling_data_qa | `BLOCKED` | #954, #956 | — |
 | **U7** | `ASSET` | characters_content | `READY` | — | — |
@@ -256,7 +262,7 @@ portera'**, che e' l'unica cosa che nessun'altra fonte sapeva.
 
 | Capability | Disponibile | La fornisce | Scenari in attesa |
 |---|:--:|---|--:|
-| `DecisionBoundary` | no | #165 | 7 |
+| `DecisionBoundary` | sì | #165 | 6 |
 
 ## Diagnostica
 

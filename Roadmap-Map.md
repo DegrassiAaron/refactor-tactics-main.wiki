@@ -49,7 +49,7 @@ flowchart TB
     E47["E47<br/>Mini v0.1 Autobattle: la par"]
     E11["🟡 E11<br/>HUD, log e debug"]
     E20["🟡 E20<br/>HUD Icon Language"]
-    E46["E46<br/>Frontend shell e ciclo di pa"]
+    E46["🟡 E46<br/>Frontend shell e ciclo di pa"]
     E1["✅ E1<br/>Canone, cataloghi e modello "]
     E15["🟡 E15<br/>Showcase «Il Relè» e golden "]
   end

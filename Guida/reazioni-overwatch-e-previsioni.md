@@ -259,7 +259,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 > Stato: **TESTABLE** · Gate: `5/10`  
 > Scenario: `Spec.Overwatch.HoldThenFire`  
 > Le reazioni **preparate** esistono e funzionano in partita; l'**Overwatch interattivo** apre la finestra e la registra nel TurnLog dal 2026-08-14, ma nessun giocatore puo' ancora rispondere: la UI e' CP 14.6.  
-> Verificato il `2026-08-15` su `53ec531f`
+> Verificato il `2026-08-16` su `0ecde11b`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-REACTION-OVERWATCH -->
 
