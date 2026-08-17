@@ -36,7 +36,11 @@ La regola che li tiene insieme: **niente si distingue dal solo colore.** Se due 
 
 > ⚠️ **È una scala d'arte, non di design.** Serve a dimensionare mesh e proporzioni — *quanto è grande questo modello*. **Non** si usa per dimensionare mappe: quelle si misurano contando i **Move** necessari ad attraversarle, non i metri.
 
-> 🔴 **E non è la scala a cui gira il gioco oggi.** Nessuna mappa del progetto imposta quel valore: girano tutte al default, che è un lato di **1,00 m** — cella larga `~1,73 m` invece di `~2,60 m`. Le due scale divergono di **1,5×**, e quale delle due debba governare è una domanda aperta. Chi modella oggi sta autorando per una cella che nessuna mappa ha.
+> ✅ **Ed è la scala che governa anche il mondo — deciso il 2026-08-17.** Per otto giorni non lo era: nessuna mappa impostava quel valore, giravano tutte al default di **1,00 m**, e le due scale divergevano di **1,5×**. La decisione (`D-163`) sceglie la scala d'arte, e le mappe si adeguano.
+>
+> ⏱️ **Il cambio non è ancora atterrato.** Finché la issue di migrazione è aperta il gioco gira ancora a `1,00 m`, quindi un asset modellato adesso è **corretto per il canone e 1,5× grande per la mappa di oggi**. Modella comunque a `2,60 m`: rifarlo alla scala vecchia significherebbe rifarlo due volte.
+>
+> Il costo è più piccolo di quanto sembri — **due righe di default e zero asset**, perché nessuna mappa serializza quel valore e cambiarlo le migra tutte insieme. La parte cara è un'altra: ciò che è posato a mano in coordinate mondo dentro i livelli **non scala**, e si vede solo aprendoli.
 
 ## Quello che l'immagine dice e il progetto no
 
