@@ -33,8 +33,13 @@ La regola che li tiene insieme: **niente si distingue dal solo colore.** Se due 
 | Larghezza della cella (lato a lato) | ~2,60 m |
 | Da vertice a vertice | 3,00 m |
 | Raggio interno | ~1,30 m |
+| **Quota fra un piano e il successivo** | **2,50 m** |
 
 > ⚠️ **È una scala d'arte, non di design.** Serve a dimensionare mesh e proporzioni — *quanto è grande questo modello*. **Non** si usa per dimensionare mappe: quelle si misurano contando i **Move** necessari ad attraversarle, non i metri.
+
+> 🔵 **La quota di piano non si deriva dal lato della cella**, ed è una scelta. Quando il lato è passato da 1,00 a 1,50 m, la quota è rimasta a 2,50: chi modella in verticale ha **due riferimenti indipendenti**, la pianta e l'alzato.
+>
+> L'effetto è che la cella smette di sembrare un pozzo — era più alta che larga (rapporto `1,44`), ora è quasi quadrata in sezione (`0,96`) — e **tutto ciò che ci sta dentro si rimpicciolisce senza che nessuna misura cambi**: una copertura alta resta il 22% dell'altezza di piano ma passa dal 32% al 21% della larghezza, e l'unità dal 69% al 46%. È metà di quello che il kit chiedeva, ottenuto non facendo nulla.
 
 > ✅ **Ed è la scala che governa anche il mondo — deciso il 2026-08-17.** Per otto giorni non lo era: nessuna mappa impostava quel valore, giravano tutte al default di **1,00 m**, e le due scale divergevano di **1,5×**. La decisione (`D-163`) sceglie la scala d'arte, e le mappe si adeguano.
 >
