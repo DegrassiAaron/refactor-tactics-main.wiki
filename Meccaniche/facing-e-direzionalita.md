@@ -4,6 +4,15 @@
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
+## In breve
+
+Il facing è la direzione verso cui la tua unità guarda: **una delle sei** di un esagono. Non è un
+dettaglio estetico — un colpo che arriva fuori dall'arco frontale annulla copertura e `Guard`, e lo
+stesso arco decide cosa vedi e dove puoi reagire.
+
+Non lo scegli con un comando a parte: **deriva** da come ti muovi e da cosa bersagli, entro un tetto
+di rotazione che dipende da chi sei.
+
 ## Che cos'è il facing
 
 Il facing è la direzione logica verso cui una unità guarda su una griglia esagonale: una delle **sei direzioni** possibili.
@@ -182,54 +191,25 @@ L'orientamento che un avversario ha **assunto** è visibile perché è una posa;
 Se un nemico esce dalla tua linea di vista, l'ultimo orientamento che gli hai visto resta come **ricordo**: non
 si aggiorna di nascosto mentre non lo vedi.
 
-## Cosa non è ancora deciso
+## Esempio
 
-Alcune domande sono aperte e questa pagina non deve inventarne la risposta:
+Lo scenario `Spec.Facing.RearHitOnCoverIsTraced` prende il caso limite e cambia una cosa sola.
 
-- se una **reazione** possa girare chi reagisce;
-- se `Interact` richieda di essere già rivolti verso l'oggetto oppure ti ci giri;
-- se **stati alterati** o **terreni** (ghiaccio, condotti) possano limitare la rotazione;
-- se `Brace` debba proteggere **solo di fronte** invece che da ogni lato (oggi protegge da ogni lato);
-- se girarsi **costi** punti movimento, o resti soltanto un tetto di quanto puoi ruotare (oggi è un tetto, e
-  ruotare fin lì è gratis);
-- da dove «arriva» un colpo che **non parte da una casella**: una traiettoria, il centro di un'esplosione;
-- se **girare a forza** un avversario debba diventare un effetto a catalogo, come spingerlo o tirarlo.
+Stessa unità, stessa copertura, stesso attacco: cambia **da quale dei sei lati** arriva. Dal `FRONT`
+la copertura fa il suo lavoro. Dal `REAR` non ne fa nessuno — e non perché il colpo sia «più forte»,
+ma perché quella copertura non era mai stata rivolta da quella parte.
 
-> **Deciso il 2026-08-10**: «personaggi diversi si girano di più o di meno l'uno dall'altro» era una domanda
-> aperta, e la risposta è **sì**. La rotazione dipende ora da **chi sei**, non solo da come ti sei mosso —
-> vedi la tabella degli step qui sopra.
+È la ragione per cui spostarsi di una cella per prendere qualcuno di spalle vale spesso più che
+cercare un bersaglio meno protetto.
 
-> **Deciso il 2026-08-13**: «il facing è fatto di sei lati, o di una banda frontale unica?» era aperta, e la
-> risposta è **sei lati**, con gli archi scelti dalla singola abilità. La geometria di difesa, vista e
-> Overwatch **non cambia** — vedi la sezione *Arco frontale*.
+## Cosa deve ricordare il giocatore
 
-## Che cosa il gioco esegue già, e che cosa no
-
-**Il facing è attivo nella build**: deriva dal movimento, un'azione con bersaglio ti orienta prima di
-risolvere, e un colpo che arriva fuori dall'arco frontale annulla davvero copertura e `Guard`. Nove scenari
-eseguibili lo verificano, e il facing finisce in snapshot, TurnLog e hash del replay.
-
-Quello che **manca** non è la regola, è il modo di usarla e di vederla:
-
-- non c'è ancora un **input** per scegliere la rotazione dichiarata restando fermi: la regola esiste, ma
-  nessun comando la produce;
-- la HUD non **mostra** l'arco frontale, quindi devi dedurre da dove sei protetto invece di vederlo.
-
-> ⚠️ Questa sezione diceva fino al 2026-08-13 che la meccanica non era implementata e che la Wiki non doveva
-> far credere il contrario. Era vera quando è stata scritta e ha smesso di esserlo con la chiusura di **E16**
-> il 2026-08-09, senza che nessuno la aggiornasse.
-
-## Copertura degli scenari — fotografia del 2026-08-13
-
-![Mappa di copertura degli scenari del facing](../images/wiki/technical/23_facing-scenario-coverage-snapshot.png)
-
-> 🔴 **Questa immagine è una fotografia datata, non un cruscotto.** È stata disegnata il 2026-08-13 e
-> conteneva **già allora** due righe superate: dà per «da fare» uno scenario sul percorso curvo che **esiste**
-> da quel giorno, e segna come «in lavorazione» un checkpoint dell'Overwatch che era **già chiuso**. I colori
-> della sua legenda sono suoi e non corrispondono agli stati usati dal registro delle feature.
->
-> Lo stato vivo è la tabella qui sotto e la pagina [Stato delle feature](../Stato-delle-feature.md), che sono
-> **generate** dal repository. Se le due cose divergono, ha ragione la tabella.
+- **Non esiste un fianco generico.** I cinque lati non frontali restano distinti, e ogni abilità
+  raggruppa quelli che le servono: non c'è un bonus universale «colpo alle spalle».
+- **La rotazione ha un tetto, e il tetto è tuo.** Quanto puoi girarti dipende dal personaggio e da
+  come ti sei mosso: due unità nella stessa cella non hanno le stesse opzioni.
+- **L'arco frontale oggi lo devi dedurre.** La HUD non lo disegna ancora: finché non arriva, ricordati
+  da che parte hai lasciato guardare le tue unità.
 
 ## Stato di sviluppo
 
@@ -253,3 +233,13 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 - `docs/decisions/adr-0008-rotazione-e-policy-di-facing.md` — la rotazione come **capacità del personaggio**, il facing durante i micro-step, le policy dichiarative
 - `docs/decisions/RT_PDR_00_Decision_Log.md` — **D-020**, il facing cambia più volte dentro il round · **D-060**, il modello attuale · **D-126**, i sei lati come primitiva semantica
 - `docs/OPEN_DECISIONS.md` — le **nove** domande ancora aperte (`FAC-3`, `FAC-5`…`FAC-9`, `FAC-12`…`FAC-14`)
+
+---
+
+## Per sviluppatori
+
+Le nove domande aperte, quali parti di ADR-0005 sono superate, perché il cono a 120° e i tre lati
+frontali non sono intercambiabili, e la fotografia datata della copertura scenari: la scheda tecnica è
+[[Facing e direzionalità (scheda dati)|facing-e-direzionalita-scheda-dati]], ed è un documento
+**separato per scelta**. Questa pagina risponde a «cosa decido in partita»; quella risponde a «qual è
+il modello, e chi ne è owner».
