@@ -48,6 +48,7 @@
 ---
 
 ## 🛠️ Developer Zone
+* [[Tactical Designer|tactical-designer]]
 * [[TurnLog e determinismo|turnlog-e-determinismo]]
 * [[Struttura del round (dettaglio)|struttura-del-round]]
 * [[Profilo tattico|Profilo-tattico]]

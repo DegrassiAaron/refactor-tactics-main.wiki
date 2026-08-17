@@ -1,0 +1,174 @@
+# Tactical Designer — costruire una situazione tattica e rieseguirla
+
+> **Tipo:** pagina della Developer Zone, orientata a chi **usa** gli strumenti. Non è normativa.
+
+<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-MAP-EDITOR -->
+
+> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> Feature: `RT-FEAT-TOOL-MAP-EDITOR` · Release: `v0.1` · Roadmap: `M9`  
+> Stato: **INTEGRATED** · Gate: `5/6`  
+> Scenario: `—`  
+> Verificato il `2026-08-12` su `4fce92ca`
+
+<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-MAP-EDITOR -->
+
+Questa pagina risponde a una domanda pratica: *come faccio a costruire una situazione tattica, farla girare e
+capire perché è finita così?*
+
+⚠️ **Descrive quello che esiste oggi, non quello che è previsto.** Dove uno strumento manca, questa pagina lo
+dice invece di lasciarlo intuire — una wiki che promette un comportamento che il codice non ha è il difetto
+peggiore che possa avere. La scala di maturità e il lavoro aperto vivono nell'epic
+[#1105](https://github.com/DegrassiAaron/refactor-tactics-main/issues/1105); il modello e i suoi confini
+stanno in `docs/technical/spec-tactical-designer.md`.
+
+---
+
+## La regola che spiega tutte le altre
+
+Uno strumento d'authoring **non decide mai** un esito di gioco. Legge gli stessi dati e chiama le stesse
+funzioni che il gioco usa in partita:
+
+```text
+dati canonici + regole del gioco
+        │
+        ├── resolver              ← l'unica autorità sull'esito
+        ├── scenario harness      ← esegue il percorso reale
+        ├── TurnLog / replay      ← spiega cosa è successo
+        │
+        └── query pure → visualizzazione d'editor
+```
+
+Se l'editor e il gioco potessero dare risposte diverse sulla stessa domanda, lo strumento smetterebbe di
+essere una lente sul gioco e diventerebbe un secondo gioco che nessuno testa. È il motivo per cui i calcoli
+non vivono dentro il modulo dell'editor: quel modulo non ha test, e ciò che nasce lì nasce non verificabile.
+
+---
+
+## 1. Disegnare una mappa — *esiste*
+
+La mappa si costruisce dentro Unreal con la **modalità Hex Map**, che ha cinque strumenti.
+
+| Strumento | Cosa fa |
+|---|---|
+| **Select** | clicca una cella e ne legge i dati |
+| **Paint** | dipinge superficie, costo, blocchi e quota — a click o a pennellata trascinata |
+| **Fill** | riempie l'intera regione contigua della stessa superficie, con un solo annulla |
+| **Arch** | crea e rimuove le transizioni fra piani (ponti, scale, ascensori) |
+| **Geometry** | disegna muri e muretti come segmenti agganciati agli assi della griglia |
+
+Il pennello di **Paint** ha un raggio (`BrushRadius`): a `0` dipinge una cella sola, a `N` un esagono pieno.
+Una pennellata trascinata è **un solo annulla**, non uno per cella.
+
+### Vedere quello che si sta facendo
+
+- **Overlay delle superfici** (`bShowOverlay`, disponibile in Select e Paint): colora ogni cella secondo la
+  sua superficie e segna in rosso quelle che bloccano il movimento.
+- **Vista a livelli**: `AllLayers` mostra tutti i piani impilati, `ActiveOnly` isola quello su cui si lavora,
+  **`Focus`** disegna il piano attivo e gli altri a contorno attenuato entro `GhostLayerRange`. In `Focus` il
+  click non può agganciare un piano che non è quello attivo.
+
+### Muri: cosa succede quando li disegni
+
+Il segmento che disegni **non è** ciò che il gioco legge. Viene *cotto* in dati di cella — una copertura sul
+bordo, oppure una cella che blocca il movimento — e dopo la cottura la geometria è solo arte: il gioco non sa
+che sia mai esistita.
+
+La cottura ricorda cosa ha prodotto lei: **rimuove e riscrive solo le coperture generate**, e non tocca mai
+quelle dipinte a mano. Un rebake non cancella il tuo lavoro manuale.
+
+> ⏳ **Non esiste ancora**: una griglia di lavoro che mostri **dove non ci sono celle** — oggi si vede solo
+> ciò che già esiste, e sul bordo della mappa si disegna al buio ([#622](https://github.com/DegrassiAaron/refactor-tactics-main/issues/622)).
+
+---
+
+## 2. Costruire una situazione — *parziale*
+
+Uno **scenario** è un file JSON in `Scenarios/`: chi c'è in campo, cosa fa turno per turno, e cosa deve
+risultare vero alla fine. Il runner lo esegue attraverso il percorso di gioco reale — piani sulle unità,
+risoluzione, TurnLog — mai con scorciatoie.
+
+Uno scenario può dichiarare:
+
+- **le unità**: eroe, squadra, cella di partenza, direzione, vita, scudo, portata visiva, equipaggiamento;
+- **le celle che cambia** rispetto all'arena generata: blocchi, costo, ostruzione della vista;
+- **i turni**, con gli ordini di ciascuna unità: dove si muove, quale abilità usa, su quale bersaglio;
+- **le risposte alle finestre di reazione**, scritte in anticipo: `FIRE` su un bersaglio, oppure `HOLD`;
+- **le aspettative**: dove finisce un'unità, quanta vita le resta, quante volte un evento compare nel
+  TurnLog, in che ordine due eventi si presentano, quanto vale il numero che un evento porta con sé;
+- **le varianti**: lo stesso allestimento con le unità che partono da celle diverse;
+- **le capability che un turno richiede**: se il gioco non le ha ancora, lo scenario esce `Blocked` invece
+  che rosso — così una partita dimostrativa può essere versionata prima che tutti i suoi sistemi esistano.
+
+> ⏳ **Non esiste ancora**: un'interfaccia per comporre tutto questo. Oggi gli scenari si scrivono a mano nel
+> JSON, e sono 79.
+
+---
+
+## 3. Farla girare e leggerla — *esiste*
+
+Dalla console del gioco:
+
+| Comando | Cosa fa |
+|---|---|
+| `rt.Test.List` | elenca gli scenari disponibili |
+| `rt.Test.Scenario` | esegue uno scenario per nome |
+| `rt.Test.Run` | esegue una selezione |
+| `rt.Test.DumpResult` | scrive il risultato in un file autosufficiente |
+| `rt.Test.RegenerateGolden` | riscrive il riferimento di confronto |
+| `rt.Arena.Check` | dice se l'arena caricata ha davvero delle celle |
+| `rt.Map.Source` | sceglie da dove viene la mappa |
+| `rt.Debug.DrawCells` | disegna le celle in partita |
+| `rt.Debug.Pacing` | misura il ritmo del turno |
+| `rt.Match.Autobattle` | fa giocare entrambe le squadre al bot |
+| `rt.Match.PlanningSeconds` | accorcia o allunga la fase di pianificazione |
+
+Ogni esecuzione produce un **TurnLog** — intenti accettati, eventi risolti, stato finale — che è la fonte da
+cui si ricostruisce il turno. Come si legge sta in [[TurnLog e determinismo|turnlog-e-determinismo]].
+
+Una partita allestita **registra da sola il proprio archivio**, e c'è un lettore che la riproduce senza
+ricalcolare nulla.
+
+> ⚠️ Un esito può essere `Pass`, `Fail`, `Error` o `Blocked`, e la distinzione conta: `Fail` è un difetto del
+> **gioco**, `Error` è un difetto dello **scenario**. Confonderli fa cercare il bug nel posto sbagliato.
+
+---
+
+## 4. Capire *perché* — ⏳ in gran parte da costruire
+
+Quello che il gioco già sa dire, e che l'editor non mostra ancora:
+
+- dove arriva un'unità con un certo budget di movimento, e **perché** una certa cella no
+  ([#711](https://github.com/DegrassiAaron/refactor-tactics-main/issues/711));
+- chi può aprire quale porta, e in quale stato è
+  ([#695](https://github.com/DegrassiAaron/refactor-tactics-main/issues/695));
+- quali celle sono bersagliabili, dove si applica una copertura, dove finisce uno spostamento.
+
+Oggi per rispondere a queste domande si esegue una partita o uno scenario e si legge il TurnLog.
+
+---
+
+## 5. Provare un bilanciamento diverso — ⏳ non esiste
+
+Non c'è modo di configurare una **variante** di un'abilità senza toccare il dato di produzione, né di
+confrontare due configurazioni su una serie di scenari.
+
+E quando arriverà, arriverà con un vincolo dichiarato: un risultato bot-contro-bot **non è evidenza di
+bilanciamento** finché non si sa che il bot sa usare la capability misurata. Un bot che non usa una reazione
+produce un numero in cui quella reazione sembra debole — il numero è vero, la conclusione è falsa, e niente
+nel numero lo segnala.
+
+Per la stessa ragione non esisterà un punteggio unico che decide: un valore senza la scomposizione di ciò
+che lo compone non è una misura, è un'opinione con i decimali.
+
+---
+
+## Dove guardare
+
+| Domanda | Dove |
+|---|---|
+| Che cos'è il TurnLog | [[TurnLog e determinismo|turnlog-e-determinismo]] |
+| Com'è fatta la griglia, e perché i settori sono dodici | [[Griglia e geometria|griglia-e-geometria]] |
+| Com'è strutturato un round | [[Struttura del round (dettaglio)|struttura-del-round]] |
+| A che punto è ciascuna feature | [[Stato delle feature|Stato-delle-feature]] |
+| Il modello e i confini fra editor e runtime | `docs/technical/spec-tactical-designer.md` |
+| Che lavoro è aperto | [#1105](https://github.com/DegrassiAaron/refactor-tactics-main/issues/1105) |
