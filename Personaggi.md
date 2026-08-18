@@ -6,8 +6,6 @@ Il roster della v0.1 ha quattro personaggi, e sono **quattro modi diversi di gio
 partita** — non quattro livelli di forza. Ognuno fa una cosa meglio degli altri e paga altrove: un
 personaggio bravo in tutto sarebbe un difetto di design, non un obiettivo.
 
-![Roster v0.1: Gadget, Phase, Riktor e Wraith con ruolo e stile di gioco](images/wiki/core/09_roster-v0.1.png)
-
 Il modo più rapido per scegliere è leggere cosa ciascuno **vuole** fare e cosa **teme**.
 
 | Personaggio | Vuole | Teme |

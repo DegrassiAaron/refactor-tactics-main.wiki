@@ -56,15 +56,9 @@ La regola deve vivere nel sistema proprietario: terreno, status, movement, cover
 
 ## Esempi del roster
 
-![Quattro esempi di combinazione ambientale fra i personaggi del roster v0.1](images/wiki/core/06_combo-ambientali-v0.1.png)
-
-> **Come leggere la figura.** Le frecce non sono abilità di coppia: ogni riga è una **interazione sistemica**
-> (Wet, spinta, terreno pericoloso, copertura) che due kit indipendenti riescono a sfruttare. La stessa riga
-> funzionerebbe con qualunque altra sorgente valida dello stesso stato.
->
-> Un nome è storico: la scarica elettrica di Gadget si chiama `Hero.Gadget.LinearDischarge` — *Scarica lineare* — non
-> «Arc Lance». Gli altri corrispondono al catalogo: `Hero.Phase.PressureJet`, `Hero.Phase.CircularTide`, `Hero.Riktor.Ram`,
-> `Hero.Gadget.ConductiveNode`, `Hero.Riktor.KineticPanel`, `Hero.Wraith.InterceptShot`.
+Ogni esempio qui sotto è una **interazione sistemica** — Wet, spinta, terreno pericoloso, copertura — che
+due kit indipendenti riescono a sfruttare. Non sono abilità di coppia, e la stessa interazione funziona con
+qualunque altra sorgente valida dello stesso stato.
 
 ### Gadget + Phase — Wet → Electric
 
