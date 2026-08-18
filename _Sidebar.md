@@ -40,6 +40,7 @@
 * [[Indice personaggi|Personaggi]]
 * [[Sinergie e combinazioni|sinergie-e-combinazioni]]
 * [[Fazioni|Fazioni]]
+* [[Lore|Lore]]
 
 ## 📖 Riferimento
 * [[Glossario|glossario]]

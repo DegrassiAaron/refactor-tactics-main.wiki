@@ -6,6 +6,9 @@
 
 Le fazioni definiscono **identità narrativa, filosofia, dottrina tattica, linguaggio visivo e legami fra personaggi**. Non sono classi e non concedono bonus automatici.
 
+> Il mondo in cui si muovono — l'Harmonic Coupling, The Refactor, che cosa sono gli eventi ARC — sta
+> in [[Lore|Lore]]. È worldbuilding **non ancora ratificato**, e la pagina lo dichiara.
+
 Il roster iniziale di otto personaggi è distribuito su quattro fazioni:
 
 ### [[Conflux|conflux]]
