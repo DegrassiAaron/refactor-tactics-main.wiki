@@ -56,6 +56,7 @@
 * [[Tactical Designer|tactical-designer]]
 * [[Graybox Toolkit|graybox-toolkit]]
 * [[Camera e illuminazione|camera-e-illuminazione]]
+* [[HUD e interfaccia|hud-e-interfaccia]]
 * [[TurnLog e determinismo|turnlog-e-determinismo]]
 * [[Harmonic e ARC|harmonic-e-arc]]
 * [[Struttura del round (dettaglio)|struttura-del-round]]

@@ -28,14 +28,29 @@ niente altro:
 Funzionano a **16 pixel**, su chiaro e su scuro, senza un solo colore. E `Dash` resta distinto da
 `Move` per disegno — frecce contro percorso con nodi — non per tinta.
 
-## Le quattro famiglie
+## Le famiglie che vedrai
 
-| Famiglia | Quante | Che cosa dice |
-|---|---:|---|
-| **Phase** | 4 | in quale fase del turno si risolve qualcosa |
-| **Action** | 9 | che tipo di azione stai guardando |
-| **Status** | 11 | in che stato è un'unità o una cella |
-| **Certainty** | 3 | quanto ti puoi fidare di ciò che l'anteprima mostra |
+| Famiglia | Che cosa dice |
+|---|---|
+| **Phase** | in quale fase del turno si risolve qualcosa — sono **4**, e resteranno quattro |
+| **Action** | che tipo di azione stai guardando |
+| **Status** | in che stato è un'unità o una cella |
+| **Certainty** | quanto ti puoi fidare di ciò che l'anteprima mostra — sono **3** |
+| **Identity** | chi è: gli eroi del roster, più alleato e nemico |
+
+> 🔵 **Aggiornato il 2026-08-20, e questa tabella portava due numeri sbagliati.** Elencava quattro
+> famiglie invece di cinque — `Identity` mancava — e dava `Action: 9`, che era una fotografia vecchia:
+> una misura del 2026-08-19 ne contava **37**. Il numero non è stato sostituito con un altro numero di
+> proposito: **si conta, non si scrive**. La fonte è `URTIconLibrary::RequiredIconIds()`, e un
+> conteggio copiato in una pagina invecchia senza che nessuno se ne accorga.
+
+**Il runtime dichiara dodici categorie**, non cinque: alle cinque qui sopra si aggiungono ambiente,
+interazione con la mappa, informazione, reazione, coordinazione, avvisi e obiettivi. Sono
+**dichiarate e volutamente vuote** nella v0.1, e non vanno riempite perché esistono immagini
+disponibili.
+
+> ⚠️ **Una categoria vuota è legale. Una chiave dichiarata con un'immagine mancante no.** La prima è
+> una scelta; la seconda è una copertura che sembra esserci e non c'è.
 
 ## Le tre certezze non usano il colore
 
@@ -51,6 +66,12 @@ sono disegnate**:
 
 Nessuna delle tre ha un colore proprio. Puoi leggere il tuo piano in bianco e nero.
 
+> ⚙️ **Le certezze sono tre, e non diventano quattro.** Il tipo interno che le rappresenta ha anche un
+> valore `Unknown`, che **non è un livello da disegnare**: significa che la classificazione non è
+> stata prodotta, non che il giocatore stia guardando qualcosa di ancora più incerto. Le tre chiavi
+> sono elencate a mano proprio per questo — derivarle automaticamente dall'enum ne produrrebbe una
+> quarta, semanticamente sbagliata. **La mancata derivazione automatica è voluta.**
+
 ## Cosa il colore *non* ti dice
 
 Tre errori facili, e tutti e tre costano una decisione sbagliata:
@@ -61,6 +82,24 @@ Tre errori facili, e tutti e tre costano una decisione sbagliata:
   identità, l'appartenenza è un'altra cosa.
 - **Alleato e nemico si distinguono per forma**, anche in monocromia. Non fidarti della tinta per
   quella lettura: è la lettura che il colore rinforza, non quella che decide.
+
+### Squadra e fazione, in quest'ordine
+
+La squadra dipende dalla **partita** — alleato o nemico, e cambia da un match all'altro. La fazione è
+**narrativa**, e resta la stessa anche in uno specchio in cui le due squadre appartengono alla stessa
+organizzazione. Non esiste nessun «fazione A = squadra blu».
+
+L'ordine in cui lo schermo vuole essere letto è questo, e non è casuale:
+
+```text
+1.  chi è          il personaggio
+2.  con chi sta    la squadra
+3.  come sta       lo stato tattico
+4.  da dove viene  la fazione
+```
+
+Le prime tre cambiano una decisione in partita. La quarta racconta chi è: sta in fondo perché è
+l'unica che puoi ignorare senza sbagliare una mossa.
 
 ## Perché il movimento non è verde e l'attacco non è rosso
 
