@@ -16,7 +16,7 @@
 | Estensione della privacy al tempo | `D-021` (2026-08-08) |
 | Privacy applicata alle reazioni | `docs/decisions/adr-0003-modello-azioni-v01.md` (CP 5.4) |
 | Sospensione logica e finestre | `docs/decisions/adr-0004-finestre-di-reazione.md` §5 |
-| HUD, ghost, log di pianificazione | `docs/technical/brief-planning-visuale.md` |
+| HUD, ghost, log di pianificazione | `docs/technical/systems/brief-planning-visuale.md` |
 | Durata del Planning e parametri di formato | `docs/gameplay/spec-durata-partita-e-scala-mappe.md` |
 
 ## Invariante #6 — il testo
@@ -111,4 +111,4 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 - `docs/decisions/adr-0003-modello-azioni-v01.md`
 - `docs/decisions/adr-0004-finestre-di-reazione.md`
 - `docs/decisions/RT_PDR_00_Decision_Log.md` — `D-010`, `D-021`, `D-030`
-- `docs/technical/brief-planning-visuale.md`
+- `docs/technical/systems/brief-planning-visuale.md`

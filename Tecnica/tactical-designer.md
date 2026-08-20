@@ -9,7 +9,7 @@ capire perché è finita così?*
 dice invece di lasciarlo intuire — una wiki che promette un comportamento che il codice non ha è il difetto
 peggiore che possa avere. La scala di maturità e il lavoro aperto vivono nell'epic
 [#1105](https://github.com/DegrassiAaron/refactor-tactics-main/issues/1105); il modello e i suoi confini
-stanno in `docs/technical/spec-tactical-designer.md`.
+stanno in `docs/technical/tooling/spec-tactical-designer.md`.
 
 ---
 
@@ -91,7 +91,7 @@ Uno scenario può dichiarare:
 
 > ⏳ **Non esiste ancora**: un'interfaccia per comporre tutto questo. Oggi gli scenari si scrivono a mano nel
 > JSON, e sono decine. Quanti esattamente, e chi li verifica fra macchina e persona, lo dice
-> `docs/technical/scenario-map.md`: è l'owner di quel conteggio, e ripeterlo qui creerebbe un secondo numero
+> `docs/technical/tooling/scenario-map.md`: è l'owner di quel conteggio, e ripeterlo qui creerebbe un secondo numero
 > da tenere allineato.
 
 ---
@@ -201,7 +201,7 @@ scenario può dichiarare *«le celle che cambia rispetto all'arena»* senza tocc
 | Com'è fatta la griglia, e perché i settori sono dodici | [[Griglia e geometria|griglia-e-geometria]] |
 | Com'è strutturato un round | [[Struttura del round (dettaglio)|struttura-del-round]] |
 | A che punto è ciascuna feature | [[Stato delle feature|Stato-delle-feature]] |
-| Il modello e i confini fra editor e runtime | `docs/technical/spec-tactical-designer.md` |
+| Il modello e i confini fra editor e runtime | `docs/technical/tooling/spec-tactical-designer.md` |
 | Che lavoro è aperto | [#1105](https://github.com/DegrassiAaron/refactor-tactics-main/issues/1105) |
 
 ## Stato di sviluppo
@@ -273,6 +273,6 @@ i titoli non portano più un'etichetta scritta a mano.
 
 ## Fonti normative
 
-- `docs/technical/spec-tactical-designer.md` — il modello e i confini fra editor e runtime
-- `docs/technical/scenario-map.md` — owner del conteggio degli scenari
-- `docs/technical/architettura-codice.md`
+- `docs/technical/tooling/spec-tactical-designer.md` — il modello e i confini fra editor e runtime
+- `docs/technical/tooling/scenario-map.md` — owner del conteggio degli scenari
+- `docs/technical/architecture/architettura-codice.md`

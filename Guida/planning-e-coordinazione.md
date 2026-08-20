@@ -114,7 +114,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 ## Fonti normative
 
-- `docs/technical/brief-planning-visuale.md`
+- `docs/technical/systems/brief-planning-visuale.md`
 - `docs/gameplay/spec-durata-partita-e-scala-mappe.md`
 - `docs/decisions/RT_PDR_00_Decision_Log.md` (D-010, D-030)
 

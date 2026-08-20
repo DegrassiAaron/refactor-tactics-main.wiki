@@ -12,8 +12,8 @@
 
 | Domanda | Owner |
 |---|---|
-| Ingombro, pivot, presentazione degli oggetti di mappa | `docs/technical/spec-graybox-placement-contract.md` |
-| Inventario degli asset graybox | `docs/technical/asset-map.md` |
+| Ingombro, pivot, presentazione degli oggetti di mappa | `docs/technical/systems/spec-graybox-placement-contract.md` |
+| Inventario degli asset graybox | `docs/technical/tooling/asset-map.md` |
 | Calpestabilità e passaggi ricavati dalla geometria | `docs/roadmap/plans/handoff-geometry-reazioni-conflict-report-2026-08-10.md` |
 | Grammatica visiva degli stati | `D-146` — il contratto la **estende**, non la duplica |
 
@@ -191,7 +191,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 ## Fonti normative
 
-- `docs/technical/spec-graybox-placement-contract.md`
-- `docs/technical/asset-map.md`
+- `docs/technical/systems/spec-graybox-placement-contract.md`
+- `docs/technical/tooling/asset-map.md`
 - `docs/roadmap/plans/handoff-geometry-reazioni-conflict-report-2026-08-10.md`
 - `docs/decisions/RT_PDR_00_Decision_Log.md` — `D-146`

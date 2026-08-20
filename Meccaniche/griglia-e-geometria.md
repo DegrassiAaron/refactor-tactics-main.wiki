@@ -267,8 +267,8 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 ## Fonti normative
 
-- `docs/technical/spec-graybox-placement-contract.md` — contratto di ingombro, pivot e presentazione
-- `docs/technical/asset-map.md`
+- `docs/technical/systems/spec-graybox-placement-contract.md` — contratto di ingombro, pivot e presentazione
+- `docs/technical/tooling/asset-map.md`
 - `docs/roadmap/plans/handoff-geometry-reazioni-conflict-report-2026-08-10.md` — calpestabilità e passaggi
 
 ---

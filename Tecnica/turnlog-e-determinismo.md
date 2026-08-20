@@ -133,9 +133,9 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 ## Fonti normative
 
-- `docs/technical/architettura-codice.md`
-- `docs/technical/test-automatico-unreal.md`
-- `docs/technical/h6-hex-sim-spec.md`
+- `docs/technical/architecture/architettura-codice.md`
+- `docs/technical/tooling/test-automatico-unreal.md`
+- `docs/technical/systems/h6-hex-sim-spec.md`
 
 ---
 

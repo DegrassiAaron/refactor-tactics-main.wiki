@@ -112,7 +112,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 - `docs/gameplay/spec-terreni-e8.md`
 - `docs/balance/RT_TerrainCatalog_v0.1.md`
-- `docs/technical/spec-mappa-multilivello.md`
+- `docs/technical/architecture/spec-mappa-multilivello.md`
 
 ## Approfondimenti
 

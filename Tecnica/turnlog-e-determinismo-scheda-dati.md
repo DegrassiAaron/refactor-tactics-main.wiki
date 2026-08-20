@@ -12,10 +12,10 @@
 
 | Domanda | Owner |
 |---|---|
-| Architettura del codice, confini fra logica e presentazione | `docs/technical/architettura-codice.md` |
-| Simulazione esagonale, snapshot, hash | `docs/technical/h6-hex-sim-spec.md` |
-| Modalità di test e automazione | `docs/technical/test-automatico-unreal.md` |
-| Corpus di test del determinismo | `docs/technical/qa-prompt-terminal-a-determinismo.md` |
+| Architettura del codice, confini fra logica e presentazione | `docs/technical/architecture/architettura-codice.md` |
+| Simulazione esagonale, snapshot, hash | `docs/technical/systems/h6-hex-sim-spec.md` |
+| Modalità di test e automazione | `docs/technical/tooling/test-automatico-unreal.md` |
+| Corpus di test del determinismo | `docs/technical/runbooks/qa-prompt-terminal-a-determinismo.md` |
 | Verifier, invarianti di ri-simulazione | `docs/technical/piano-riduzione-hotspot.md` |
 | Decisioni live nel TurnLog | `docs/decisions/adr-0004-finestre-di-reazione.md` §3 |
 
@@ -149,8 +149,8 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 ## Fonti normative
 
-- `docs/technical/architettura-codice.md`
-- `docs/technical/h6-hex-sim-spec.md`
-- `docs/technical/test-automatico-unreal.md`
-- `docs/technical/qa-prompt-terminal-a-determinismo.md`
+- `docs/technical/architecture/architettura-codice.md`
+- `docs/technical/systems/h6-hex-sim-spec.md`
+- `docs/technical/tooling/test-automatico-unreal.md`
+- `docs/technical/runbooks/qa-prompt-terminal-a-determinismo.md`
 - `docs/decisions/adr-0004-finestre-di-reazione.md`
