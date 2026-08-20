@@ -72,6 +72,55 @@ La grammatica visiva estende `D-146` (§7). Due precisazioni che è facile sbagl
   visivi non è un dato di gioco;
 - **«acceso/spento» non basta**, e il numero di stati **non lo fissa** il contratto (§7.3).
 
+## Le query spaziali — quattro servizi, non uno
+
+Sopra lo stesso stato di mappa vivono **servizi distinti**, e la regola che li tiene separati è una
+sola: *un arco percorribile non implica LOS; una cella visibile non implica target valido.*
+
+| Servizio | Domanda |
+|---|---|
+| **Path** | esiste un percorso legale? |
+| **LOS** | posso vederlo? |
+| **Targeting** | posso selezionarlo? |
+| **Trajectory** | il colpo ci arriva? |
+
+Ognuno ha il proprio contratto e il proprio **reason code** per ogni esito negativo: è quello che
+permette a un rifiuto di dire *perché*, invece di limitarsi a essere un rifiuto.
+
+![LOS, Targeting e Trajectory: tre servizi distinti sopra lo stesso MapState, con i rispettivi input, output e reason code](../images/wiki/technical/28_los-targeting-trajectory-infografica.png)
+
+![LOS / Targeting / Trajectory — UML](../images/wiki/technical/29_los-targeting-trajectory-uml.png)
+
+### Pathfinding e traversal
+
+Il movimento competitivo usa il **grafo tattico**, non una NavMesh — è il corollario di *«la mesh non
+è autorità»* applicato al movimento. Ogni arco dichiara se è percorribile, quanto costa e quali
+requisiti richiede; `A*` restituisce un percorso legale, deterministico e spiegabile.
+
+Tre proprietà che è facile perdere in una riscrittura:
+
+- i costi sono **interi / fixed-point** — la stessa ragione per cui le fette dell'esagono si contano
+  invece di misurarne l'area;
+- la **validity è separata dal costo**: una transizione può essere impossibile, non solo cara;
+- la cache è invalidata da **`GraphRevision`**, non da un TTL. Porte, ponti, scale, tunnel e ascensori
+  sono transizioni, e quando cambiano è la revisione a dirlo.
+
+![Pathfinding e traversal: flusso di una path query, modello dei costi, transizioni e invalidazione della cache](../images/wiki/technical/30_pathfinding-traversal-infografica.png)
+
+![Pathfinding + Traversal — UML](../images/wiki/technical/31_pathfinding-traversal-uml.png)
+
+> 📌 **Come leggere queste quattro figure.** Sono datate **17 agosto 2026** e si dichiarano
+> `ACTIVE DESIGN`, non `CONSOLIDATO`: descrivono la forma verso cui il sistema va, e su alcuni nomi
+> sono **avanti** al codice.
+>
+> Verificato su `Source/`: `FRTCellId` (180 file) e `GraphRevision` (12) **esistono**; `MapState`,
+> `QueryPolicy` e `UnitProfile` **no** — sono nomi concettuali per cose che il codice chiama in altro
+> modo o non ha ancora separato.
+>
+> ⚠️ Entrambe le infografiche hanno **difetti di resa**: testo sovrapposto negli *Esempi di
+> divergenza* della prima e nelle etichette dei flussi circolari di entrambe. Il contenuto regge, la
+> composizione no: valgono come colpo d'occhio, non come fonte.
+
 ## Come si autorano le mappe oggi
 
 Il principio — la griglia non vincola la geometria del mondo — è **deciso e definitivo** da quando

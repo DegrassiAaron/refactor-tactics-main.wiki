@@ -158,6 +158,41 @@ che lo compone non è una misura, è un'opinione con i decimali.
 
 ---
 
+## Le due tavole di design
+
+> 📌 **Che cosa sono, e che cosa non sono.** `PDR-03-03` e `PDR-03-04`, versione **0.1**, datate
+> **3 agosto 2026**: precedono di due settimane il testo di questa pagina. Mostrano l'**intento** dei
+> due workspace, non ciò che l'editor esegue oggi — per quello valgono il testo qui sopra e i blocchi
+> in fondo. Nessun difetto di resa: si leggono per intero.
+
+![Map Editor: capacità, workspace esagonale, flusso di authoring, editing di celle ed edge, overlay e validazioni](../images/wiki/technical/32_map-editor-design-pdr.png)
+
+Il riquadro più utile è quello in basso a destra: l'elenco delle **validazioni** — `Duplicate CellId`,
+cella referenziata mancante, transizione invalida, edge duplicato o incoerente, layer non valido,
+cover incoerente, interattivo non agganciato, spawn/objective invalido, superficie o tag non valido,
+cella isolata. Il testo di questa pagina dice *che* esiste una validazione; la tavola dice **quali
+domande fa**.
+
+E la nota in fondo alla tavola è la stessa regola del §0, scritta da chi ha disegnato la UI:
+*«l'editor non implementa regole di gioco; tutte le query usano gli stessi servizi runtime su stato
+provvisorio»*.
+
+![Map Editor — UML](../images/wiki/technical/33_map-editor-uml-pdr.png)
+
+![Scenario Composer: concetti, flusso di composizione, modello dati, varianti e separazione mappa/scenario](../images/wiki/technical/34_scenario-composer-design-pdr.png)
+
+Qui il concetto che regge tutto è la **separazione fra mappa e scenario**: la Tactical Map è
+immutabile e ha la propria `Revision`; lo scenario è mutabile e ha la sua. È la ragione per cui uno
+scenario può dichiarare *«le celle che cambia rispetto all'arena»* senza toccare la mappa.
+
+> ⚠️ **Una divergenza da non pubblicare come regola.** La tavola dichiara come output uno
+> **`Scenario Asset` (Data Asset)**; oggi gli scenari sono **file JSON in `Scenarios/`**, come dice il
+> §2. `RT-FEAT-TOOL-SCENARIO-COMPOSER` è `DESIGNED 0/7` e fuori dalla v0.1, quindi le due cose non si
+> contraddicono necessariamente — la seconda potrebbe essere il formato di domani. Ma **non è deciso**,
+> e questa pagina non lo dichiara.
+
+![Scenario Composer — UML](../images/wiki/technical/35_scenario-composer-uml-pdr.png)
+
 ## Dove guardare
 
 | Domanda | Dove |
