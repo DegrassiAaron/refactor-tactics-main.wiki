@@ -43,6 +43,7 @@
 * [[Indice personaggi|Personaggi]]
 * [[Sinergie e combinazioni|sinergie-e-combinazioni]]
 * [[Unità ausiliarie|unita-ausiliarie]]
+* [[Progressione e personalizzazione|progressione-e-personalizzazione]]
 * [[Fazioni|Fazioni]]
 * [[Lore|Lore]]
 
@@ -59,6 +60,7 @@
 * [[Camera e illuminazione|camera-e-illuminazione]]
 * [[HUD e interfaccia|hud-e-interfaccia]]
 * [[Matrice delle capability|matrice-delle-capability]]
+* [[Showcase «Il Relè»|showcase-il-rele]]
 * [[TurnLog e determinismo|turnlog-e-determinismo]]
 * [[Harmonic e ARC|harmonic-e-arc]]
 * [[Struttura del round (dettaglio)|struttura-del-round]]

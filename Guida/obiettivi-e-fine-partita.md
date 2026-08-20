@@ -60,6 +60,19 @@ un contatto significativo presto, più rotte con compromessi diversi, e un attra
 > ⏳ I numeri di `Standard` e `Operations` sono **baseline di playtest**, non un formato competitivo
 > bloccato.
 
+E i formati di squadra hanno tre ruoli diversi, che conviene non confondere:
+
+| | A che cosa serve |
+|---|---|
+| **2v2** | la fetta verticale, e il test controllato: è la v0.1 |
+| **3v3** | la baseline di lavoro per il formato Standard, dopo la v0.1 |
+| **4v4** | **validazione sotto stress** — leggibilità, prestazioni, densità di reazioni |
+
+> ⚠️ **Il 4v4 non è il formato competitivo principale**, e non lo diventa perché regge la prova. Quale
+> sarà — se `3v3` o `4v4` — non è deciso, e la scelta dipende da cose che si misurano: durata della
+> pianificazione, durata della partita, dimensione temporale della mappa, quante finestre di reazione
+> si aprono, quanto carico sopporta l'interfaccia.
+
 Vale la pena dire anche che cosa il gioco **non** eredita da *Atlas Reactor*, che pure resta il
 riferimento per la pianificazione simultanea e la tensione predittiva: la scala spaziale. Dimensione
 della mappa, distanza fra le squadre, numero di round e durata non sono vincolati da quel modello.
