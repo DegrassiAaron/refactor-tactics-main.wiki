@@ -134,10 +134,10 @@ il gioco che sara', questa tabella dice a che punto e'.
 | Feature | Titolo | Roadmap | Stato | Gate | Scenario |
 |---|---|---|---|---:|---|
 | `RT-FEAT-REACTION-CLASH` | Reaction Clash (opportunity contested) | E14.7 | **SPECIFIED** | 1/10 | `Spec.Clash.ReadBeatsStand` · `Spec.Clash.StandBeatsShift` |
-| `RT-FEAT-REACTION-FAST` | Fast Reaction con finestra limitata | E14.5, E14.6 | **TESTABLE** | 5/10 | — |
+| `RT-FEAT-REACTION-FAST` | Fast Reaction con finestra limitata | E14.5, E14.6 | **TESTABLE** | 6/10 | — |
 | `RT-FEAT-REACTION-FAST-ACTION` | Fast Action come continuazione della propria azione | E14.6 | **DESIGNED** | 0/10 | — |
-| `RT-FEAT-REACTION-OPPORTUNITY` | Modello Opportunity → Commit | E14.3 | **IMPLEMENTING** | 4/10 | — |
-| `RT-FEAT-REACTION-OVERWATCH` | Overwatch universale profilabile | E14.4 | **TESTABLE** | 5/10 | `Spec.Overwatch.HoldThenFire` · `Spec.Overwatch.ConditionCollapsesToHold` |
+| `RT-FEAT-REACTION-OPPORTUNITY` | Modello Opportunity → Commit | E14.3 | **IMPLEMENTING** | 5/10 | — |
+| `RT-FEAT-REACTION-OVERWATCH` | Overwatch universale profilabile | E14.4 | **TESTABLE** | 6/10 | `Spec.Overwatch.HoldThenFire` · `Spec.Overwatch.ConditionCollapsesToHold` |
 | `RT-FEAT-REACTION-PREPARED` | Reazioni preparate in planning | E5.1, E5.2, E5.3, E5.4, E5.5 | **INTEGRATED** | 7/9 | `Combat.CounterStrikesBack` · `Combat.NoCounterWhenUnarmed` |
 | `RT-FEAT-REACTION-PROFILE` | Reaction Profile armato da Brace | E14.7 | **IMPLEMENTING** | 1/9 | `Visual.Combat.BraceReducesEveryHit` · `Spec.Facing.BraceHoldsFromBehind` |
 

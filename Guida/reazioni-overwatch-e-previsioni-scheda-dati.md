@@ -8,6 +8,34 @@
 > ⚠️ **Questa pagina non decide niente.** Ogni riga ha un owner nel repository del gioco. Se una frase
 > qui contraddice l'owner, ha ragione l'owner e la contraddizione va in `docs/DOC_CONFLICT_MATRIX.md`.
 
+## Le due viste d'insieme
+
+![Reaction Tactic System: modello unificato, action economy, Overwatch, finestra e prompt, Brace e Reaction Profile](../images/wiki/technical/26_reaction-tactic-system-infografica.png)
+
+> ⚠️ **La figura ha difetti di resa, non di contenuto.** In quattro riquadri il testo si sovrappone e
+> alcune righe sono illeggibili: *Modello unificato*, la riga `Reaction Slot` di *Action Economy*, le
+> voci `Trigger` e `Direzione` di *Overwatch*, e la chiusa di *Round / Decision Boundary*. Il testo
+> valido è quello di questa pagina; l'immagine serve come colpo d'occhio, non come fonte.
+>
+> Il contenuto è stato verificato riga per riga contro gli owner doc e **coincide**: cardinalità
+> `≤1 / ≥2`, Overwatch su Main con profilo `Withdraw` e 2 MP, `3.0 s`, timeout `HOLD`,
+> `MaxPrompts = 3`, macro-fasi invariate, privacy temporale.
+
+![Reaction Tactic System — UML: opportunity, boundary, decision provider, commit, TurnLog e replay](../images/wiki/technical/27_reaction-tactic-system-uml.png)
+
+**Che cosa di questa UML esiste davvero.** La figura si autodichiara — *«i nomi dei servizi sono
+concettuali dove non confermati da main»* — e la verifica su `Source/` la conferma:
+
+| Nel diagramma | In `Source/` |
+|---|---|
+| `FRTReactionOpportunity` | **esiste** — 15 file |
+| `FRTReactionOpportunityKey` | **esiste** — 7 file |
+| `DecisionProvider` | **esiste** — 4 file |
+| `Opportunity Builder` · `Decision Boundary Orchestrator` · `Response Validator` · `Response Committer` | **concettuali**, nessun simbolo corrispondente |
+
+Le prime tre righe sono architettura; le altre sono **una proposta di scomposizione**, e vanno lette
+come tali finché il codice non le nomina.
+
 ## Chi possiede cosa
 
 | Domanda | Owner |
@@ -192,7 +220,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-OPPORTUNITY` · Release: `v0.1` · Roadmap: `E14.3`  
-> Stato: **IMPLEMENTING** · Gate: `4/10`  
+> Stato: **IMPLEMENTING** · Gate: `5/10`  
 > Scenario: `—`  
 > Verificato il `2026-08-15` su `53ec531f`
 
@@ -202,7 +230,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-FAST` · Release: `v0.1` · Roadmap: `E14.5, E14.6`  
-> Stato: **TESTABLE** · Gate: `5/10`  
+> Stato: **TESTABLE** · Gate: `6/10`  
 > Scenario: `—`  
 > Verificato il `2026-08-15` su `53ec531f`
 
@@ -212,7 +240,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 
 > 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
 > Feature: `RT-FEAT-REACTION-OVERWATCH` · Release: `v0.1` · Roadmap: `E14.4`  
-> Stato: **TESTABLE** · Gate: `5/10`  
+> Stato: **TESTABLE** · Gate: `6/10`  
 > Scenario: `Spec.Overwatch.HoldThenFire`  
 > Le reazioni **preparate** esistono e funzionano in partita; l'**Overwatch interattivo** apre la finestra e la registra nel TurnLog dal 2026-08-14, ma nessun giocatore puo' ancora rispondere: la UI e' CP 14.6.  
 > Verificato il `2026-08-16` su `0ecde11b`

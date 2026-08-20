@@ -68,16 +68,15 @@ e' il **tipo di lavoro**, non l'evidenza — `U7` e' `ASSET` e verifica anche du
 | **U9** Leggibilita' e riferimento visivo | `PIE` | 🟡 | il video (o gli screenshot) di riferimento — DoD di milestone di M8 |
 | **U15** HUD, intenti, log e comandi debug | `PIE` | 🟡 | verdetto su leggibilita' e osservabilita' |
 
-### READY — Si puo' fare (4)
+### READY — Si puo' fare (3)
 
 | Seduta | Lane | Stato | Produce |
 |---|:--:|:--:|---|
 | **U18** Verifiche senza prerequisiti | `PIE` | 🟡 | verdetto su quindici voci che non attendono nulla |
 | **U20** Confine fra Guard e Brace | `PIE` | ⏳ | verdetto di leggibilita' — un dato per `BAL-1`, non un difetto da correggere |
-| **U21** Luci del graybox e inquadratura della mappa | `PIE` | ⏳ | verdetto su leggibilita' della scena e inquadratura, piu' il livello illuminato committato |
-| **U24** I `WBP_RT_*` del frontend — banner, modale d'errore, loading e root | `PIE` | 🟡 | i primi cinque widget del frontend, sotto `/Game/RT/UI/Framework/` |
+| **U22** Il gesto dell'autore — ghost, snap e Undo del tool Geometry | `PIE` | ⏳ | verdetto su leggibilita' del ghost, percepibilita' dello snap e granularita' dell'Undo |
 
-### WAITING — Aspetta qualcosa (6)
+### WAITING — Aspetta qualcosa (5)
 
 | Seduta | Lane | Stato | Produce |
 |---|:--:|:--:|---|
@@ -86,7 +85,14 @@ e' il **tipo di lavoro**, non l'evidenza — `U7` e' `ASSET` e verifica anche du
 | **U14** Ambiente in partita | `PIE` | 🟡 | verdetto sulle regole ambientali e strutturali |
 | **U19** Durata, ritmo e scala | `PIE` | ⏳ | numeri di playtest — non difetti |
 | **U16** Misura dei KPI | `PIE` | 🟡 | numeri reali nella tabella KPI |
-| **U22** Il gesto dell'autore — ghost, snap e Undo del tool Geometry | `PIE` | ⏳ | verdetto su leggibilita' del ghost, percepibilita' dello snap e granularita' dell'Undo |
+
+### DONE — Chiuse (3)
+
+| Seduta | Lane | Stato | Produce |
+|---|:--:|:--:|---|
+| **U21** Luci del graybox e inquadratura della mappa | `PIE` | ✅ | verdetto su leggibilita' della scena e inquadratura, piu' il livello illuminato committato |
+| **U24** I `WBP_RT_*` del frontend — banner, modale d'errore, loading e root | `PIE` | ✅ | i primi cinque widget del frontend, sotto `/Game/RT/UI/Framework/` |
+| **U27** Il pulsante BACK del modale d'errore, collegato al navigatore | `PIE` | ✅ | il `BACK` di `WBP_RT_ErrorModal` che chiama `BackFromError` invece di essere disegnato e inerte |
 
 ## Cosa blocca cosa
 

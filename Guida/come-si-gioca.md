@@ -151,7 +151,7 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 > Feature: `RT-FEAT-UI-CERTAINTY` · Release: `v0.1` · Roadmap: `E11.2`  
 > Stato: **IMPLEMENTING** · Gate: `3/8`  
 > Scenario: `—`  
-> Verificato il `2026-08-08` su `2094b86`
+> Verificato il `2026-08-18` su `0accdd4`
 
 <!-- RT_FEATURE_STATUS:END RT-FEAT-UI-CERTAINTY -->
 
