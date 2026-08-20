@@ -42,6 +42,7 @@
 ## 🧑‍🚀 Personaggi
 * [[Indice personaggi|Personaggi]]
 * [[Sinergie e combinazioni|sinergie-e-combinazioni]]
+* [[Unità ausiliarie|unita-ausiliarie]]
 * [[Fazioni|Fazioni]]
 * [[Lore|Lore]]
 
@@ -57,6 +58,7 @@
 * [[Graybox Toolkit|graybox-toolkit]]
 * [[Camera e illuminazione|camera-e-illuminazione]]
 * [[HUD e interfaccia|hud-e-interfaccia]]
+* [[Matrice delle capability|matrice-delle-capability]]
 * [[TurnLog e determinismo|turnlog-e-determinismo]]
 * [[Harmonic e ARC|harmonic-e-arc]]
 * [[Struttura del round (dettaglio)|struttura-del-round]]

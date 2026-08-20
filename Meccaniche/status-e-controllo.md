@@ -81,6 +81,64 @@ del previsto, su terreno già accidentato molto di più.
 > ⚠️ Se trovi scritto da qualche parte che «`Slow` dimezza il movimento», è vecchio. Il runtime non
 > ha mai fatto così.
 
+## Una configurazione non è uno status
+
+> 🟡 **Progettato, non in partita.** Feature `RT-FEAT-CHAR-TRANSFORMATION`, stato **`DESIGNED`**.
+> A differenza del resto della pagina, questa parte **ha un owner doc**:
+> `docs/gameplay/brief-stati-personaggio-e-trasformazioni.md` (`D-035`).
+
+In italiano si chiamano entrambi «stato», ed è un guaio. Sono due sistemi diversi:
+
+| | Che cos'è | Chi lo decide |
+|---|---|---|
+| `Status.*` | condizione temporanea su un'unità o una cella | **succede**: qualcuno te lo applica, o l'ambiente |
+| **configurazione del personaggio** | come il personaggio è impostato in questo momento | **scegli tu**, secondo le regole della configurazione |
+
+`Wet`, `Marked`, `Burning` stanno nella prima colonna. Cambiare postura o assetto sta nella seconda —
+e i due sistemi **non si unificano** solo perché la parola è la stessa.
+
+Le famiglie previste sono cinque:
+
+| Famiglia | Che cosa cambia |
+|---|---|
+| **postura** | configurazione leggera, commutabile |
+| **forma** | cambia il comportamento in modo sostanziale |
+| **sovraccarico** | stato forte, tipicamente temporaneo |
+| **ambientale** | causato o alimentato da quello che ti circonda |
+| **assetto** | riconfigurazione tecnologica, di norma esclusiva |
+
+Il principio che le governa tutte è il criterio con cui una trasformazione si accetta o si scarta:
+
+> **Una buona trasformazione aumenta le decisioni più di quanto aumenti le cose da ricordare.**
+
+Ne discende un secondo vincolo, che si applica al personaggio intero: **chi ha una trasformazione
+importante deve essere più semplice altrove.** Non è una formula — è il motivo per cui una candidata
+spettacolare può essere scartata anche quando funziona: se somma una forma pesante, evocazioni,
+trappole, molte reazioni e terreno complesso, il costo non è di bilanciamento, è di leggibilità.
+
+### Non deve essere un interruttore
+
+Un cambio di configurazione dev'essere **impegnativo**. Passare da A a B e ritorno ogni turno senza
+pagare niente non è una scelta, è una casella da spuntare. Il sistema deve saper esprimere — dai dati,
+non nel codice — un costo in preparazione, una durata minima, una ricarica, un costo in risorsa, una
+regola di ritorno, una scadenza.
+
+E soprattutto: **lo capisci prima di confermare il piano, non durante la risoluzione.** Una
+configurazione che cambia quali abilità hai deve dirtelo mentre stai decidendo — con l'icona, la
+silhouette, il ghost, le portate mostrate, le abilità che risultano disabilitate o diverse.
+
+La sequenza tipica:
+
+```text
+pianificazione   dichiari il cambio
+Prep             si attiva
+Dash · Blast · Move   leggono la configurazione GIÀ applicata
+Cleanup          una forma a durata fissa può scadere qui
+```
+
+> ⚙️ **Un cambio rifiutato non è un silenzio.** Deve avere un motivo registrato: *«non è successo
+> niente»* non è un esito accettabile per una cosa che il giocatore aveva dichiarato.
+
 ## Sette cose che si somigliano e non vanno confuse
 
 Un errore ricorrente è collassare stato dell'unità e stato del mondo. Restano separati:

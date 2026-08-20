@@ -26,6 +26,7 @@ Questa sezione è il **manuale di riferimento** della Wiki: una pagina per ogni 
 ## Azioni
 
 - [[Super e ultimate|super-e-ultimate]]
+- [[Unità ausiliarie, dispositivi e trappole|unita-ausiliarie]]
 
 ## Lettura e previsione
 
