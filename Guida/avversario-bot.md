@@ -20,6 +20,42 @@ Quando il bot sembra «indovinare» dove sei, di solito ha fatto una di queste c
 - ti ha **sentito**: azioni rumorose lasciano una traccia percepibile;
 - non sta cercando te ma un **obiettivo**, e tu sei sulla strada.
 
+### Come si dimostra che non bara
+
+Perché è una promessa che nessuno può verificare guardando la partita. Leggere il registro del turno
+**non basta**: mostra che cosa il bot ha fatto, non che cosa avrebbe potuto sapere.
+
+La prova è un esperimento, e ha una forma sola:
+
+```text
+stessa conoscenza di squadra  +  verità nascosta A   →   decisione X
+stessa conoscenza di squadra  +  verità nascosta B   →   decisione X
+```
+
+Si cambia **solo ciò che il bot non dovrebbe vedere** e si controlla che la decisione non si muova.
+Se cambia, ha guardato.
+
+Ne discende una conseguenza che vale la pena avere in mente quando lo inganni: **se un'esca è
+indistinguibile per la tua squadra, lo è anche per lui.** Il bot non ha un canale privato per capire
+che quel rumore era finto.
+
+E la sua conoscenza è graduata come la tua: di un nemico che vede conosce cella e condizione; di uno
+che ha solo sentito o ricordato conosce **la cella e basta**, non il suo stato attuale; di uno che non
+ha modo di conoscere non riceve nulla — non un dato oscurato, proprio nulla.
+
+### Niente dadi, e niente cronometro
+
+La determinatezza non è solo «nessun numero casuale». È anche che **il tempo non decide**:
+
+```text
+✅  valuta al massimo N obiettivi, N candidati, N piani
+❌  pensa per 100 millisecondi
+❌  pensa finché c'è tempo nel frame
+```
+
+Un limite a tempo produrrebbe partite diverse su computer diversi, e un replay che non corrisponde
+alla partita che rappresenta. I limiti sono **contati**, non cronometrati.
+
 ## Come decide
 
 Il bot valuta le opzioni legali che ha e assegna a ciascuna un punteggio: quanto avvicina a un obiettivo,
@@ -52,7 +88,45 @@ Il bot della v0.1 coordina la squadra in modo elementare: evita di ostacolarsi e
 giocate a due come faresti tu con un compagno umano. Non tiene una mappa di probabilità su dove *potresti*
 essere, e non adatta il proprio stile al tuo.
 
+> 🔴 **E su mappe con molti ostacoli può restare fermo.** È un difetto noto — issue `#1088` — e la
+> catena che lo produce è tutta leggibile:
+>
+> ```text
+> l'occlusione gli nasconde il nemico
+>   → l'elenco dei nemici che conosce è vuoto
+>   → nessuna azione d'attacco è candidata
+>   → nessun incentivo ad avvicinarsi
+>   → a parità di punteggio: resta dov'è
+> ```
+>
+> L'esito è una partita che arriva al limite dei round **senza un solo scontro**, e finisce in
+> pareggio. Non è il bot che «gioca difensivo»: è la sua onestà informativa che, senza un motivo per
+> muoversi, non gliene inventa uno.
+>
+> Ha una conseguenza anche per chi misura il gioco: **una partita bot contro bot non è una prova
+> rappresentativa della durata di un match** finché quel difetto è aperto. Dodici round di stallo non
+> sono un dato di bilanciamento.
+
 Sono cose previste per le versioni successive, non promesse mancate della v0.1.
+
+Vale la pena sapere **con quali vincoli** arriveranno, perché sono già decisi:
+
+> 🟡 Da un consolidamento vault del 2026-08-20, archiviato in
+> `refactor-tactics-main.vault/docs/_consumati/`.
+
+**Ipotizzare non è sapere.** Il bot potrà ordinare le celle in cui ritiene più plausibile che tu sia —
+ma un'ipotesi **non promuove mai** un nemico a «visto». E le celle plausibili si ricavano dal grafo e
+da quanto potevi realisticamente muoverti: non da un cerchio disegnato attorno all'ultima posizione
+nota. Se apri una porta o ne crolla una, le ipotesi diventate impossibili decadono.
+
+**Una minaccia non localizzata resta diffusa.** Un nemico che il bot non sa dove sia non diventa una
+cella «più probabile» trattata come se fosse vera: la pressione si spalma, non si concentra su una
+supposizione travestita da fatto.
+
+**Cercare informazione sarà una mossa.** Un'azione potrà valere perché **riduce l'incertezza** —
+guardare un settore, raggiungere un punto con visuale, verificare un ultimo contatto vicino
+all'obiettivo — e non solo perché fa danno. Con il vincolo che rende la cosa onesta: **quanto vale
+guardare si calcola sulla forma dell'incertezza, mai sul contenuto che verrebbe rivelato.**
 
 E quando arriveranno i livelli di difficoltà, arriveranno con un vincolo già deciso: **un bot più difficile
 ragiona di più, non sa di più.** Valuta più opzioni, guarda più avanti, rischia in modo diverso. Non riceve
