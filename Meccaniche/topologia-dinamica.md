@@ -76,6 +76,17 @@ Per il giocatore la conseguenza è semplice: **quello che vedi cambiare sulla ma
 > Mappa* (v0.2) del corpus vault, archiviato in `refactor-tactics-main.vault/docs/_consumati/`. La
 > v0.1 ha porte, ponti e pannelli; il modello generale descritto qui non è costruito.
 
+![Elementi interattivi della mappa: posizionamento, configurazione, interazione ed effetto; tipi di elemento, componenti principali e relazioni con gli altri sistemi](images/wiki/technical/42_interactive-map-elements.png)
+
+> 📌 **La figura coincide con il testo qui sotto** ed è stata verificata riquadro per riquadro: gli
+> elementi sono **dati logici, non decorazioni**, le definizioni stanno in Data Asset senza codice
+> cablato, ogni interazione produce un evento con un motivo, e lo snapshot include lo stato degli
+> elementi rilevanti.
+>
+> ⚠️ **Un neo di contenuto**: fra i permessi elenca *«Team, **Faction**»*. Nel canone la fazione è
+> **identità narrativa** e non concede permessi né bonus — vedi [[Fazioni|Fazioni]]. Il controllo di un
+> elemento passa da squadra e possesso, non dall'organizzazione di appartenenza.
+
 Il modo sbagliato di modellare una mappa è questo:
 
 ```text

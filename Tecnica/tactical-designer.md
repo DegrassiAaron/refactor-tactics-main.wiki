@@ -28,6 +28,17 @@ dati canonici + regole del gioco
         └── query pure → visualizzazione d'editor
 ```
 
+![Tactical Designer: architettura del sistema, capability interne, gate della v0.1 e anti-pattern da bloccare](images/wiki/technical/39_tactical-designer-system.png)
+
+> 📌 **Il contenuto della figura coincide con questa pagina** — è stato verificato riquadro per
+> riquadro: la regola *«editor UX ≠ autorità»*, le otto capability interne, il gate della v0.1 e gli
+> anti-pattern, incluso quello che conta di più, *«secondo pathfinder / LOS / resolver editor-only»*.
+>
+> ⚠️ **Ha però difetti di resa, non di contenuto.** Il sottotitolo si sovrappone al riquadro *Concetto
+> chiave*, l'etichetta *Regola* ci finisce sopra, e gli ultimi due punti dei *Principi fondamentali*
+> sono tagliati. Sono: **«candidate skill separata dai dati production»** e **«niente regole gameplay
+> dentro il modulo Editor»**. Il testo valido è quello di questa pagina.
+
 Se l'editor e il gioco potessero dare risposte diverse sulla stessa domanda, lo strumento smetterebbe di
 essere una lente sul gioco e diventerebbe un secondo gioco che nessuno testa. È il motivo per cui i calcoli
 non vivono dentro il modulo dell'editor: quel modulo non ha test, e ciò che nasce lì nasce non verificabile.
@@ -184,6 +195,19 @@ che lo compone non è una misura, è un'opinione con i decimali.
 
 > ⚠️ **`TD 0.1` non è la `v0.1` di RefactorTactics.** Sono due numerazioni indipendenti che si
 > somigliano, ed è l'equivoco più facile da fare leggendo questa tabella.
+
+![Roadmap di maturità del Tactical Designer da v0.1 a v1.0, con le issue live consegnate e i work package proposti per lo Scenario Composer](images/wiki/technical/40_tactical-designer-roadmap.png)
+
+> 📌 **La figura porta la stessa avvertenza nel proprio sottotitolo** — *«maturity roadmap della
+> capability, NON coincide automaticamente con le release del gioco»* — ed è il motivo per cui vale la
+> pena averla accanto alla tabella.
+>
+> ⚠️ **Difetti di resa**: il titolo è tagliato ai due lati, le intestazioni *Issue live* e *Gap
+> Scenario Composer* si sovrappongono, e l'ultima riga del riquadro delle issue è troncata.
+>
+> ⏳ **E porta numeri di issue con il loro stato**, fotografati al 16 agosto 2026. Quelli invecchiano:
+> la fonte viva sono le issue del repository, non questa immagine. I `SC-1…SC-4` dello Scenario
+> Composer lo dichiarano già da sé — *«work package proposti, NON numeri GitHub live»*.
 
 | Stadio | Il designer può | Dove siamo |
 |---|---|---|

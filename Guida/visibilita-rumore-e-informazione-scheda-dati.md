@@ -19,6 +19,31 @@
 | Orientamento e arco frontale | `docs/decisions/adr-0005-orientamento.md` |
 | Terreni, fumo, opacità | `docs/gameplay/spec-terreni-e8.md` |
 
+## Il flusso, dall'evento al consumatore
+
+![Team Knowledge e percezione: il flusso da evento di simulazione a view model sanitizzato, i livelli di conoscenza, i fattori di percezione e le regole di privacy](images/wiki/technical/41_team-knowledge-perception.png)
+
+La catena della figura è quella vera, ed è la ragione per cui vale la pena averla:
+
+```text
+eventi di simulazione → percezione → conoscenza di squadra → view model sanitizzato → consumatori
+```
+
+I consumatori sono quattro — UI, targeting, bot, avvisi — e leggono **tutti la stessa fonte**. È la
+proprietà che rende la privacy verificabile invece che promessa.
+
+> ⚠️ **Due divergenze dal testo di questa pagina, entrambe di contenuto.**
+>
+> **«Applica Fog of War»**, nel riquadro del view model, usa un nome che il progetto ha deciso di non
+> adottare: il concetto è la conoscenza parziale di squadra. `FogOfWar` non esiste nel codice.
+>
+> **La figura elenca sei livelli di conoscenza**; il brief ne adotta **tre più una memoria** — vedi
+> qui sotto. Dei sei, `Inferred` è **belief**, cioè `E27` / v0.3: non è uno stato della conoscenza
+> corrente, e la regola che lo governa è che *un'ipotesi non promuove mai un nemico a «visto»*.
+>
+> Le regole di privacy in fondo alla figura sono invece **corrette e complete**, compresa quella che
+> si dimentica più spesso: niente metadati di pianificazione — slot usati, timer di ready.
+
 ## Tre stati, più una memoria — e perché la distinzione conta
 
 `Nascosto` · `ContattoIncerto` · `Rilevato` sono **derivati**: funzione pura dello stato corrente. Il
