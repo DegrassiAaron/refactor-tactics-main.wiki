@@ -279,7 +279,7 @@ portera'**, che e' l'unica cosa che nessun'altra fonte sapeva.
 
 ## Diagnostica
 
-**0 errori** · **44 warning** dal validator del registry. Un errore fa fallire il gate e blocca la consegna; un warning e' una lacuna dichiarata.
+**0 errori** · **43 warning** dal validator del registry. Un errore fa fallire il gate e blocca la consegna; un warning e' una lacuna dichiarata.
 
 ---
 

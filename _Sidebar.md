@@ -43,6 +43,7 @@
 * [[Lore|Lore]]
 
 ## 📖 Riferimento
+* [[Icone e colori|icone-e-colori]]
 * [[Glossario|glossario]]
 * [[FAQ|faq]]
 
