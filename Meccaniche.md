@@ -12,6 +12,7 @@ Questa sezione è il **manuale di riferimento** della Wiki: una pagina per ogni 
 - [[Ponti e collegamenti tra layer|ponti]]
 - [[Topologia dinamica|topologia-dinamica]]
 - [[Collisioni e movimento simultaneo|collisioni]]
+- [[Verticalità, layer e cadute|verticalita-e-cadute]]
 
 ## Ambiente
 
@@ -21,6 +22,10 @@ Questa sezione è il **manuale di riferimento** della Wiki: una pagina per ogni 
 ## Stati
 
 - [[Status e controllo|status-e-controllo]]
+
+## Azioni
+
+- [[Super e ultimate|super-e-ultimate]]
 
 ## Lettura e previsione
 

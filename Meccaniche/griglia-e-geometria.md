@@ -217,6 +217,7 @@ dire quando è successo.
 - [[Topologia dinamica|topologia-dinamica]]
 - [[Facing e direzionalità|facing-e-direzionalita]]
 - [[Ponti|ponti]]
+- [[Verticalità, layer e cadute|verticalita-e-cadute]]
 
 ## Stato di sviluppo
 

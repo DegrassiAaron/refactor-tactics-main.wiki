@@ -227,6 +227,32 @@ Queste non sono varianti del Move normale:
 Risolvono prima del Blast, ed è precisamente ciò che permette di sparare da un'altra posizione nello stesso
 turno.
 
+### Percorrere e trasferirsi non sono la stessa cosa
+
+È una distinzione decisa (`D-118`), e cambia che cosa il gioco sa di te mentre ti sposti:
+
+| | Che cosa fa | Chi ci sta dentro |
+|---|---|---|
+| **Percorso** | attraversa lo spazio, e **le celle attraversate sono fatti** — occupazione, hazard, trigger, bordi, rumore | `Move` · `Dash` · spostamento forzato |
+| **Trasferimento** | cambia posizione **senza attraversare** le celle intermedie | `Leap` · `Blink` · scambio · richiamo |
+
+Sotto quella tabella c'è tutto quello che conta in partita: un percorso può far scattare un Overwatch a
+metà strada, può farti passare sul fuoco, fa rumore lungo la via. Un trasferimento **no**: non c'è
+nessun punto intermedio in cui qualcosa possa succederti.
+
+> 🟡 **`Blink` non c'è ancora.** Il trasferimento vero e proprio è l'epic `E39`, con target **v0.2**
+> (`D-119`): nel codice non esiste. `Leap` esiste come mobilità, ma è **lineare** sulle direttrici
+> dell'esagono; un `Blink` deve poter scegliere una destinazione entro portata anche non allineata,
+> quindi non è `Leap` con un altro nome.
+>
+> La baseline registrata per il primo Blink corto: **portata 2**, stesso piano, destinazione
+> **visibile** e **libera**, nessun percorso, nessuna cella intermedia — e il bersaglio è una
+> **cella**, non un'unità.
+>
+> Una regola già decisa vale la pena saperla: se due trasferimenti puntano alla **stessa** cella nello
+> stesso momento, **falliscono entrambi**. Nessuno dei due «arriva primo»: non esiste un ordine da cui
+> dedurre una precedenza.
+
 ## Regola fondamentale
 
 > **Sprint non è Dash.** Sprint è un profilo del Move e risolve **dopo** il Blast: non ti fa sparare da

@@ -43,6 +43,64 @@ Confonderle produce mappe che sembrano corrette all'autore e non lo sono per il 
 `CellBound`: il pivot è il **bottom-center del footprint**. Le parti mobili di un oggetto **non
 spostano l'identità logica** (§4.1): una porta che si apre resta la stessa porta, nella stessa cella.
 
+## Tre griglie di direzione, e due «dodici» che non sono lo stesso dodici
+
+È l'insieme di trappole più fitto del dominio. La pagina del giocatore ne disinnesca già una — *le
+fette non sono direzioni* — ma ce ne sono altre due, e stanno tutte qui.
+
+| Griglia | Quante | A che serve |
+|---|---|---|
+| movimento, facing, bordi | **6** direzioni pointy-top: `E` `NE` `NW` `W` `SW` `SE` | dove si va, dove si guarda, dove si è coperti |
+| geometria d'authoring | **6** assi **bidirezionali** a 30° — `0/30/60/90/120/150` | come si disegna un muro |
+| occupancy | **12** settori da 30° | quanto volume entra in una cella |
+
+E poi c'è il secondo dodici:
+
+```text
+RT_GeometryQuanta = 12
+```
+
+> 🔴 **I 12 quanti NON sono i 12 settori.** I settori sono angolari e misurano l'ingombro; il quanto è
+> un **passo radiale di authoring**, relativo al punto notevole della direzione — un vertice, oppure
+> il punto medio di un lato.
+
+Serve a una cosa precisa: rendere esprimibili in **interi** sia le geometrie sulle direttrici sia
+quelle sul perimetro, senza dover serializzare l'apotema `HexSize · √3/2` come float arbitrario.
+
+### Pointy-top: non esiste un «lato nord»
+
+In alto e in basso l'esagono ha **vertici**, non lati. Un vocabolario tipo `NorthWall` / `SouthWall`
+descrive una griglia che il progetto non usa.
+
+## Chi decide e chi disegna — `D-127`
+
+```text
+AUTORITÀ              enum dell'asse + offset intero + estremi interi + layer + tipo di muro
+        ↓
+DERIVATO              polilinea di punti, per disegnare e calcolare
+```
+
+> **Float per disegnare e calcolare; interi ed enum per decidere, serializzare e validare.**
+
+Un segmento di geometria **non** è definito come «da questa cella a quella»: i suoi estremi non
+coincidono con i centri delle celle. È la correzione di un'idea precedente — *il centro dell'esagono è
+il vertice della griglia dei muri*, con muri da centro a centro — che è **superata**. Il principio che
+sopravvive è l'altro: la geometria è indipendente dal bordo dell'esagono.
+
+Due conseguenze pratiche:
+
+- **le giunzioni non sono una primitiva.** La geometria è una polilinea di segmenti, e la continuità
+  emerge dai segmenti: non esiste una seconda grammatica che dica quali incroci sono legali;
+- il rifiuto di un gesto illegale ha un **enum di violazione** — fuori asse, lunghezza zero, segmento
+  duplicato, layer non valido, fuori dai limiti editabili — non una stringa libera. Ed è separato dal
+  controllo che segnala tutti i problemi di una collezione: sono due strati diversi.
+
+### `OccupancySurcharge` non è `MoveCost`
+
+L'ingombro produce un **sovrapprezzo separato** dal costo di movimento della cella. La separazione
+serve a un caso concreto: una superficie che cambia in partita non deve cancellare il costo dovuto a
+ciò che sta fisicamente dentro la cella.
+
 ## Le misure sono relative, mai in centimetri
 
 La dimension grammar del contratto (§6) è espressa in frazioni di `C`, non in unità metriche. Non è
@@ -141,6 +199,14 @@ stato è nei blocchi in fondo, **non** in questa frase.
   ancora aperta — e la regola «niente si distingue solo dal colore» la rende una domanda vera, non un
   dettaglio di UI.
 - Il valore del `safe footprint` (§9 del contratto).
+- **Che cosa significa `Height`** — ed è un conflitto vivo, non una lacuna. Il codice
+  (`Source/RefactorTactics/Map/RTHexCellData.h`) lo descrive come quota **per il rendering**, con la
+  logica affidata a `Layer` e agli archi; la spec del multilivello lo dichiara invece quota che
+  **vale per la geometria** — vista, occlusione, accessibilità. La misura sui consumatori reali dà
+  ragione al codice: rendering, bounds, hash di stato e strumenti, e **nessun** consumatore in LOS,
+  pathfinding o combattimento. Va corretta **la fonte falsa**, non fatta la media fra le due — e va
+  fatto prima che qualcuno provi a calcolare una severità di caduta da una differenza di `Height`.
+  Vedi [[Verticalità, layer e cadute|verticalita-e-cadute]].
 
 ## Stato di sviluppo
 

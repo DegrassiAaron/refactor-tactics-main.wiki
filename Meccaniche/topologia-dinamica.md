@@ -70,6 +70,109 @@ Ogni modifica topologica incrementa una revisione/hash usata dal simulatore per 
 
 Per il giocatore la conseguenza è semplice: **quello che vedi cambiare sulla mappa deve cambiare anche nelle regole di percorso e tiro**.
 
+## Gli elementi della mappa non sono oggetti con un bottone
+
+> 🟡 **Progettato, non in partita.** Questa sezione consolida il catalogo *Elementi Interattivi della
+> Mappa* (v0.2) del corpus vault, archiviato in `refactor-tactics-main.vault/docs/_consumati/`. La
+> v0.1 ha porte, ponti e pannelli; il modello generale descritto qui non è costruito.
+
+Il modo sbagliato di modellare una mappa è questo:
+
+```text
+Porta       →  Interagisci
+Generatore  →  Interagisci
+Valvola     →  Interagisci
+```
+
+Un solo verbo per tutto, e la varietà affidata a che cosa quel verbo fa. Il modello scelto è un altro:
+ogni elemento **espone un insieme di verbi**, e ciascuno ha i propri requisiti.
+
+```text
+Porta
+ ├─ Apri        ├─ Forza       ├─ Sovraccarica    ├─ Sigilla
+ ├─ Chiudi      ├─ Scavalca    ├─ Rinforza        └─ Distruggi
+```
+
+La stessa porta produce partite diverse a seconda di chi le sta davanti — e non perché il gioco
+controlli **chi** sia.
+
+### Il nome del personaggio non è mai la chiave
+
+```text
+✅  personaggio o build  →  concede capacità  →  sbloccano verbi
+❌  interazione          →  controlla il nome del personaggio
+```
+
+Le capacità sono etichette — tecnica, ingegneria, forza, fluidi, elettricità, precisione, controllo
+remoto, demolizione, sensori, sicurezza, meccanica — e un personaggio ne possiede diverse.
+
+> ⚠️ **Non si assegnano capacità ambientali a un eroe per analogia.** Prima si guarda qual è la sua
+> meccanica fondamentale, e ci si chiede se quella capacità la rafforza. Le interazioni davvero
+> esclusive di un personaggio devono restare **eccezioni deliberate**: se un elemento importante
+> risponde a uno solo dei quattro, quel personaggio diventa obbligatorio.
+
+### Tre cose diverse decidono che cosa puoi fare
+
+| Dimensione | Da che cosa dipende |
+|---|---|
+| **capacità dell'unità** | chi sei: un ingegnere ripara, chi ha forza sfonda |
+| **squadra e possesso** | di chi è l'elemento: neutrale, tuo, avversario, conteso, bloccato |
+| **stato del mondo** | com'è adesso: spento, acceso, sovraccarico, danneggiato, distrutto |
+
+Vanno tenute separate. Un elemento controllato può offrire verbi diversi al proprietario, a un
+alleato e a un nemico — e comunque **solo quelli che il suo stato attuale consente**.
+
+### Ogni elemento è una macchina a stati
+
+```text
+Generatore
+
+  SPENTO        ─ Avvia ─────────→ ACCESO
+                ─ Sabota ────────→ DANNEGGIATO
+
+  ACCESO        ─ Spegni ────────→ SPENTO
+                ─ Sovraccarica ──→ SOVRACCARICO
+
+  SOVRACCARICO  ─ Stabilizza ────→ ACCESO
+                ─ Cede ──────────→ DISTRUTTO
+```
+
+Le transizioni sono deterministiche, registrate e riproducibili da uno snapshot: nessun elemento della
+mappa cambia stato per una ragione che il replay non sa spiegare.
+
+### Un elemento non risponde solo a chi lo tocca
+
+È la parte che rende la mappa un sistema invece che un arredamento:
+
+```text
+generatore  + acqua        =  generatore bagnato
+            + elettricità  =  corto circuito, arco, sovraccarico
+            + fuoco        =  danno critico
+            + forza        =  danno fisico
+```
+
+Una valvola si apre e si chiude per chiunque; chi ha competenza sui fluidi può regolarne il flusso,
+invertirlo o aumentarne la pressione; chi ha forza può romperla — e una valvola rotta perde in modo
+non controllato.
+
+### La regola delle tre soluzioni
+
+> Ogni ostacolo importante dovrebbe offrire **almeno tre modi sensati** di essere affrontato.
+
+Una porta blindata: aprirla normalmente, scavalcarla con una competenza, sfondarla. Eventualmente una
+combinazione di squadra.
+
+Serve a evitare i personaggi obbligatori e i contenuti morti, e a far sì che la composizione della
+squadra sia una scelta con dei compromessi. È una linea guida: le eccezioni sono ammesse, purché
+deliberate.
+
+### Aprire una porta non apre un prompt
+
+Se un elemento genera una scelta reattiva — una trappola che rileva un passaggio, una torretta che
+acquisisce un bersaglio — passa dal sistema di reazioni esistente, con le sue regole. **Non** diventa
+una pausa perché è successo qualcosa di interessante: la reazione dev'essere prevista dalla
+definizione dell'elemento e dai suoi trigger.
+
 ## Collegamenti
 
 - [[Coperture|coperture]]

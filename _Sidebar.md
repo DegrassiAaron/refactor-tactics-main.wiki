@@ -13,6 +13,7 @@
 * [[Facing e direzionalità|facing-e-direzionalita]]
 * [[Collisioni|collisioni]]
 * [[Status e controllo|status-e-controllo]]
+* [[Super e ultimate|super-e-ultimate]]
 * [[Planning e coordinazione|planning-e-coordinazione]]
 
 ## 🗺️ Campo di battaglia
@@ -22,6 +23,7 @@
 * [[Porte|porte]]
 * [[Ponti|ponti]]
 * [[Topologia dinamica|topologia-dinamica]]
+* [[Verticalità, layer e cadute|verticalita-e-cadute]]
 
 ## 🌊 Ambiente
 * [[Mappa, terreni e ambiente|mappa-terreni-e-ambiente]]
