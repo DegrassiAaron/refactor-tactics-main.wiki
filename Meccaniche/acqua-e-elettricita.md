@@ -57,6 +57,19 @@ L'altra via resta e non è cambiata: **`Wet → Hero.Gadget.LinearDischarge`**, 
 bagnato. Phase è una possibile sorgente di `Wet`, ma il bonus dipende dallo **stato della cella**, non
 dall'identità di chi l'ha applicato — è la proprietà registrata da **D-029**.
 
+> 🔵 **Dal 2026-08-20 il roster non ha più un produttore innato di superficie acqua**, e vale la pena
+> sapere che cosa cambia e che cosa no. Il riallineamento delle competenze elementali (`#995` /
+> `#1006`) ha riportato Phase a un **accesso** all'acqua invece che a una produzione:
+> `Circular Tide` non applica più `Wet`, `Fluid Trail` non lascia più acqua dietro di sé.
+>
+> **La combinazione bagnato → scarica non è morta.** `Pressure Jet` resta la capacità acquatica
+> innata di Phase e continua ad applicare `Wet` al bersaglio: la sinergia con `Linear Discharge`
+> funziona esattamente come prima.
+>
+> Quello che si è perso è la possibilità di **creare pozze dove non ce n'erano**. Oggi la superficie
+> acqua arriva dalla mappa, o da un accesso esterno tipo equipaggiamento. È un costo di gameplay
+> accettato consapevolmente, non una regressione.
+
 ## Cosa deve ricordare il giocatore
 
 - Wet ≠ conduttività.

@@ -85,6 +85,43 @@ ogni situazione, la correzione **non** è dare un costo alla più forte: è dich
 fonderle. Un'azione pesante che non ne dichiara nessuno non è bilanciata in un altro modo — è un
 **difetto di dato**.
 
+## Quattro assi che la parola «condizione» confonde
+
+Un'azione è una definizione con una lista di **effetti atomici** — `Damage`, `Heal`, `Shield`, `Push`,
+`Pull`, `Status`, `DamageReduction`, `SetDoorState`, `SelfReposition`, `CancelDisplacement`,
+`CancelStatus` e poche altre. L'effetto porta poco: che cosa fa, quanto, con quale tag di status e per
+quanto tempo.
+
+La tentazione ricorrente è di appendere all'effetto una «condizione» generica. Sotto quella singola
+parola stanno però **quattro domande diverse**, che nel progetto hanno già quattro proprietari:
+
+| Domanda | Come si chiama | Dove vive |
+|---|---|---|
+| *Chi viene individuato dall'azione?* | targeting / acquisizione | forma, `MovementStyle`, sistema predittivo |
+| *Fra i bersagli acquisiti, chi riceve **questo** effetto?* | instradamento per destinatario | **non esiste ancora** — vedi `Circular Tide` variante `Impact` |
+| *Come cambia un effetto in base allo stato del bersaglio?* | modificatore condizionale | resta un **modificatore del singolo colpo** |
+| *Quando viene valutata l'azione o la reazione?* | trigger, decision boundary, prediction boundary | sistemi Reaction e Predictive |
+
+> **La regola che le tiene separate:** un effetto atomico non deve diventare il contenitore universale
+> di targeting, movimento, reazione, boundary predittivo e interazione col mondo.
+
+Tre esempi reali di che cosa **non** va scritto come condizione sull'effetto:
+
+```text
+"colpisce chi attraversa"       → è MovementStyle = LinearPass       (Passing Blade)
+"se il nemico entra nella cella" → è una Predictive Action            (Intercept Shot)
+"se il bersaglio è bagnato, +8"  → è un modificatore dello stesso hit  (Linear Discharge)
+```
+
+L'ultimo merita una precisazione, perché è quello su cui si sbaglia più spesso: `24 + 8` deve restare
+**un colpo solo**. Trasformarlo in due eventi `Damage` separati cambierebbe il TurnLog, e la combo è
+già eseguibile end-to-end oggi — non serve un framework generico per renderla giocabile.
+
+**Quando si può aggiungere un asse nuovo**, e sono sei condizioni tutte insieme: esiste un consumer
+reale della v0.1; il comportamento non appartiene già a un asse esistente; è verificabile end-to-end;
+ha TurnLog e replay coerenti; non richiede una diramazione per `ActionId` nel core; e non introduce un
+mini-linguaggio arbitrario.
+
 ## Che cosa dichiara un piano
 
 Percorso di movimento · azione principale · reazione (se disponibile) · facing finale · fallback.
@@ -112,9 +149,50 @@ accidentato consumano lo stesso numero. D-117 li separa: i **passi** diranno qua
 rotto **senza** essere più veloce», che oggi non si può dire. Numeri provvisori, banco di prova il
 playtest.
 
-Il legame fra movimento scelto e azione possibile — *un Move lungo toglie precisione* — è **candidato,
-non canone**: il modello corrente dice che il profilo di movimento cambia distanza, rumore ed
-esposizione, e finisce lì. Lo stato è nel blocco `RT-FEAT-ACTION-MOVEMENT-COMPAT` in fondo.
+I due limiti hanno anche un nome: `StepBudget` — *quanto lontano arrivi* — e `MoveBudget` — *quanta
+asperità assorbi*.
+
+### Il legame movimento ↔ azione è deciso, e ha una forma precisa
+
+> 🔵 **Aggiornato il 2026-08-20.** Questo paragrafo diceva che *«un Move lungo toglie precisione»* era
+> **candidato, non canone**, e che il profilo di movimento cambiava solo distanza, rumore ed
+> esposizione. Non è più così: `AE-2` è **chiusa positivamente**, con owner
+> `docs/gameplay/spec-compatibilita-azioni-movimento.md` e feature
+> `RT-FEAT-ACTION-MOVEMENT-COMPAT` — il blocco in fondo dice quanto ne esegue il gioco.
+
+Il profilo di movimento può rendere una skill **normale, ridotta o non pianificabile**. La forma
+scelta non è una matrice abilità × profilo, ma **una soglia**:
+
+```text
+sull'azione   MinStability
+sul profilo   Stability
+
+Stability ≥ MinStability      →  azione normale
+Stability inferiore di 1      →  azione ridotta
+Stability troppo bassa        →  non pianificabile
+```
+
+Il vantaggio è misurato, non estetico: circa **31 interi** al posto di circa **124 celle** di una
+matrice. Pochi dati, monotona, deterministica, e soprattutto leggibile in Planning — perché il
+giocatore vede l'effetto mentre sceglie il movimento.
+
+> 🎯 **In Planning si mostra il risultato, non il delta.** `Range 6 → 4` è leggibile; `−2 range`
+> obbliga a fare un conto per sapere che cosa succede davvero.
+
+**Due cose che il modello tiene fuori dalla baseline**, e conviene sapere perché:
+
+| | |
+|---|---|
+| `ENHANCED` | *«più corri, più forte colpisci»* **non** fa parte della soglia. La soglia degrada, non potenzia |
+| fatti del percorso | celle percorse, dislivello, superfici, hazard attraversati, percorso troncato — si conoscono **dopo** la risoluzione, mentre il profilo si conosce già in Planning. Sono materia di `AE-3`, non di questa decisione |
+
+La distinzione è la ragione per cui il modello resta pianificabile: tutto ciò che decide la legalità
+di un'azione deve essere noto **quando la scegli**.
+
+### I profili non sono ancora entità
+
+`Sneak` · `Move` · `Sprint` · `Withdraw` sono oggi nomi, non oggetti autorabili. Perché il modello
+funzioni devono dichiarare almeno `Id`, `StepBudget`, `MoveBudget` e `Stability`.
 
 ## Conflitti aperti
 
@@ -124,6 +202,16 @@ Da leggere in `docs/DOC_CONFLICT_MATRIX.md` e `docs/OPEN_DECISIONS.md` — **non
 |---|---|
 | `AE-4` | L'**economia delle risorse** è dichiarata in tre posti che non concordano: `ARTUnit` (`MaxEnergy = 100`, `EnergyPerTurn = 25`), il catalogo eroi (risorsa firma per personaggio, cap **4**, ricarica **1**) e il **costo**, che non è nemmeno un campo del catalogo azioni — `EnergyCost` vive su `URTActionData`, il data asset legacy, non su `FRTActionDef`. Il cooldown è a posto; la risorsa no |
 | `D-116` | `Sprint` è **ancora pre-`Blast` nel codice**: D-116 lo riporta nella fase `Move` |
+| `AE-3` | I **fatti del percorso** — celle percorse, dislivello, superfici, hazard, percorso troncato — possono modificare un effetto? Fuori dalla baseline `Stability` finché non è deciso |
+| `AE-5` | `Sneak` non ha ancora `StepBudget`, `MoveBudget`, `Stability`, rumore né svantaggi dichiarati |
+| `AE-6` | `Wait` restituisce risorsa firma? Oggi non concede **nulla** in automatico: né armatura, né precisione, né furtività, né bonus di reazione |
+| `AE-7` | `Dash + Attack + Move` è illegale come regola generale, perché `Dash` e `Move` competono sullo stesso slot. Resta registrata come **possibile eccezione dichiarata nel kit** di un eroe, con un costo suo |
+| `FAC-12` | Il **pivot** consuma Movement Point? Oggi no: il budget di rotazione è in **step**, separato. Owner `#339` |
+
+> ⚠️ **Un buco senza owner, dichiarato.** Oggi `Sprint` nega la reazione **quando viene eseguito**, e
+> l'esecuzione avviene nella fase `Dash`. Ma `D-116` sposta `Sprint` dopo il `Blast`: aspettare
+> l'esecuzione per negare la reazione diventerebbe **troppo tardi**. La domanda — *il costo si applica
+> al piano o all'esecuzione?* — non ha ancora un identificativo in `OPEN_DECISIONS.md`.
 
 ## Stato di sviluppo
 

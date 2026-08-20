@@ -62,21 +62,29 @@ Tre effetti in un'azione sola, senza attesa fra un uso e l'altro. È la tua azio
 raramente la usi per il danno.
 
 ### Circular Tide
-**Area di supporto** · cura 18 agli alleati · applica **bagnato** ai nemici · gittata 4 · raggio 1 ·
-attesa 2 turni
+**Area di supporto** · cura 18 agli alleati · gittata 4 · raggio 1 · attesa 2 turni
 
-Colpisce alleati e nemici nella stessa area con effetti opposti: è il motivo per cui la tua squadra
-può permettersi di stare vicina.
+Tiene in piedi la squadra quando sta vicina, e non fa altro: è una cura ad area, non un'azione a
+doppio effetto.
 
-*In sviluppo*: la parte che distingue alleati e nemici dentro la stessa area non è ancora completa.
+> 🔵 **Cambiata il 2026-08-20, e questa scheda diceva il contrario.** Fino al riallineamento delle
+> competenze elementali (`#995` / `#1006`) `Circular Tide` applicava anche **bagnato** ai nemici
+> nell'area. Non più: la base cura e basta. Il test lo dice per nome —
+> `TideHealsWithoutWetting` ha sostituito `TideHealsAlliesWetsEnemies`, e la sostituzione è
+> deliberata, perché il vecchio raccontava un contratto che non vale più.
+>
+> **Per bagnare un bersaglio ti resta `Pressure Jet`**, che è la capacità acquatica innata di Phase e
+> non è cambiata.
 
 ### Fluid Trail
-**Scatto** · 3 celle · lascia acqua lungo il percorso · attesa 2 turni
+**Scatto** · 3 celle · attesa 2 turni
 
-Cambi posizione e prepari il campo con la stessa azione. Se il percorso è bloccato lo scatto si
-ferma dov'è arrivato invece di annullarsi.
+Uno scatto lineare, e nient'altro: occupa lo slot movimento, non quello principale. Se il percorso è
+bloccato lo scatto si ferma dov'è arrivato invece di annullarsi.
 
-*In sviluppo*: l'acqua creata lungo il percorso non è ancora completa; il movimento sì.
+> 🔵 **Cambiata il 2026-08-20.** Questa scheda diceva che lasciava **acqua lungo il percorso**, e che
+> quella parte era «in sviluppo». Non è in sviluppo: è stata **tolta** dallo stesso riallineamento che
+> ha cambiato `Circular Tide`. Oggi non produce superficie, e la lista dei suoi effetti è vuota.
 
 ### Mist Veil
 **Preparazione** · fumo di raggio 1 · attesa 3 turni

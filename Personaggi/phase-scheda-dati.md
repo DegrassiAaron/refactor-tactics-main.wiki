@@ -200,7 +200,7 @@ Fa tre cose con una sola azione leggibile: danno leggero, spostamento e setup. I
 
 #### Descrizione
 
-Circular Tide è l'AoE di supporto di Phase. A range 4 e raggio 1, cura 18 agli alleati e applica `Wet` ai nemici per 1 turno.
+Circular Tide è l'AoE di supporto di Phase. A range 4 e raggio 1, cura 18 agli alleati — e **non applica altro**.
 
 | Campo | Valore |
 | --- | --- |
@@ -215,22 +215,44 @@ Circular Tide è l'AoE di supporto di Phase. A range 4 e raggio 1, cura 18 agli 
 | Control Strength | 0 |
 | Durata (turni) | 1 |
 | Loss/Contact Policy | Fallback.AttackCell |
-| Interazione terreno | Cura 18 agli alleati e applica Wet ai nemici |
+| Interazione terreno | Cura 18 agli alleati; nessun `Wet` nella base |
 | Gameplay Tags | `Ability.Support.AOE.Water` |
 | Implementation Status | PARTIAL |
 | Data Status | CANONICAL |
 
-> Resolver ally/enemy differenziato nella stessa AoE è limite dichiarato.
+> 🔵 **Corretto il 2026-08-20 — questa scheda descriveva un'abilità che non esiste più.** Il
+> riallineamento delle competenze elementali (`#995` / `#1006`) ha tolto il `Wet` dalla base, e il
+> test è stato rinominato apposta: `RefactorTactics.Heroes.Phase.TideHealsWithoutWetting` sostituisce
+> `TideHealsAlliesWetsEnemies`.
 
 #### Uso tattico e limiti
 
-La specifica è `PARTIAL` perché il resolver corrente non differenzia ancora pienamente effetti alleati/nemici nella stessa AoE. Le varianti scelgono fra più cura (`Healing`) o più controllo (`Impact`).
+**Il limite dichiarato è cambiato di natura.** La scheda diceva `PARTIAL` perché il resolver non
+differenziava effetti alleati e nemici nella stessa area — e quel problema, per la **base**, non
+esiste più: la base ha un solo effetto e un solo destinatario.
+
+Il gap resta **sulle varianti**, e solo su una:
+
+| Variante | Che cosa chiede |
+|---|---|
+| `Healing` | cura 24, un effetto solo → nessun problema di instradamento |
+| `Impact` | cura 10 **agli alleati** e Push 1 **ai nemici** → due effetti, due destinatari diversi |
+
+`FRTActionEffectSpec` non ha oggi un campo che dica *a chi* va un singolo effetto. Se `Impact` deve
+davvero risolvere così, quello è un **gap reale di instradamento per effetto** — non un limite
+generico dell'area. Va verificato come le varianti entrano nel runtime prima di trattarlo come una
+feature nuova.
 
 ### Fluid Trail
 
 #### Descrizione
 
-Fluid Trail è un Dash lineare di 3 celle che dovrebbe lasciare acqua lungo il percorso. Il movimento è la parte già rappresentata; la creazione dinamica dell'acqua lungo il path resta parziale.
+Fluid Trail è un Dash lineare di 3 celle. Occupa lo **slot movimento**, ha `MovementStyle = LinearDash`, e la sua lista di effetti è **vuota**.
+
+> 🔵 **Corretto il 2026-08-20.** Questa scheda diceva che l'abilità «dovrebbe lasciare acqua lungo il
+> percorso» e che la creazione «resta parziale». La creazione dell'acqua non è parziale: è stata
+> **rimossa** da `#1006`, insieme al `Wet` di `Circular Tide`, per riallineare Phase a un accesso
+> all'acqua invece che a una produzione.
 
 | Campo | Valore |
 | --- | --- |
@@ -245,7 +267,7 @@ Fluid Trail è un Dash lineare di 3 celle che dovrebbe lasciare acqua lungo il p
 | Control Strength | 0 |
 | Durata (turni) | 0 |
 | Loss/Contact Policy | Fallback.Stop |
-| Interazione terreno | Dash 3 e crea acqua lungo il percorso |
+| Interazione terreno | Dash 3; **non** crea superficie acqua |
 | Gameplay Tags | `Ability.Mobility.Dash.Water` |
 | Implementation Status | PARTIAL |
 | Data Status | CANONICAL |
@@ -361,7 +383,7 @@ Per la v0.1 il workbook assegna agli eroi il **catalogo generico canonico**: var
 
 | Variant_ID | Nome | Vantaggio | Svantaggio | Incompatibile_Con | Specializzazione | Implementation_Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `Hero.Phase.CircularTide.Healing` | Marea curativa | Cura 24 invece di 18 | Non applica Wet ai nemici | `Hero.Phase.CircularTide.Impact` | Support | CANONICAL |
+| `Hero.Phase.CircularTide.Healing` | Marea curativa | Cura 24 invece di 18 | ~~Non applica Wet ai nemici~~ — svantaggio **decaduto**: la base non lo applica più | `Hero.Phase.CircularTide.Impact` | Support | CANONICAL |
 | `Hero.Phase.CircularTide.Impact` | Marea d'urto | Applica Push 1 ai nemici | Cura solo 10 | `Hero.Phase.CircularTide.Healing` | Control | CANONICAL |
 
 ## Talenti

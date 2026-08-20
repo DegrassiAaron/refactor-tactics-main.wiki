@@ -180,9 +180,17 @@ stesso momento.
 - **Withdraw** — il ripiegamento breve dopo una sorveglianza. **Non si sceglie**: te lo impone l'Overwatch,
   ed è la ragione per cui chi sorveglia non può anche scattare — il posto del movimento è già preso.
 
-Oggi il profilo cambia **distanza, rumore ed esposizione**, e nient'altro: puoi sprintare e sparare con la
-stessa precisione con cui spari da fermo. Se debba cambiare anche *quali abilità restano disponibili* è una
-domanda aperta, non una regola in attesa di essere implementata.
+**In partita, oggi**, il profilo cambia distanza, rumore ed esposizione e nient'altro: puoi sprintare e
+sparare con la stessa precisione con cui spari da fermo.
+
+**Come regola, no.** La domanda *«il movimento deve cambiare anche quali azioni restano disponibili?»*
+è stata **decisa di sì**, e questo paragrafo diceva il contrario di ciò che dice il punto su `Sprint`
+qui sopra. La forma scelta è una soglia: ogni azione dichiara quanta stabilità le serve, ogni profilo
+dichiara quanta ne concede, e sotto quella soglia l'azione arriva **ridotta** o **non pianificabile**.
+
+Vedrai l'effetto mentre scegli, non dopo: cambiando movimento, le abilità si aggiornano subito e la
+scheda mostra il valore risultante — `gittata 6 → 4`, non `−2`. I numeri e la forma esatta sono nella
+[[scheda dati|azioni-e-movimento-scheda-dati]].
 
 I numeri sono ancora da playtestare, e quelli di **Sneak** non esistono affatto: il profilo ha un nome e non
 ha un budget.
