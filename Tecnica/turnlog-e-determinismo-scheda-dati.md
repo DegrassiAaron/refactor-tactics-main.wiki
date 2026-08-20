@@ -15,7 +15,7 @@
 | Architettura del codice, confini fra logica e presentazione | `docs/technical/architecture/architettura-codice.md` |
 | Simulazione esagonale, snapshot, hash | `docs/technical/systems/h6-hex-sim-spec.md` |
 | Modalità di test e automazione | `docs/technical/tooling/test-automatico-unreal.md` |
-| Corpus di test del determinismo | `docs/technical/runbooks/qa-prompt-terminal-a-determinismo.md` |
+| Corpus di test del determinismo | `docs/product/piano-canonico-mvp.md` — il runbook che li elencava è stato **cancellato** con `D-178`; i test restano, e sono in `Source/` |
 | Verifier, invarianti di ri-simulazione | `docs/technical/piano-riduzione-hotspot.md` |
 | Decisioni live nel TurnLog | `docs/decisions/adr-0004-finestre-di-reazione.md` §3 |
 
@@ -152,5 +152,4 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 - `docs/technical/architecture/architettura-codice.md`
 - `docs/technical/systems/h6-hex-sim-spec.md`
 - `docs/technical/tooling/test-automatico-unreal.md`
-- `docs/technical/runbooks/qa-prompt-terminal-a-determinismo.md`
 - `docs/decisions/adr-0004-finestre-di-reazione.md`

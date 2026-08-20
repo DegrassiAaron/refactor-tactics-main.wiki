@@ -83,7 +83,7 @@ A differenza di `Guard`, `Brace` protegge la **persona** e non un lato: regge an
 > `Brace` recupera e passa avanti.
 >
 > ⚔️ **E sullo spostamento la differenza c'è, da oggi.** La variante d'arma **Impact** porta la spinta di
-> [[Phase]] da una cella a **due**, e a quella distanza `Guard` **cede** mentre `Brace` **regge**: è la
+> [[Phase\|phase]] da una cella a **due**, e a quella distanza `Guard` **cede** mentre `Brace` **regge**: è la
 > situazione in cui la seconda mostra il proprio mestiere. Chi non monta Impact spinge di una cella sola, e
 > lì le due difese danno lo stesso esito sullo spostamento — la scelta torna a giocarsi sul danno.
 >
@@ -96,7 +96,7 @@ A differenza di `Guard`, `Brace` protegge la **persona** e non un lato: regge an
 > default d'equipaggiamento all'ingresso in campo, quindi Phase entra con Impact e la spinta di due celle
 > è quella che il giocatore vede davvero.
 >
-> ⏳ **Un limite resta, ed è dichiarato**: due eroi su quattro — [[Gadget]] e [[Wraith]] — entrano ancora
+> ⏳ **Un limite resta, ed è dichiarato**: due eroi su quattro — [[Gadget\|gadget]] e [[Wraith\|wraith]] — entrano ancora
 > **senza** equipaggiamento, perché il gadget che il catalogo assegna loro non esiste in v0.1 (uno è un
 > effetto passivo che il motore non sa ancora esprimere, l'altro dipende dalla conoscenza parziale). Non
 > gli è stato dato un ripiego: meglio una lacuna visibile di un default che nessuno ha scelto.

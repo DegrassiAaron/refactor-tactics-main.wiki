@@ -57,7 +57,7 @@ L'infografica qui sopra è una vista d'insieme, e su **tre** punti semplifica in
 
 | L'immagine dice | La regola è |
 |---|---|
-| «Snap alla griglia esagonale — allineamento perfetto, sempre» | **Un muro non deve seguire il perimetro dell'esagono.** Un edificio ha angoli a 90° e stanze rettangolari; la griglia si sovrappone alla geometria, non viceversa — vedi [[Griglia e geometria|griglia-e-geometria]] |
+| «Snap alla griglia esagonale — allineamento perfetto, sempre» | **Un muro non deve seguire il perimetro dell'esagono.** Un edificio ha angoli a 90° e stanze rettangolari; la griglia si sovrappone alla geometria, non viceversa — vedi [[Griglia e geometria\|griglia-e-geometria]] |
 | «Pivot centrato» | Il pivot è **in basso al centro** per gli oggetti che stanno *dentro* una cella, e al **centro del bordo** per quelli che stanno *fra* due celle |
 | «Niente sbordo oltre il volume cella» | Vale solo per gli oggetti legati a una cella. Una **copertura o una porta stanno sul bordo**, che appartiene a due celle: sporgono da entrambe, ed è corretto |
 
