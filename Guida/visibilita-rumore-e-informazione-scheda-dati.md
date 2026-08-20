@@ -55,7 +55,64 @@ specializzato: è fuori dalla v0.1, e confondere le due cose reintrodurrebbe dal
 livelli che `D13` ha tolto dalla porta.
 
 Il raggio si misura in **costo di propagazione**, non in linea d'aria. L'attacco è l'unica eccezione:
-rivela almeno la **direzione**.
+rivela almeno la **direzione**. Area e direzione sono **due assi separati**: due eventi con la stessa
+ampiezza di incertezza possono avere direzioni diverse.
+
+### Il rumore nasce da fatti risolti, mai da intenzioni
+
+> 🟡 Da un consolidamento vault del 2026-08-20, archiviato in
+> `refactor-tactics-main.vault/docs/_consumati/`.
+
+Chi produce l'evento sonoro deve leggere ciò che la simulazione ha **davvero prodotto** — non il piano
+dichiarato, non i waypoint, non la destinazione futura, non l'anteprima.
+
+La conseguenza si vede nel caso in cui il percorso si interrompe:
+
+```text
+pianificato   A → B → C → D
+risolto       A → B → C, poi fermata
+
+rumore in B   sì
+rumore in C   sì
+rumore in D   NO
+```
+
+Una cella mai raggiunta non fa rumore. Vale già oggi che il gioco è offline, e serve a preparare la
+privacy della rete invece di doverla aggiungere dopo.
+
+> Per un futuro **trasferimento** la grammatica cambia di conseguenza: un rumore alla partenza e uno
+> all'arrivo, **mai** un percorso fittizio nel mezzo.
+
+### Il contatto acustico non è l'ultimo contatto noto
+
+Sono due tipi diversi, e vanno tenuti separati:
+
+| | Che cos'è | Che cosa porta |
+|---|---|---|
+| **ultimo contatto noto** | memoria **visiva**, basata sull'identità | id stabile dell'unità, cella, turno |
+| **contatto acustico** | memoria **sonora**, senza identità | consapevolezza incerta, area plausibile, direzione facoltativa |
+
+Il rumore di base non identifica nessuno, quindi non può usare una struttura costruita attorno a un
+identificativo. Nel record avversario non entrano mai l'unità sorgente, la cella esatta d'origine,
+l'abilità o il bersaglio.
+
+**La memoria acustica non insegue.** Dopo il suono la sorgente può spostarsi, e il contatto **resta
+dov'era**: registra che qualcosa è successo lì, non chi lo ha fatto né dove sia adesso.
+
+> ⚠️ La memoria visiva dura **1 turno**. Non è detto che quella acustica debba durare altrettanto: se
+> serve un valore diverso è un dato di bilanciamento nuovo, con un proprietario e una decisione — non
+> un'eredità automatica.
+
+### Un record vuoto è già informazione
+
+Se una squadra non ha sentito niente, non riceve un record **redatto o vuoto**: non riceve nulla.
+L'esistenza stessa del record direbbe *è successo qualcosa che non puoi sapere*.
+
+Il filtro va applicato **quando il dato viene costruito**, non dopo aver già spedito i campi vietati.
+
+E il registro del turno resta **uno solo**: canonico e indipendente dall'osservatore. Non esiste un
+registro per squadra; la privacy vive nella **vista**. La proprietà che lo verifica è precisa — stesso
+hash canonico, e intanto una squadra vede un contatto e l'altra zero.
 
 ## Il perimetro della v0.1, dichiarato
 

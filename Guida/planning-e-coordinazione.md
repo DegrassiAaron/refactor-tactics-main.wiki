@@ -45,6 +45,69 @@ cui tutti agiscono insieme.
 I ghost sono presentazione: non decidono nulla e usano lo stesso percorso e lo stesso snapshot del simulatore,
 per non diventare una seconda versione delle regole.
 
+#### Che cosa mostra davvero un ghost
+
+> 🟡 Il resto di questa sezione viene dal consolidamento *Ghost Mode / Planning Preview* del corpus
+> vault del 2026-08-19, archiviato in `refactor-tactics-main.vault/docs/_consumati/`.
+
+Non «dove sarà quell'unità». Un ghost è:
+
+> **la rappresentazione di una dichiarazione, con il grado di certezza deducibile dalle sole
+> informazioni che hai il diritto di avere.**
+
+La differenza si sente leggendola al contrario: *se il piano resta valido, questo è ciò che l'unità
+**proverà** a fare*. Un ghost non promette niente.
+
+**Una copia intera per unità, non quattro.** Con più unità e quattro fasi, disegnare un personaggio
+completo per ogni fase riempie lo schermo di sé stesso. La copia piena sta dove serve leggerla — di
+solito il punto d'arrivo — e il resto del percorso è fatto di segni compatti:
+
+```text
+REALE ●
+       ╲
+        · · · ◆ Dash
+               ╲
+                ──────►  bersaglio del Blast
+                 ╲
+                  · · · · ◇  copia piena, finale
+                              ↳ orientamento finale
+```
+
+Una modalità di dettaglio può sempre mostrare di più su richiesta: la regola vale per la vista
+normale, non per tutte.
+
+**L'orientamento può cambiare fra una fase e l'altra.** Un'azione può girare l'unità prima di
+risolversi, quindi la direzione dello scatto, quella dello sparo e quella finale possono essere tre
+direzioni diverse. Un ghost che ne mostrasse una sola per tutto il turno racconterebbe un turno più
+semplice di quello che accade.
+
+**La reazione non è una quinta fase.** Sta su un ramo a parte, non in coda alle altre:
+
+```text
+[Prep] [Dash] [Blast] [Move]
+             ╲
+              ⚡ reazione?
+```
+
+#### La regola di privacy, e il modo in cui si verifica
+
+Un ghost può dipendere **solo** da stato pubblico, dal tuo stato, dagli intenti autorizzati della tua
+squadra e dalla conoscenza che la squadra ha legittimamente. Mai da un intento nemico nascosto, da una
+posizione futura non osservabile o da un esito precalcolato che tu non potresti conoscere.
+
+C'è una formulazione operativa che rende la regola verificabile invece che pia:
+
+> **Stessa conoscenza autorizzata ⇒ stesso ghost.**
+
+Due giocatori che sanno le stesse cose devono vedere esattamente la stessa anteprima. Se uno dei due
+vede qualcosa di diverso, quella differenza **è** il segreto che trapela — anche se nessuno ha scritto
+da nessuna parte il dato nascosto.
+
+> ⚠️ **Non è nebbia di guerra.** La mappa la conosci tutta; quello che cambia è *chi sa cosa* sulle
+> unità e sugli eventi. Per questo i ghost non sono tutti uguali: quello di un piano — tuo o di un
+> alleato — è una cosa; il segno che deriva da un'informazione parziale su un nemico è un'altra; e un
+> rumore produce un'**area plausibile**, non una posizione.
+
 ### Label e ping
 
 Bersagli e intenti si comunicano con label e ping sulla mappa, senza dover descrivere a voce una posizione.

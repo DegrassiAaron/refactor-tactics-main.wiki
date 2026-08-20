@@ -69,6 +69,26 @@ quelle dipinte a mano. Un rebake non cancella il tuo lavoro manuale.
 > ⏳ **Non esiste ancora**: una griglia di lavoro che mostri **dove non ci sono celle** — oggi si vede solo
 > ciò che già esiste, e sul bordo della mappa si disegna al buio ([#622](https://github.com/DegrassiAaron/refactor-tactics-main/issues/622)).
 
+#### Tre regole del gesto, e nessuna delle tre è cosmetica
+
+> 🟡 Da un consolidamento vault del 2026-08-17, archiviato in
+> `refactor-tactics-main.vault/docs/_consumati/`.
+
+**Un gesto, un annulla.** Vale già per la pennellata di Paint, e vale per il disegno di un muro: premere,
+trascinare e rilasciare è **una** transazione, non cinquanta. Uno strumento che ne apre una per ogni
+movimento del mouse rende `Ctrl+Z` inutilizzabile.
+
+**Il ghost mostra la legalità, non la decide.** Mentre trascini, l'anteprima ti dice se il segmento è
+valido — e lo chiede allo stesso validatore che accetterà o rifiuterà il commit. Se il ghost avesse
+regole proprie, ci sarebbero due grammatiche e un giorno divergerebbero.
+
+**Lo snap viene dalla grammatica.** Le direttrici su cui il segmento si aggancia sono quelle della
+geometria e dei layer, non una lista curata a parte.
+
+> ⚙️ **`L_DevSandbox.umap` è un file binario.** Prima di modificarlo serve una *lease* dichiarata
+> (`D-139`): un solo detentore alla volta, deciso da una persona. I `.umap` e gli `.uasset` non si
+> fondono a tre vie come il testo, e fare finta di sì significa perdere lavoro.
+
 ---
 
 ## 2. Costruire una situazione
@@ -157,6 +177,34 @@ Per la stessa ragione non esisterà un punteggio unico che decide: un valore sen
 che lo compone non è una misura, è un'opinione con i decimali.
 
 ---
+
+## Quanto è maturo lo strumento
+
+> 🟡 Scala di maturità dal consolidamento vault del 2026-08-17. Non è un impegno di roadmap.
+
+> ⚠️ **`TD 0.1` non è la `v0.1` di RefactorTactics.** Sono due numerazioni indipendenti che si
+> somigliano, ed è l'equivoco più facile da fare leggendo questa tabella.
+
+| Stadio | Il designer può | Dove siamo |
+|---|---|---|
+| **TD 0.1** | aprire una mappa canonica, disegnarla, caricare ed eseguire uno scenario, vedere gli errori | quasi chiuso — restano i residui elencati sopra |
+| **TD 0.2** | creare uno scenario **senza scrivere JSON** | Scenario Composer |
+| **TD 0.3** | configurare una variante di abilità **senza toccare il dato di produzione** | Skill Workbench |
+| **TD 0.4** | legare una variante agli scenari e leggere il confronto con la baseline | futuro |
+| **TD 0.5** | farsi spiegare **con dati veri** perché un percorso, un bersaglio o una copertura sono validi | `#711` · `#695` |
+| **TD 0.6** | trasformare una sessione registrata in uno scenario modificabile | manca la conversione |
+| **TD 0.7** | confrontare varianti a lotti, con metriche derivate dal TurnLog | `E43` · `#776` |
+| **TD 0.8** | sapere **quali scenari** una modifica impatta | futuro |
+| **TD 0.9** | promuovere una variante a produzione con un gate esplicito | futuro |
+
+Il punto della scala non è la numerazione: è che il Tactical Designer **non parte da zero**. Celle,
+strumenti, viste per piano, grammatica geometrica, occupancy, bake, validazione, raggiungibilità,
+harness degli scenari e TurnLog esistono già. Il lavoro corrente è chiudere il ciclo fra pezzi che ci
+sono, non costruirne di nuovi.
+
+> Quando arriverà la sonda del movimento (`#711`), riuserà il servizio di raggiungibilità del runtime.
+> **Non un secondo Dijkstra**: una seconda implementazione dello stesso calcolo è il modo più rapido
+> per far dire all'editor una cosa e alla partita un'altra.
 
 ## Le due tavole di design
 

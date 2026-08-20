@@ -20,6 +20,53 @@ Le azioni possono usare forme diverse, per esempio:
 
 La forma decide quali celle o unità possono essere coinvolte.
 
+## Il fuoco amico esiste
+
+E non è un'eccezione da evitare: è una conseguenza del fatto che le aree colpiscono **celle**, non
+squadre. Due scenari lo verificano già in partita — uno di essi si chiama, per esteso, *lo splash
+colpisce gli alleati ma non chi lo lancia*.
+
+La regola generale non è «puoi sparare a un compagno». È più precisa:
+
+| | Che cosa vuol dire |
+|---|---|
+| **Nessuno** | gli alleati non vengono toccati, mai |
+| **Collaterale** | non puoi **scegliere** un alleato come bersaglio, ma può finire dentro l'effetto |
+| **Pieno** | l'abilità può coinvolgere gli alleati deliberatamente, secondo le proprie regole |
+
+Per gli attacchi offensivi la baseline è **collaterale**, e la tabella di quando si applica è la parte
+che cambia le decisioni:
+
+| Situazione | Un alleato può prendersela? |
+|---|---|
+| attacco a bersaglio singolo | **no** — non puoi selezionarlo |
+| linea, cono, area, perforante, esplosione | **sì**, se è dentro |
+| fuoco, acqua, elettricità dell'ambiente | **sì** — l'ambiente non guarda la squadra |
+| spinte e trazioni | dipende dall'abilità |
+| collisione durante un movimento | **no**, nessun danno |
+| un alleato che entra nella zona di Overwatch | **non** fa scattare il colpo |
+| ma un colpo di Overwatch già partito | **sì**, può prenderlo di striscio |
+
+> ⚠️ **Il danno collaterale è pieno.** Un alleato colpito prende il **100%** dell'effetto dichiarato,
+> non una versione dimezzata. Se un'abilità vuole essere più gentile con la propria squadra deve
+> dichiararlo lei.
+
+### Il gioco ti avverte, e ti lascia farlo lo stesso
+
+Se in pianificazione un tuo compagno risulta dentro l'area, ricevi un avviso — **non un blocco**.
+A volte colpirlo è la scelta giusta, e il gioco non è nella posizione di saperlo.
+
+L'avviso porta con sé la propria certezza, con le stesse tre gradazioni del resto della
+pianificazione: **confermato** se discende dallo stato e dalle regole; **previsto** se dipende dai
+piani della tua squadra; **incerto** se dipende da eventi futuri o da conflitti non ancora risolti.
+
+E non diventa mai più preciso di così: usare il piano avversario per raffinare l'avviso
+significherebbe leggerlo.
+
+> Durante la risoluzione l'impatto guarda **dove sono le cose in quel momento**. Se qualcuno spinge un
+> tuo alleato dentro la traiettoria di un tuo colpo già partito, quel colpo lo prende — e il registro
+> del turno spiega la catena, spinta inclusa.
+
 ## Linea di vista e coperture
 
 La mappa può bloccare visione e tiro. Le coperture sono **direzionali**: conta da quale lato arriva l'attacco.
