@@ -70,7 +70,7 @@ La zona che sorvegli **deriva dal tuo orientamento**: non scegli una direzione d
 verso cui guardi. Chi arma la guardia decide dove guardare **orientandosi**, e non può girarsi di 180° per
 consumare l'opportunità che stava aspettando dall'altra parte.
 
-![Come il facing controlla l'area e le opportunità di Overwatch](../images/wiki/gameplay/20_facing-overwatch-reaction.png)
+![Come il facing controlla l'area e le opportunità di Overwatch](images/wiki/gameplay/20_facing-overwatch-reaction.png)
 
 Tre cose che il diagramma rende esplicite:
 

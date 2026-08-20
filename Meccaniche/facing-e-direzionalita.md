@@ -37,7 +37,7 @@ lati**. Il lato verso cui guardi è il `FRONT`; gli altri cinque si contano in s
 | 4 | `REAR LEFT` | |
 | 5 | `FRONT LEFT` | |
 
-![Le sei direzioni relative attorno al bersaglio](../images/wiki/gameplay/19_facing-direzione-relativa.png)
+![Le sei direzioni relative attorno al bersaglio](images/wiki/gameplay/19_facing-direzione-relativa.png)
 
 Le quattro direzioni non frontali restano **distinte**: non esiste un generico «fianco». Un'abilità o una
 difesa può **raggruppare** i lati che le servono — uno scudo largo può coprire `{5, 0, 1}`, un colpo alle
@@ -95,7 +95,7 @@ Durante il movimento guardi sempre **nella direzione dell'ultimo passo che hai f
 tiene sotto Overwatch e scatta a metà tragitto, il lato che gli offri è quello di *quel* momento, non quello
 in cui finirai. Girarti alla fine non cambia ciò che è già successo.
 
-![Il loop del movimento: passo, aggiornamento del facing, Decision Boundary](../images/wiki/gameplay/18_facing-move-microstep-pivot.png)
+![Il loop del movimento: passo, aggiornamento del facing, Decision Boundary](images/wiki/gameplay/18_facing-move-microstep-pivot.png)
 
 Due conseguenze che si leggono nel diagramma: un passo **bloccato** non ti gira — se provi a entrare dove non
 puoi, resti come sei — e la correzione finale avviene **dopo** l'ultimo passo, quindi non cambia
@@ -116,7 +116,7 @@ inizio round        eredita il facing finale del round precedente
 fine round          quel facing resta, ed è quello con cui inizi il round dopo
 ```
 
-![Il ciclo di vita del facing, dal planning alla persistenza](../images/wiki/gameplay/17_facing-lifecycle-turno.png)
+![Il ciclo di vita del facing, dal planning alla persistenza](images/wiki/gameplay/17_facing-lifecycle-turno.png)
 
 Il `Move` è l'ultima fase volontaria: il facing con cui **chiudi** il round è quindi una scommessa su dove
 arriverà la minaccia nel round successivo. È la stessa forma di impegno anticipato dell'Overwatch armato — se
@@ -186,7 +186,7 @@ round successivo.
 Vale la regola generale della pianificazione: vedi le intenzioni della **tua** squadra, mai quelle avversarie.
 L'orientamento che un avversario ha **assunto** è visibile perché è una posa; quello che *intende* assumere no.
 
-![Chi vede cosa: intent team-only, stato pubblico, last-known](../images/wiki/gameplay/22_facing-privacy-team-only.png)
+![Chi vede cosa: intent team-only, stato pubblico, last-known](images/wiki/gameplay/22_facing-privacy-team-only.png)
 
 Se un nemico esce dalla tua linea di vista, l'ultimo orientamento che gli hai visto resta come **ricordo**: non
 si aggiorna di nascosto mentre non lo vedi.

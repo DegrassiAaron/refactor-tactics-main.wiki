@@ -165,7 +165,7 @@ che lo compone non è una misura, è un'opinione con i decimali.
 > due workspace, non ciò che l'editor esegue oggi — per quello valgono il testo qui sopra e i blocchi
 > in fondo. Nessun difetto di resa: si leggono per intero.
 
-![Map Editor: capacità, workspace esagonale, flusso di authoring, editing di celle ed edge, overlay e validazioni](../images/wiki/technical/32_map-editor-design-pdr.png)
+![Map Editor: capacità, workspace esagonale, flusso di authoring, editing di celle ed edge, overlay e validazioni](images/wiki/technical/32_map-editor-design-pdr.png)
 
 Il riquadro più utile è quello in basso a destra: l'elenco delle **validazioni** — `Duplicate CellId`,
 cella referenziata mancante, transizione invalida, edge duplicato o incoerente, layer non valido,
@@ -177,9 +177,9 @@ E la nota in fondo alla tavola è la stessa regola del §0, scritta da chi ha di
 *«l'editor non implementa regole di gioco; tutte le query usano gli stessi servizi runtime su stato
 provvisorio»*.
 
-![Map Editor — UML](../images/wiki/technical/33_map-editor-uml-pdr.png)
+![Map Editor — UML](images/wiki/technical/33_map-editor-uml-pdr.png)
 
-![Scenario Composer: concetti, flusso di composizione, modello dati, varianti e separazione mappa/scenario](../images/wiki/technical/34_scenario-composer-design-pdr.png)
+![Scenario Composer: concetti, flusso di composizione, modello dati, varianti e separazione mappa/scenario](images/wiki/technical/34_scenario-composer-design-pdr.png)
 
 Qui il concetto che regge tutto è la **separazione fra mappa e scenario**: la Tactical Map è
 immutabile e ha la propria `Revision`; lo scenario è mutabile e ha la sua. È la ragione per cui uno
@@ -191,7 +191,7 @@ scenario può dichiarare *«le celle che cambia rispetto all'arena»* senza tocc
 > contraddicono necessariamente — la seconda potrebbe essere il formato di domani. Ma **non è deciso**,
 > e questa pagina non lo dichiara.
 
-![Scenario Composer — UML](../images/wiki/technical/35_scenario-composer-uml-pdr.png)
+![Scenario Composer — UML](images/wiki/technical/35_scenario-composer-uml-pdr.png)
 
 ## Dove guardare
 

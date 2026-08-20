@@ -4,7 +4,7 @@
 
 Il **Graybox Toolkit** è il linguaggio con cui si costruiscono e si validano le mappe **prima** dell'arte finale. Non è arte provvisoria: è un **contratto**, e quel contratto sopravvive all'arte che lo sostituirà.
 
-![Il kit graybox: scala di riferimento, kit base, regole e roadmap](../images/wiki/core/24_graybox-toolkit-overview.png)
+![Il kit graybox: scala di riferimento, kit base, regole e roadmap](images/wiki/core/24_graybox-toolkit-overview.png)
 
 ## Perché esiste
 
@@ -65,7 +65,7 @@ E l'**ingombro dell'unità** indicato — `1,10–1,20 m` — è la misura del c
 
 ## Architettura — una proposta, non il codice di oggi
 
-![Proposta di architettura per il toolkit graybox](../images/wiki/technical/25_graybox-toolkit-architettura-proposta.png)
+![Proposta di architettura per il toolkit graybox](images/wiki/technical/25_graybox-toolkit-architettura-proposta.png)
 
 > 🔴 **Questo diagramma descrive un'architettura che non esiste ancora.** Delle classi che nomina, **una sola** è reale (`FRTCellId`); due esistono con un altro nome, e le altre nove — validator, catalogo prototipi, assembler, asset contract — **non sono in `Source/`**.
 >

@@ -87,9 +87,9 @@ sola: *un arco percorribile non implica LOS; una cella visibile non implica targ
 Ognuno ha il proprio contratto e il proprio **reason code** per ogni esito negativo: è quello che
 permette a un rifiuto di dire *perché*, invece di limitarsi a essere un rifiuto.
 
-![LOS, Targeting e Trajectory: tre servizi distinti sopra lo stesso MapState, con i rispettivi input, output e reason code](../images/wiki/technical/28_los-targeting-trajectory-infografica.png)
+![LOS, Targeting e Trajectory: tre servizi distinti sopra lo stesso MapState, con i rispettivi input, output e reason code](images/wiki/technical/28_los-targeting-trajectory-infografica.png)
 
-![LOS / Targeting / Trajectory — UML](../images/wiki/technical/29_los-targeting-trajectory-uml.png)
+![LOS / Targeting / Trajectory — UML](images/wiki/technical/29_los-targeting-trajectory-uml.png)
 
 ### Pathfinding e traversal
 
@@ -105,9 +105,9 @@ Tre proprietà che è facile perdere in una riscrittura:
 - la cache è invalidata da **`GraphRevision`**, non da un TTL. Porte, ponti, scale, tunnel e ascensori
   sono transizioni, e quando cambiano è la revisione a dirlo.
 
-![Pathfinding e traversal: flusso di una path query, modello dei costi, transizioni e invalidazione della cache](../images/wiki/technical/30_pathfinding-traversal-infografica.png)
+![Pathfinding e traversal: flusso di una path query, modello dei costi, transizioni e invalidazione della cache](images/wiki/technical/30_pathfinding-traversal-infografica.png)
 
-![Pathfinding + Traversal — UML](../images/wiki/technical/31_pathfinding-traversal-uml.png)
+![Pathfinding + Traversal — UML](images/wiki/technical/31_pathfinding-traversal-uml.png)
 
 > 📌 **Come leggere queste quattro figure.** Sono datate **17 agosto 2026** e si dichiarano
 > `ACTIVE DESIGN`, non `CONSOLIDATO`: descrivono la forma verso cui il sistema va, e su alcuni nomi

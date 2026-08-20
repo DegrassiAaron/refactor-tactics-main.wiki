@@ -23,7 +23,7 @@ il *test di accettazione*. Un'icona che funziona solo a colori **non viene accet
 Le quattro icone delle fasi sono l'esempio più puro — una barra che si sposta lungo quattro punti, e
 niente altro:
 
-![Le icone delle quattro fasi a 96, 48, 24 e 16 pixel, su fondo scuro e su fondo chiaro](../images/wiki/core/36_icone-fasi-calibrazione.png)
+![Le icone delle quattro fasi a 96, 48, 24 e 16 pixel, su fondo scuro e su fondo chiaro](images/wiki/core/36_icone-fasi-calibrazione.png)
 
 Funzionano a **16 pixel**, su chiaro e su scuro, senza un solo colore. E `Dash` resta distinto da
 `Move` per disegno — frecce contro percorso con nodi — non per tinta.

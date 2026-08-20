@@ -10,7 +10,7 @@
 
 ## Le due viste d'insieme
 
-![Reaction Tactic System: modello unificato, action economy, Overwatch, finestra e prompt, Brace e Reaction Profile](../images/wiki/technical/26_reaction-tactic-system-infografica.png)
+![Reaction Tactic System: modello unificato, action economy, Overwatch, finestra e prompt, Brace e Reaction Profile](images/wiki/technical/26_reaction-tactic-system-infografica.png)
 
 > ⚠️ **La figura ha difetti di resa, non di contenuto.** In quattro riquadri il testo si sovrappone e
 > alcune righe sono illeggibili: *Modello unificato*, la riga `Reaction Slot` di *Action Economy*, le
@@ -21,7 +21,7 @@
 > `≤1 / ≥2`, Overwatch su Main con profilo `Withdraw` e 2 MP, `3.0 s`, timeout `HOLD`,
 > `MaxPrompts = 3`, macro-fasi invariate, privacy temporale.
 
-![Reaction Tactic System — UML: opportunity, boundary, decision provider, commit, TurnLog e replay](../images/wiki/technical/27_reaction-tactic-system-uml.png)
+![Reaction Tactic System — UML: opportunity, boundary, decision provider, commit, TurnLog e replay](images/wiki/technical/27_reaction-tactic-system-uml.png)
 
 **Che cosa di questa UML esiste davvero.** La figura si autodichiara — *«i nomi dei servizi sono
 concettuali dove non confermati da main»* — e la verifica su `Source/` la conferma:
