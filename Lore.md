@@ -80,6 +80,20 @@ La teoria pubblica distingue tre cose:
 > equivalente a Fuoco, Acqua o Elettricità.** Un evento ARC può essere misterioso per i personaggi del
 > mondo, ma le sue regole non sono casuali né incoerenti.
 
+### Harmonic Attractors
+
+Alcune configurazioni finali **ricorrono in sistemi molto diversi**, e la teoria le chiama *Harmonic
+Attractors*. Servono a classificare siti, a spiegare condizioni ambientali rare e a preparare Refactor
+controllati.
+
+Il punto che divide i ricercatori non è che si somiglino. È che alcuni, misurati in sistemi che non
+hanno niente in comune, sembrano **identici**. Nessuna spiegazione è canonica: resta deliberatamente
+aperta.
+
+> Come Harmonic, Refactor e ARC diventerebbero *sistema di gioco* — stati, operazioni, che cosa un
+> Refactor può riconfigurare e cosa no — sta in [[Harmonic e ARC|harmonic-e-arc]]. Anche quella è una
+> proposta non ratificata, e lo dichiara.
+
 ## Il mondo dopo il Refactor
 
 La tecnologia armonica entra in energia, trasporti, materiali, controllo ambientale, infrastrutture,

@@ -84,6 +84,29 @@ Per la baseline di Overwatch:
 - trigger simultanei dello stesso micro-step vengono aggregati in una sola opportunity;
 - niente interrupt annidati nella v0.1.
 
+### Sparare ferma chi stavi guardando
+
+È la conseguenza tattica che si scopre tardi e cambia il modo di usare la guardia:
+
+> **Un `FIRE` può troncare il movimento rimasto.** Il bersaglio resta nella cella che aveva appena
+> raggiunto, e il resto del turno riparte da lì.
+
+Non stai solo infliggendo danno: stai decidendo **dove finisce** un percorso che qualcun altro aveva
+pianificato per intero. Contro chi sta attraversando allo scoperto verso una copertura, colpire a metà
+strada vale spesso più che colpire più tardi per lo stesso danno.
+
+Il rovescio è che `HOLD` non è mai gratuito davvero. Tenere la guardia conserva la carica, ma
+**non puoi sapere se un'occasione migliore arriverà**: il gioco non te lo dice, e non è una svista.
+
+```text
+A entra nella zona   →  HOLD
+B entra nella zona   →  HOLD
+C entra nella zona   →  FIRE
+```
+
+Chi ha lasciato passare A e B ha scommesso su C. Se C non fosse arrivato, la guardia sarebbe finita
+inutilizzata — ed è esattamente il rischio che rende la scommessa una scelta.
+
 ### Decidere prima, per non decidere dopo
 
 Puoi porre una **condizione** alla reazione mentre pianifichi: *«spara solo se il bersaglio è al 50% di salute
@@ -131,8 +154,8 @@ finestre successive ti lasciano solo un margine molto breve, poi si applica la r
 
 ### E se comandi più di un personaggio
 
-Alcuni formati possono assegnarti **due unità** invece di una. Non è il caso della prima versione, dove ne
-comandi una sola per volta, ma la regola c'è già ed è breve:
+Quante unità comanda una persona è un **dato del formato di partita**, non una regola fissa del gioco.
+E la prima versione è già il caso interessante: nel 2v2 contro il bot **ne comandi due**.
 
 - la **riserva cresce**, perché ti verranno poste più domande nello stesso turno, e cresce anche il margine
   iniziale di ogni finestra;
@@ -141,6 +164,16 @@ comandi una sola per volta, ma la regola c'è già ed è breve:
 
 La seconda riga è deliberata. Allungare la finestra allungherebbe la risoluzione per tutti, a ogni domanda —
 cioè renderebbe peggiore proprio il problema che la riserva esiste per contenere.
+
+**Le domande arrivano una alla volta.** Se due tue unità aprono una finestra nello stesso momento,
+rispondi in sequenza, e non è un dettaglio di presentazione: la prima risposta cambia davvero lo stato
+— danno inflitto, una carica spesa, qualcuno fermato dov'era — prima che la seconda venga valutata.
+Rispondere «insieme» sarebbe più veloce e ti farebbe decidere la seconda su un mondo che non esiste più.
+
+> 🔵 **Corretto il 2026-08-20.** Questo paragrafo diceva che comandare due unità *«non è il caso della
+> prima versione»*. È falso: la v0.1 è esattamente quel caso, e il conto di quanto tempo può occupare
+> — due unità in guardia, tre richieste ciascuna, tre secondi l'una — è il motivo per cui la riserva
+> esiste.
 
 ## Decidere in anticipo: la risposta preferita
 
@@ -174,6 +207,46 @@ Tre cose che **non** succedono, e sono la parte importante:
 > La tua preferenza è **privata**. L'avversario non la vede, non la deduce dai tempi, e non può accorgersi che
 > hai risposto in fretta perché avevi previsto la situazione.
 
+## Mentre decidi, il mondo sta fermo
+
+Quando si apre una finestra la simulazione si ferma lì e **non avanza di niente** finché non rispondi.
+Lo scorrimento al rallentatore che vedi è presentazione: non sta succedendo nulla dietro.
+
+Serve a escludere un tipo di errore che non vogliamo nel gioco. Non puoi sbagliare «perché la
+situazione è cambiata mentre stavi guardando», e non puoi perdere per lentezza di riflessi — il
+peggio che il tempo ti costa è la [riserva](#la-tua-riserva-di-tempo).
+
+**L'errore che invece resta possibile è l'unico che vale la pena avere**: scegliere male rispetto a
+ciò che accadrà *dopo*.
+
+```text
+1.  un nemico spinge la tua unità
+2.  il tuo profilo apre la finestra: sinistra o destra?
+3.  scegli SINISTRA
+4.  la risoluzione riprende
+5.  un secondo nemico risolve un attacco pianificato proprio su quella cella
+```
+
+Non sei stato punito per aver reagito tardi. Hai scommesso con l'informazione che avevi, e quella
+informazione non comprendeva il piano avversario — che resta privato anche mentre stai decidendo. La
+domanda vera di ogni finestra è sempre la stessa:
+
+> **Con quello che so adesso, quale futuro scelgo di rischiare?**
+
+### Gli avvisi sui tuoi alleati sì, però
+
+C'è un'asimmetria voluta, e gioca a tuo favore. I piani della **tua** squadra sono informazione che
+possiedi legittimamente, quindi la finestra può usarli per avvertirti:
+
+```text
+SINISTRA   nessun conflitto noto
+DESTRA     ⚠ un alleato ha pianificato di passare di lì
+```
+
+Il piano avversario, mai. È la stessa regola che governa tutta la pianificazione — intenti alleati
+condivisi, intenti nemici privati — applicata a un momento in cui saresti tentato di fare
+un'eccezione.
+
 ## Irrigidirsi prepara una reazione
 
 `Brace` non è solo «incasso meglio». Prepara il personaggio a **reagire**, e *come* reagisce dipende da lui.
@@ -184,6 +257,24 @@ lato, far scattare un dispositivo.
 
 > Oggi in partita esiste la risposta base. I profili che ne aggiungono altre arrivano con le finestre di
 > reazione.
+
+**Chi ha cosa, nella v0.1** — deciso, non ancora giocabile: [[Gadget|gadget]] si **ancora a terra**,
+[[Phase|phase]] **scarta di lato**, [[Wraith|wraith]] **devia**, e questo è l'unico dei tre che
+propone due opzioni — di lato a destra o a sinistra — quindi l'unico che apre davvero una finestra.
+[[Riktor|riktor]] non ha un profilo suo, e non è una dimenticanza: la sua identità è già *tenere la
+posizione*, che è la risposta base di tutti.
+
+**A che cosa risponde `Brace`, e a che cosa no.** È un confine che conviene conoscere, perché
+`Brace` non è la parola magica che arma qualunque risposta del kit:
+
+| Ti risponde | Non è affar suo |
+|---|---|
+| spinte, trazioni, urti, movimento forzato, rotazione forzata | un alleato sotto attacco → è `Guard` / `Intercept` |
+| | un nemico che entra in una zona → è `Overwatch` |
+| | un colpo ricevuto → è una reazione difensiva dedicata |
+
+In una riga: **`Brace` prepara risposte alla pressione esercitata sulla tua posizione, sulla tua
+postura e sulla tua geometria.** Tutto il resto appartiene a un altro sistema.
 
 ## Quando due scelte si incontrano
 

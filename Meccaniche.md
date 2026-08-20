@@ -18,6 +18,10 @@ Questa sezione è il **manuale di riferimento** della Wiki: una pagina per ogni 
 - [[Acqua ed elettricità|acqua-e-elettricita]]
 - [[Fuoco, Burning e Wet|fuoco-e-stati]]
 
+## Stati
+
+- [[Status e controllo|status-e-controllo]]
+
 ## Lettura e previsione
 
 - [[Facing e direzionalità|facing-e-direzionalita]]

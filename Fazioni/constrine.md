@@ -135,6 +135,21 @@ Quando diventa `Active`, questa sezione dovrà indicare anche:
 
 Sono canoniche l'identità filosofica, la dottrina tattica, il roster iniziale e il linguaggio visivo descritti in questa pagina.
 
+### Rapporto con Harmonic e Refactor
+
+> 🟡 **Proposta, non canone.** Questa sezione viene dagli handoff *Harmonic Factor System* e
+> *Ridefinizione di Arcano / ARC* del corpus vault (16 agosto 2026). Nessun owner doc del repository
+> la ratifica. Il sistema che descrive sta in [[Harmonic e ARC|harmonic-e-arc]].
+
+**Che cosa studia:** vincoli, geometria, contenimento, stabilità, prevedibilità.
+
+**Come legge un Refactor:** utile soltanto quando i suoi confini sono conosciuti, controllabili e
+ripetibili.
+
+**Archivi riservati:** configurazioni geometriche che sembrano aumentare la probabilità di anomalie e
+di Refactor non standard. In alcuni archivi compaiono come **Forbidden Configurations**.
+
+
 ### TBD
 
 Non sono ancora definiti in modo canonico:

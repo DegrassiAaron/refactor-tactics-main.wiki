@@ -136,6 +136,22 @@ Quando diventa `Active`, questa sezione dovrà indicare anche:
 
 Sono canoniche l'identità filosofica, la dottrina tattica, il roster iniziale e il linguaggio visivo descritti in questa pagina.
 
+### Rapporto con Harmonic e Refactor
+
+> 🟡 **Proposta, non canone.** Questa sezione viene dagli handoff *Harmonic Factor System* e
+> *Ridefinizione di Arcano / ARC* del corpus vault (16 agosto 2026). Nessun owner doc del repository
+> la ratifica. Il sistema che descrive sta in [[Harmonic e ARC|harmonic-e-arc]].
+
+**Che cosa studia:** come stabilizzare zone, proteggere infrastrutture, contenere hazard, mantenere
+condizioni operative sicure e rispondere agli incidenti.
+
+**Come legge un Refactor:** fuori controllo, è prima di tutto un **evento di sicurezza**. Va
+contenuto, stabilizzato o evacuato.
+
+**Archivi riservati:** Active Refactor Zones, fallimenti di contenimento, incidenti armonici
+persistenti, e siti che continuano a modificarsi dopo il termine apparente dell'evento iniziale.
+
+
 ### TBD
 
 Non sono ancora definiti in modo canonico:

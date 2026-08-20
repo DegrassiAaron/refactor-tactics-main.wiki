@@ -12,6 +12,7 @@
 * [[Reazioni e Overwatch|reazioni-overwatch-e-previsioni]]
 * [[Facing e direzionalità|facing-e-direzionalita]]
 * [[Collisioni|collisioni]]
+* [[Status e controllo|status-e-controllo]]
 * [[Planning e coordinazione|planning-e-coordinazione]]
 
 ## 🗺️ Campo di battaglia
@@ -53,6 +54,7 @@
 * [[Tactical Designer|tactical-designer]]
 * [[Graybox Toolkit|graybox-toolkit]]
 * [[TurnLog e determinismo|turnlog-e-determinismo]]
+* [[Harmonic e ARC|harmonic-e-arc]]
 * [[Struttura del round (dettaglio)|struttura-del-round]]
 * [[Profilo tattico|Profilo-tattico]]
 * [[Stato del progetto|Stato-del-progetto]]

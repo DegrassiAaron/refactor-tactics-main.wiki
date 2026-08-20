@@ -24,7 +24,11 @@ Gli oggetti previsti includono:
 
 Il fatto che `Action.Interact` esista nel catalogo non significa che tutti questi oggetti siano già giocabili: E10 è ancora assente dalla build corrente.
 
-> **L'azione è una sola.** Fino al 2026-08-10 il catalogo ne spediva due, `Interact` e `Activate`, e questa pagina le nominava entrambe. `Action.Activate` è stata **ritirata**: «attivare un dispositivo» *è* un'interazione, e tenerle separate era una doppia verità senza differenza. Lo Stable ID vecchio non è stato cancellato — resta interpretabile nelle tracce già registrate — ma non è più il nome di un'azione che qualcuno userà.
+> **L'azione è una sola.** Fino al 2026-08-10 il catalogo ne spediva due, `Interact` e `Activate`, e questa pagina le nominava entrambe. `Action.Activate` è stata **ritirata**: «attivare un dispositivo» *è* un'interazione, e tenerle separate era una doppia verità senza differenza. Lo Stable ID vecchio non è più interpretabile: `D-134` ha rimosso anche la strategia di redirect (`ResolveLegacyActionId`), perché il gioco non è rilasciato e non esiste un corpus di replay versionati da preservare. Tenere in vita una traduzione che nessun dato usa sarebbe stata la seconda verità che il ritiro esisteva per togliere.
+
+> ⚙️ **Che cosa `Interact` chiede davvero, sulle porte** — deciso il 2026-08-17. Universalmente, una
+> sola cosa: `DoorState = Open`. Non `Toggle`, non `Close`, non `Unlock`. **Chiudere** una porta è una
+> domanda separata e ancora aperta (`INT-7`), e finché resta aperta nessuna pagina dovrebbe prometterla.
 
 ## Obiettivo contestabile
 

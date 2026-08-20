@@ -32,7 +32,45 @@ La struttura è comune, ma ogni personaggio può sorvegliare in modo diverso:
 | Assassin | ingresso in prossimità → `AMBUSH / HOLD` |
 | Engineer | interazione con dispositivo → `HACK / HOLD` |
 
-Questi sono **profili di design**, non la promessa che tutti siano presenti nella v0.1.
+Questi sono **archetipi di design**, non la promessa che tutti siano presenti nella v0.1.
+
+### I quattro profili della v0.1
+
+Per i personaggi che giochi davvero il contenuto non è più aperto: `D-122` ha deciso quattro profili.
+
+| Eroe | Profilo |
+|---|---|
+| [[Gadget\|gadget]] | `Profile.Conductive` |
+| [[Phase\|phase]] | `Profile.Pressure` |
+| [[Riktor\|riktor]] | `Profile.Frontline` |
+| [[Wraith\|wraith]] | `Profile.Predictive` |
+
+Il ciclo resta lo stesso per tutti e quattro — armi, il bersaglio completa un passo, viene rilevato,
+nasce l'opportunità, rispondi. **I profili cambiano i dati e le opzioni, non la macchina**: il gioco
+non contiene una diramazione sul nome dell'eroe.
+
+Lo stesso vale per `Brace`, con una differenza che vale la pena notare: i profili sono **tre**, non
+quattro, e Riktor non ne ha uno perché la sua firma anti-spostamento è già coperta dallo status che
+`Brace` applica a chiunque. I dettagli sono nella
+[[scheda dati|reazioni-overwatch-e-previsioni-scheda-dati]].
+
+### Che cosa serve perché il trigger scatti
+
+Quattro condizioni insieme, non una:
+
+```text
+il bersaglio è dentro l'area sorvegliata
+E lo vedi
+E lo hai rilevato
+E la tua reazione è ancora armata
+```
+
+**La linea di vista da sola non basta**, e sentire un rumore o ricordare dov'era non autorizza a
+sparare: l'Overwatch di base è una guardia **visiva**. Vale anche il contrario — se una di queste
+condizioni cade mentre il bersaglio attraversa la tua zona, l'occasione semplicemente non nasce.
+
+> Se ti spostano contro la tua volontà mentre sei in guardia, **non perdi l'Overwatch**: il cono si
+> ricostruisce dalla cella dove sei finito. Perdi invece la guardia se vieni messo fuori combattimento.
 
 ## Tre modi di risolvere una opportunity
 

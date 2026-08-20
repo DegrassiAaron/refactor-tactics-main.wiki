@@ -134,6 +134,23 @@ Quando diventa `Active`, questa sezione dovrà indicare anche:
 
 Sono canoniche l'identità filosofica, la dottrina tattica, il roster iniziale e il linguaggio visivo descritti in questa pagina.
 
+### Rapporto con Harmonic e Refactor
+
+> 🟡 **Proposta, non canone.** Questa sezione viene dagli handoff *Harmonic Factor System* e
+> *Ridefinizione di Arcano / ARC* del corpus vault (16 agosto 2026). Nessun owner doc del repository
+> la ratifica. Il sistema che descrive sta in [[Harmonic e ARC|harmonic-e-arc]].
+
+**Che cosa studia:** stati armonici, timing, allineamento, attrattori, configurazioni ricorrenti.
+
+**Come legge un Refactor:** il risultato visibile di una configurazione armonica più profonda.
+
+**Archivi riservati:** gli **Harmonic Attractors** — stati finali che ricorrono in sistemi molto
+diversi. Il punto controverso non è che si somiglino: alcuni sembrano *identici*.
+
+> La distinzione che la sorgente chiede di preservare parola per parola:
+> **Conflux studia la rete. Resonance studia lo stato della rete.**
+
+
 ### TBD
 
 Non sono ancora definiti in modo canonico:

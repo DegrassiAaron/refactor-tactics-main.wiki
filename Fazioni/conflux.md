@@ -134,6 +134,21 @@ Quando diventa `Active`, questa sezione dovrà indicare anche:
 
 Sono canoniche l'identità filosofica, la dottrina tattica, il roster iniziale e il linguaggio visivo descritti in questa pagina.
 
+### Rapporto con Harmonic e Refactor
+
+> 🟡 **Proposta, non canone.** Questa sezione viene dagli handoff *Harmonic Factor System* e
+> *Ridefinizione di Arcano / ARC* del corpus vault (16 agosto 2026). Nessun owner doc del repository
+> la ratifica. Il sistema che descrive sta in [[Harmonic e ARC|harmonic-e-arc]].
+
+**Che cosa studia:** reti, propagazioni, connessioni, adattamento, comportamenti emergenti.
+
+**Come legge un Refactor:** una proprietà naturale dei sistemi abbastanza interconnessi. Il problema
+non è impedire ogni cambiamento — è capire come indirizzarlo.
+
+**Archivi riservati:** log di connessioni e percorsi emergenti che non risultavano presenti
+nell'architettura originaria dei sistemi osservati.
+
+
 ### TBD
 
 Non sono ancora definiti in modo canonico:
