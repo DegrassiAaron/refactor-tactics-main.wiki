@@ -38,6 +38,40 @@ Il senso di tutta la proposta è impedire che questi tre finiscano nello stesso 
 Lo sfondo narrativo dei tre termini — che cos'è l'Harmonic Coupling, che cos'è stato *The Refactor* —
 sta in [[Lore|Lore]]. Questa pagina riguarda solo quello che la proposta chiede al **sistema di gioco**.
 
+### Il livello elementale è vocabolario, non un catalogo implementato
+
+> ⚠️ Un vecchio elenco — fuoco, acqua, terra, aria, elettricità, acido, void, arcano — circola come se
+> fossero *«gli otto elementi primari canonici»*. **Non lo sono.** Quello che il gioco esegue oggi è un
+> catalogo di **superfici**, ed è un'altra cosa: sta in
+> [[Mappa, terreni e ambiente|mappa-terreni-e-ambiente]].
+
+Due elementi di quell'elenco hanno un'identità di design consolidata e **nessun runtime**. Vale la
+pena tenerne traccia, perché il modo in cui verranno costruiti è già deciso al negativo.
+
+**Terra** — la sua identità è strutturale: geometria, coperture, quota, passaggi, terreno accidentato,
+manipolazione dei bordi. I verbi che la descrivono sono *alzare*, *modellare*, *ancorare*, *far
+crollare*, *bloccare*, *aprire un passaggio*, *spostare una copertura*, *alterare un bordo*.
+
+> **Terra non è `Rough`, e non avrà un sottosistema proprio.** Il gioco possiede già terreno
+> accidentato, quota, coperture, porte, ponti, bordi e topologia. Un contenuto Terra **agisce su
+> quelli** — un'operazione di copertura che esiste, una mutazione di struttura che esiste, una
+> revisione della mappa se la topologia cambia. Un secondo grafo delle coperture sarebbe la stessa
+> mappa raccontata due volte.
+
+**Acido** — e qui l'identità si definisce soprattutto per esclusione:
+
+> **Non è un veleno verde.** Un danno nel tempo con un effetto colorato è la lettura più povera
+> possibile. Quella utile è: **corrode la relazione fra materiale e integrità.**
+
+Rende una copertura più fragile, prepara una breccia, degrada un materiale specifico, consuma uno
+strato protettivo. Tutte cose che devono agganciarsi a sistemi esistenti — e se un modello di
+armatura non esiste, **non si inventa uno status per giustificare il fantasy**: prima serve qualcuno
+che lo consumi.
+
+Di entrambi restano aperte le cose che contano davvero: identificativo, tipo di danno, status,
+superficie, quale eroe li possiede, in quale release. **Non si crea un terreno «Terra» per riempire
+il vuoto.**
+
 ## Gli stati armonici
 
 Sei stati, che non appartengono necessariamente a un'unità: possono stare su una cella, un bordo, una

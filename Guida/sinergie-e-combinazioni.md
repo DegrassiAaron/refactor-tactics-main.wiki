@@ -28,6 +28,25 @@ Quindi:
 - `Hero.Gadget.LinearDischarge` legge `Wet` perché è una proprietà della sua abilità;
 - **Phase + Gadget** è un esempio di sinergia, non una nuova abilità e non un legame hard-coded fra i due eroi.
 
+### Una sinergia non ha bisogno di due eroi
+
+È la conseguenza pratica della regola, e cambia come si legge la propria squadra: chi *consuma* uno
+stato non guarda **chi** lo ha prodotto. Guarda che ci sia.
+
+Quindi la metà mancante di una combinazione può arrivare da qualunque parte:
+
+```text
+un'abilità di un alleato        un equipaggiamento
+una superficie della mappa       un dispositivo piazzato
+un pericolo ambientale           una reazione precedente
+un residuo lasciato in campo     una struttura che è crollata
+```
+
+Il vantaggio è che una combinazione **non muore** quando l'eroe «giusto» non c'è: se una pozza
+esiste già sulla mappa, la scarica vale lo stesso. Ed è anche la ragione per cui non esistono bonus di
+composizione — sarebbero un modo di rimettere il nome del personaggio dentro una regola che ha
+smesso di leggerlo.
+
 ## Tre livelli distinti
 
 ### 1. Kit del personaggio

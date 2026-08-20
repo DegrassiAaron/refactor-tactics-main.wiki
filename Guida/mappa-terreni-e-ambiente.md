@@ -37,6 +37,42 @@ Porte e ponti non sono soltanto mesh decorative: possono cambiare la **topologia
 | **Ice** | 1 | può aggiungere scivolamento al Move normale |
 | **High Ground** | 1 | valore da geometria/LOS/copertura; nessun `+1 Vision` automatico |
 
+> ⚠️ **Otto terreni non sono otto elementi.** È l'equivoco più facile, e vale la pena disinnescarlo:
+> questa è la lista delle **superfici** che la mappa può avere, non un catalogo di elementi primari.
+> `Rough` **non è** «Terra» e `Smoke` **non è** «Aria»: sono associazioni che un contenuto futuro
+> potrebbe fare, non identità del dato. Il vocabolario degli elementi e il catalogo delle superfici
+> sono due assi diversi, e collassarli produce contenuti che sembrano già supportati e non lo sono.
+
+### Superficie e stato non sono la stessa cosa
+
+Sono due domini separati, e il fuoco lo mostra meglio di tutti:
+
+```text
+Fire   è una SUPERFICIE, sta sulla cella
+Burning è uno STATO, sta sull'unità
+
+Smoke    è una SUPERFICIE
+Obscured è uno STATO
+```
+
+La superficie **produce** lo stato quando qualcuno la attraversa; non sono la stessa entità con due
+nomi. Lo stesso vale per il resto: acqua bassa è una superficie, `Wet` è uno stato dell'unità, un ponte
+conduttivo è una proprietà del **bordo**, una porta chiusa è lo stato di una struttura.
+
+Le superfici temporanee ricordano anche **che cosa c'era prima** e per quanto durano: quando scadono, il
+terreno torna quello di partenza invece di restare com'è.
+
+### Se il terreno cambia sotto i tuoi piedi
+
+Vale una regola sola, ed è più forte di quanto sembri:
+
+> **Una superficie che nasce sotto una cella occupata agisce su chi ci sta**, esattamente come se ci
+> fosse appena entrato.
+
+Non c'è un elenco di casi speciali — «se è acqua allora…, se è fuoco allora…». È il catalogo delle
+superfici a dire che cosa succede. La conseguenza sta a monte: **una superficie nuova non deve
+richiedere una riga apposta nel motore per essere viva.**
+
 ## Acqua ed elettricità
 
 L'acqua bassa rende l'unità `Wet` e crea una superficie conduttiva. Il sistema ambientale può quindi trasformare una scelta di percorso in una vulnerabilità o in un setup di interazione sistemica.
