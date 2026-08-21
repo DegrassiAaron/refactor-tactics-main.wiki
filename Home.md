@@ -62,7 +62,11 @@ per tutti, e il risultato è quello che hai costruito con la scelta di prima.
 ## 🛠️ Developer Zone
 
 Architettura, simulazione deterministica, replay, stato di sviluppo e decisioni tecniche:
-[[Sotto il cofano|turnlog-e-determinismo]] · [[Stato del progetto|Stato-del-progetto]] ·
-[[Stato delle feature|Stato-delle-feature]] · [[Percorso di release|Percorso-di-release]]
+[[Sotto il cofano|turnlog-e-determinismo]] · [[Percorso di release|Percorso-di-release]]
+
+> ⛔ **Le due pagine di stato — *Stato del progetto* e *Stato delle feature* — sono state ritirate il
+> 2026-08-21**: erano generate da un registro che non esiste più, e continuavano a mostrare numeri
+> fermi. Restano al proprio indirizzo con una spiegazione, ma non sono più una risposta a *«a che punto
+> è il gioco?»*. Quella risposta oggi sta nel repository, non qui.
 
 *RefactorTactics è in sviluppo. Le pagine dichiarano cosa è **giocabile** e cosa non lo è ancora.*

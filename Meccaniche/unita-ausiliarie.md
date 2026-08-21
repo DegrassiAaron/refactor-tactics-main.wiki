@@ -144,7 +144,7 @@ dispositivo con un innesco.
 ## Stato di sviluppo
 
 Feature `RT-FEAT-CHAR-AUXILIARY-UNITS` — stato **DESIGNED**, gate **0/9**, nessuna roadmap, nessuno
-scenario. Il valore aggiornato è in [[Stato delle feature|Stato-delle-feature]].
+scenario. ⛔ La pagina che ne teneva il valore aggiornato — *Stato delle feature* — è stata ritirata il 2026-08-21: oggi si legge nella roadmap del repository, [`roadmap-v0.1.md`](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/roadmap/roadmap-v0.1.md).
 
 > ⚙️ Questa pagina non ha ancora il blocco generato: finché il registry non la elenca nei `wiki_refs`
 > della feature, il numero qui sopra è scritto a mano.

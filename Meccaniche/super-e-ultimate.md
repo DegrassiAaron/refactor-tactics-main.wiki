@@ -227,7 +227,7 @@ non stanno qui perché nessuna di quelle sigle cambia una decisione in partita.
 ## Stato di sviluppo
 
 Feature `RT-FEAT-ACTION-SUPERS` — release **v0.2**, stato **IMPLEMENTING**, gate **0/9**, nessuna
-epic assegnata, nessuno scenario. Il valore aggiornato è in [[Stato delle feature|Stato-delle-feature]].
+epic assegnata, nessuno scenario. ⛔ La pagina che ne teneva il valore aggiornato — *Stato delle feature* — è stata ritirata il 2026-08-21: oggi si legge nella roadmap del repository, [`roadmap-v0.1.md`](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/roadmap/roadmap-v0.1.md).
 
 La scelta di scope è esplicita e vale la pena riportarla: **la v0.1 non implementa il runtime delle
 Super.** Rende solide le primitive che una Super userà — la finestra di decisione, gli hazard nel

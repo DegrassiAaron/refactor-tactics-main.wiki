@@ -65,8 +65,6 @@
 * [[Harmonic e ARC|harmonic-e-arc]]
 * [[Struttura del round (dettaglio)|struttura-del-round]]
 * [[Profilo tattico|Profilo-tattico]]
-* [[Stato del progetto|Stato-del-progetto]]
-* [[Stato delle feature|Stato-delle-feature]]
 * [[Percorso di release|Percorso-di-release]]
 * [[Asset hero Paragon|paragon]]
 

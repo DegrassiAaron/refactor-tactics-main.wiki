@@ -129,7 +129,7 @@ owner o spec  →  feature  →  implementazione  →  TurnLog e reason code
 ```
 
 > **La wiki non possiede lo stato.** Lo stato reale è
-> [[Stato delle feature|Stato-delle-feature]]; i numeri competitivi stanno nei cataloghi.
+> ⛔ *Stato delle feature* (ritirata il 2026-08-21; oggi [`roadmap-v0.1.md`](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/roadmap/roadmap-v0.1.md)); i numeri competitivi stanno nei cataloghi.
 
 ## Stato di sviluppo
 
@@ -149,4 +149,4 @@ prodotta (`CLAUDE_Consolidate_v0.1_Skill_Capability_Matrix_2026-08-16.md` e
 [[Indice personaggi|Personaggi]] · [[Profilo tattico|Profilo-tattico]] ·
 [[Azioni e movimento|azioni-e-movimento]] ·
 [[Reazioni, Overwatch e predizione|reazioni-overwatch-e-previsioni]] ·
-[[Acqua ed elettricità|acqua-e-elettricita]] · [[Stato delle feature|Stato-delle-feature]]
+[[Acqua ed elettricità|acqua-e-elettricita]]

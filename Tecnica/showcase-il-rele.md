@@ -119,7 +119,7 @@ senza che nessuno se ne accorga.
 ## Stato di sviluppo
 
 L'epic `E15` è aperta, e i blocchi generati che citano questo scenario stanno nelle pagine elencate in
-cima. Gli stati aggiornati sono in [[Stato delle feature|Stato-delle-feature]] — qui non si copiano.
+cima. ⛔ Gli stati aggiornati erano in *Stato delle feature*, ritirata il 2026-08-21 — qui non si copiano comunque, e oggi si leggono in [`roadmap-v0.1.md`](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/roadmap/roadmap-v0.1.md).
 
 > ⚙️ **L'interfaccia non è un prerequisito.** Lo scenario gira **senza** interfaccia: il conto alla
 > rovescia reale della finestra di reazione appartiene a un altro checkpoint, e la versione headless

@@ -113,8 +113,7 @@ nulla si rompa.
 
 ## Stato di sviluppo
 
-L'equipaggiamento è l'epic `E7`; gli stati aggiornati sono in
-[[Stato delle feature|Stato-delle-feature]].
+L'equipaggiamento è l'epic `E7`. ⛔ La pagina che ne teneva gli stati aggiornati — *Stato delle feature* — è stata ritirata il 2026-08-21: oggi si legge in [`roadmap-v0.1.md`](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/roadmap/roadmap-v0.1.md).
 
 **La progressione non ha una feature, non ha una epic e non ha una release**, e questo è lo stato
 corretto: la direzione di prodotto esiste, la pianificazione no. Il materiale storico contiene una

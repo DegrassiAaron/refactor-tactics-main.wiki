@@ -272,7 +272,7 @@ scenario può dichiarare *«le celle che cambia rispetto all'arena»* senza tocc
 | Che cos'è il TurnLog | [[TurnLog e determinismo\|turnlog-e-determinismo]] |
 | Com'è fatta la griglia, e perché i settori sono dodici | [[Griglia e geometria\|griglia-e-geometria]] |
 | Com'è strutturato un round | [[Struttura del round (dettaglio)\|struttura-del-round]] |
-| A che punto è ciascuna feature | [[Stato delle feature\|Stato-delle-feature]] |
+| A che punto è ciascuna feature | ⛔ nessuna vista: la pagina *Stato delle feature* è ritirata dal 2026-08-21, si legge la roadmap nel repository |
 | Il modello e i confini fra editor e runtime | `docs/technical/tooling/spec-tactical-designer.md` |
 | Che lavoro è aperto | [#1105](https://github.com/DegrassiAaron/refactor-tactics-main/issues/1105) |
 

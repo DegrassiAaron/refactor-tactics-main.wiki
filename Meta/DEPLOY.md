@@ -18,8 +18,11 @@ python scripts/feature_registry.py deploy --wiki-root <path-del-clone> --check  
 python scripts/feature_registry.py deploy --wiki-root <path-del-clone> --write  # scrive
 ```
 
-Il deploy trasporta i **blocchi di stato generati** (`RT_FEATURE_STATUS`) e la pagina
-`Stato-delle-feature`, e non tocca nient'altro.
+⛔ **Il deploy non esiste più dal 2026-08-21.** Trasportava i **blocchi di stato generati**
+(`RT_FEATURE_STATUS`) e la pagina `Stato-delle-feature`, e non toccava nient'altro; lo strumento che
+lo eseguiva — `feature_registry.py deploy --wiki-root` — è stato rimosso dal repository insieme al
+registro che lo alimentava. Da qui in poi **questa Wiki si modifica solo a mano**, e i 56 blocchi di
+stato già pubblicati restano fermi al 2026-08-08.
 
 **I blocchi vanno in fondo alla pagina**, sotto `## Stato di sviluppo` — vedi
 [[Page-Template|Page-Template]]. Il deploy lo rispetta: inserisce in cima solo un blocco che

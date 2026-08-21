@@ -215,7 +215,7 @@ migra per servirla.
 
 Le feature che coprono questa pagina sono `RT-FEAT-UI-SCREEN-HUD`, `RT-FEAT-UI-PLANNING`,
 `RT-FEAT-UI-ACTION-GHOSTS` e `RT-FEAT-UI-WARNINGS`. Gli stati aggiornati sono in
-[[Stato delle feature|Stato-delle-feature]] — qui non si copiano, perché invecchierebbero in silenzio.
+⛔ *Stato delle feature*, ritirata il 2026-08-21 — qui non si copiano comunque, perché invecchierebbero in silenzio: oggi si leggono in [`roadmap-v0.1.md`](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/roadmap/roadmap-v0.1.md).
 
 ## Fonti normative
 

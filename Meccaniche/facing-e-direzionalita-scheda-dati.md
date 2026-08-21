@@ -69,7 +69,7 @@ Una sola forma è condivisa da difesa, vista e Overwatch: **niente tre definizio
 > **esiste** da quel giorno, e segna come «in lavorazione» un checkpoint dell'Overwatch che era **già
 > chiuso**. I colori della sua legenda sono suoi e non corrispondono agli stati del Feature Registry.
 >
-> Lo stato vivo è il blocco in fondo a questa pagina e [[Stato delle feature|Stato-delle-feature]], che
+> Lo stato vivo è il blocco in fondo a questa pagina. ⛔ *Stato delle feature* è stata ritirata il 2026-08-21; era una pagina che
 > sono **generati**. Se divergono, ha ragione il generato.
 
 ## Una nota per chi manutiene questa coppia

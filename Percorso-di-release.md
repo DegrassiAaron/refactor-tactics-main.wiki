@@ -9,9 +9,11 @@
 > verdi.
 >
 > La fonte tecnica è [`docs/roadmap/roadmap-post-v0.1.md`](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/roadmap/roadmap-post-v0.1.md)
-> nel repository del gioco. Lo stato reale, feature per feature, è in
-> [[Stato delle feature|Stato-delle-feature]] e [[Stato del progetto|Stato-del-progetto]] — che sono
-> **generati**, quindi non possono raccontare una storia diversa da quella del codice.
+> nel repository del gioco. ⛔ **Lo stato feature-per-feature non esiste più**: era in
+> [[Stato delle feature|Stato-delle-feature]] e [[Stato del progetto|Stato-del-progetto]], due pagine
+> **generate** da un registro rimosso il 2026-08-21. Erano generate proprio perché non potessero
+> raccontare una storia diversa da quella del codice; oggi quella garanzia non c'è, e lo stato si legge
+> nel repository.
 
 ---
 
