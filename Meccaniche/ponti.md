@@ -61,15 +61,15 @@ Questo crea una scelta interessante: una scorciatoia verticale può diventare an
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-SPECIAL-TRANSITIONS -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-09** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-MAP-SPECIAL-TRANSITIONS` · Release: `v0.1` · Roadmap: `E9.4`  
 > Stato: **INTEGRATED** · Gate: `7/9`  
 > Scenario: `Visual.Map.MultiLevel`  
 > Verificato il `2026-08-09` su `4a3fd20`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-SPECIAL-TRANSITIONS -->
 
 ## Fonti normative
 

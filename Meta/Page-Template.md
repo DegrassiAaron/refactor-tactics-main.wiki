@@ -30,9 +30,13 @@ divergere dal gioco.
 
 ## Stato di sviluppo
 
-Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+Dice quanto di questa pagina il gioco esegue davvero: id feature, release, epic, stato, gate e lo
+scenario che la dimostra.
 
-<!-- i blocchi RT_FEATURE_STATUS vanno qui -->
+> ⛔ **Dal 2026-08-21 si scrive a mano.** Questa sezione era **generata** dal Feature Registry, che
+> è stato rimosso dal repository: non ci sono più marcatori `RT_FEATURE_STATUS` da inserire, e
+> nessun deploy che li riempia. ⚠️ **Chi la scrive si assume che invecchi**: metti sempre la data a
+> cui la stai verificando, come fanno i 168 blocchi già pubblicati.
 
 ## Fonti normative
 
@@ -47,8 +51,9 @@ rispetto alla versione precedente del template nascono da una misura, non da un 
 
 ### 1. Il giocatore legge dall'alto, lo sviluppatore dal fondo
 
-I blocchi `RT_FEATURE_STATUS` **stanno in fondo**, sotto `## Stato di sviluppo`, e in cima
-resta una riga sola che ci rimanda.
+Lo stato di sviluppo **sta in fondo**, sotto `## Stato di sviluppo`, e in cima resta una riga sola
+che ci rimanda. *(Fino al 2026-08-21 erano blocchi `RT_FEATURE_STATUS` generati; la regola di
+posizione vale uguale per il testo scritto a mano che li ha sostituiti.)*
 
 Prima di questa regola i blocchi si impilavano dopo il titolo, dove il generatore li mette
 la prima volta. Su `Guida/mappa-terreni-e-ambiente.md` occupavano **metà pagina** prima della

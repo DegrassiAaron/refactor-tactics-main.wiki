@@ -117,32 +117,32 @@ non due derivazioni parallele: sarebbe il modo per farle divergere sullo stesso 
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-RATINGS-V01 -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-12** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-CHAR-RADAR-RATINGS-V01` · Release: `v0.4` · Roadmap: `E37`  
 > Stato: **DONE** · Gate: `4/4`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `78453953`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-RADAR-RATINGS-V01 -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-WIKI-CHART-GENERATOR -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-12** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-WIKI-CHART-GENERATOR` · Release: `v0.4` · Roadmap: `E37`  
 > Stato: **DONE** · Gate: `4/4`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `78453953`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-WIKI-CHART-GENERATOR -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CHAR-RADAR-MODEL -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-12** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-CHAR-RADAR-MODEL` · Release: `v0.4` · Roadmap: `E37`  
 > Stato: **DONE** · Gate: `4/4`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `78453953`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CHAR-RADAR-MODEL -->

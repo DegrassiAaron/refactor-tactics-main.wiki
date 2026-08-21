@@ -125,15 +125,15 @@ percorso con nodi contro un reticolo con impatto.
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-ICON-LANGUAGE -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-12** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-ICON-LANGUAGE` · Release: `v0.1` · Roadmap: `E20.1, E20.2, E20.3`  
 > Stato: **IMPLEMENTING** · Gate: `1/7`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `2471a37`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-ICON-LANGUAGE -->
 
 ## Fonti normative
 

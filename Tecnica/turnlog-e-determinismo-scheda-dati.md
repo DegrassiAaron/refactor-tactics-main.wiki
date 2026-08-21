@@ -97,55 +97,55 @@ Non ha una pagina Wiki, ed è una delle 24 feature `v0.1` senza alcun riferiment
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-DETERMINISM -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-16** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-CORE-DETERMINISM` · Release: `v0.1` · Roadmap: `E12.1, E12.6`  
 > Stato: **INTEGRATED** · Gate: `6/8`  
 > Scenario: `RT_Showcase_Relay_v01`  
 > Verificato il `2026-08-16` su `79633a3`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-DETERMINISM -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-TURNLOG -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-10** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-CORE-TURNLOG` · Release: `v0.1` · Roadmap: `E12.1, E12.6`  
 > Stato: **RELEASE_READY** · Gate: `7/8`  
 > Scenario: `Visual.Core.PhaseOrder`  
 > Verificato il `2026-08-10` su `51b5afa`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-TURNLOG -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-REPLAY-ARCHIVE -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-10** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-REPLAY-ARCHIVE` · Release: `v0.2` · Roadmap: `E12`  
 > Stato: **INTEGRATED** · Gate: `4/6`  
 > Scenario: `—`  
 > Verificato il `2026-08-10` su `b9c096c`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-REPLAY-ARCHIVE -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TEST-SCENARIO-HARNESS -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-11** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-TEST-SCENARIO-HARNESS` · Release: `v0.1` · Roadmap: `E15.3`  
 > Stato: **INTEGRATED** · Gate: `6/8`  
 > Scenario: `Movement.Basic`  
 > Verificato il `2026-08-11` su `eb3cc42`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-TEST-SCENARIO-HARNESS -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TEST-GOLDEN -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-TEST-GOLDEN` · Release: `v0.1` · Roadmap: `E15.1, E15.2, E15.4, E15.5`  
 > Stato: **IMPLEMENTING** · Gate: `3/8`  
 > Scenario: `RT_Showcase_Relay_v01`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-TEST-GOLDEN -->
 
 ## Fonti normative
 

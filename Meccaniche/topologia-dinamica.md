@@ -4,27 +4,27 @@
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-STRUCTURE-IDENTITY -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Mai verificata, e non lo sarà** — il registro che ne avrebbe registrato la verifica è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-MAP-STRUCTURE-IDENTITY` · Release: `v0.1` · Roadmap: `E23.3`  
 > Stato: **DESIGNED** · Gate: `0/8`  
 > Scenario: `—`  
 > Il giocatore vede una porta e il suo stato; che quella porta abbia un nome stabile e' un fatto di formato, non di gioco.  
 > Verificato il `—` su `—`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-STRUCTURE-IDENTITY -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-INTERACTION-GRAPH -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Mai verificata, e non lo sarà** — il registro che ne avrebbe registrato la verifica è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-MAP-INTERACTION-GRAPH` · Release: `v0.1` · Roadmap: `E23.4`  
 > Stato: **DESIGNED** · Gate: `0/10`  
 > Scenario: `Spec.Map.Interaction.SwitchOpensDoor (pianificato)`  
 > La pagina spiega che una porta cambia la topologia; che qualcuno possa aprirla da lontano non esiste ancora.  
 > Verificato il `—` su `—`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-INTERACTION-GRAPH -->
 
 ## Che cosa significa
 
@@ -195,26 +195,26 @@ definizione dell'elemento e dai suoi trigger.
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-INTERACTIVE-EDGES -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-MAP-INTERACTIVE-EDGES` · Release: `v0.1` · Roadmap: `E9.3`  
 > Stato: **INTEGRATED** · Gate: `7/9`  
 > Scenario: `Visual.Map.ClosedDoor`  
 > Dato, regole di blocco e mutazione del bordo sono implementati e testati; l'**interazione del giocatore** (`Action.Interact`) arriva con E10.  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-INTERACTIVE-EDGES -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-SPECIAL-TRANSITIONS -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-09** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-MAP-SPECIAL-TRANSITIONS` · Release: `v0.1` · Roadmap: `E9.4`  
 > Stato: **INTEGRATED** · Gate: `7/9`  
 > Scenario: `Visual.Map.MultiLevel`  
 > Verificato il `2026-08-09` su `4a3fd20`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-SPECIAL-TRANSITIONS -->
 
 ## Fonti normative
 

@@ -92,27 +92,27 @@ Le azioni sono ordinate in modo deterministico usando macro-fase, priorità inte
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-LOS -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-MAP-LOS` · Release: `v0.1` · Roadmap: `E2.4`  
 > Stato: **RELEASE_READY** · Gate: `6/7`  
 > Scenario: `Combat.BlockedByWall`  
 > Vista e targeting esistono; la **percezione** completa (chi sa cosa, E13) e' un altro sistema e non c'e' ancora.  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-LOS -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-WARNINGS -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-WARNINGS` · Release: `v0.1` · Roadmap: `E11.1, E11.2`  
 > Stato: **IMPLEMENTING** · Gate: `3/7`  
 > Scenario: `Combat.FriendlyFire`  
 > I pezzi che mancano li porta: `RT-FEAT-UI-CERTAINTY`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-WARNINGS -->
 
 ## Fonti normative
 

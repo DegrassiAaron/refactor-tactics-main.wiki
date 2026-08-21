@@ -4,15 +4,15 @@
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-POINTER-INTERACTION -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-13** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-POINTER-INTERACTION` · Release: `v0.1` · Roadmap: `E11.8`  
 > Stato: **IMPLEMENTING** · Gate: `1/8`  
 > Scenario: `Visual.UI.SelectMoveCancel (pianificato)`  
 > Verificato il `2026-08-13` su `80e10a1d`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-POINTER-INTERACTION -->
 
 ## Una partita in una frase
 
@@ -88,15 +88,15 @@ Oggi non c'è un pannello che riassuma il **piano dell'unità selezionata** nei 
 azione principale, reazione — e non c'è un elenco laterale della squadra: la salute si legge solo dalla
 barra sopra ciascuna unità.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-SCREEN-HUD -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-13** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-SCREEN-HUD` · Release: `v0.1` · Roadmap: `E11.7`  
 > Stato: **IMPLEMENTING** · Gate: `1/7`  
 > Scenario: `—`  
 > Verificato il `2026-08-13` su `7afe6264`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-SCREEN-HUD -->
 
 > Il blocco qui sopra riguarda **solo** questo paragrafo: lo Screen HUD è CP 11.7, la terna degli slot è
 > CP 11.1. Tutto ciò che è descritto sopra il paragrafo **esiste già**.
@@ -115,55 +115,55 @@ Chiediti:
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-TACTICAL-CAMERA -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-14** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-TACTICAL-CAMERA` · Release: `v0.1` · Roadmap: `E11.1`  
 > Stato: **IMPLEMENTING** · Gate: `2/6`  
 > Scenario: `—`  
 > Verificato il `2026-08-14` su `a330ba79`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-TACTICAL-CAMERA -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-PLANNING -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-PLANNING` · Release: `v0.1` · Roadmap: `E11.1`  
 > Stato: **RELEASE_READY** · Gate: `6/7`  
 > Scenario: `Movement.SwapRejectedByPlanning`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-PLANNING -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-ACTION-GHOSTS -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-ACTION-GHOSTS` · Release: `v0.1` · Roadmap: `E11.5, E11.6`  
 > Stato: **SPECIFIED** · Gate: `1/8`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-ACTION-GHOSTS -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-CERTAINTY -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-18** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-CERTAINTY` · Release: `v0.1` · Roadmap: `E11.2`  
 > Stato: **IMPLEMENTING** · Gate: `3/8`  
 > Scenario: `—`  
 > Verificato il `2026-08-18` su `0accdd4`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-CERTAINTY -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-NET-PRIVATE-PLANNING -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-NET-PRIVATE-PLANNING` · Release: `v0.1` · Roadmap: `E5.4`  
 > Stato: **TESTABLE** · Gate: `5/8`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-NET-PRIVATE-PLANNING -->
 
 ## Fonti normative
 

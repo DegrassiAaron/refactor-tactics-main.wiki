@@ -25,25 +25,25 @@ Un attacco pianificato può essere perfetto rispetto alla posizione attuale del 
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-DETERMINISM -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-16** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-CORE-DETERMINISM` · Release: `v0.1` · Roadmap: `E12.1, E12.6`  
 > Stato: **INTEGRATED** · Gate: `6/8`  
 > Scenario: `RT_Showcase_Relay_v01`  
 > Verificato il `2026-08-16` su `79633a3`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-DETERMINISM -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-TURNLOG -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-10** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-CORE-TURNLOG` · Release: `v0.1` · Roadmap: `E12.1, E12.6`  
 > Stato: **RELEASE_READY** · Gate: `7/8`  
 > Scenario: `Visual.Core.PhaseOrder`  
 > Verificato il `2026-08-10` su `51b5afa`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-TURNLOG -->
 
 ## Fonti normative
 

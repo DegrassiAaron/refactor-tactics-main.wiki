@@ -280,68 +280,68 @@ scenario può dichiarare *«le celle che cambia rispetto all'arena»* senza tocc
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-SCENARIO-BROWSER -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-SCENARIO-BROWSER` · Release: `v0.1` · Roadmap: `fuori scope`  
 > Stato: **INTEGRATED** · Gate: `6/8`  
 > Scenario: `Movement.Basic`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-SCENARIO-BROWSER -->
 
 Le cinque sezioni qui sopra sono cinque workspace, e ognuna ha la propria riga: è il motivo per cui
 i titoli non portano più un'etichetta scritta a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-VALIDATION -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-TOOL-VALIDATION` · Release: `v0.1` · Roadmap: `E1.4`  
 > Stato: **DONE** · Gate: `5/5`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-VALIDATION -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-DEBUG-CONSOLE -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-TOOL-DEBUG-CONSOLE` · Release: `v0.1` · Roadmap: `E11.4`  
 > Stato: **IMPLEMENTING** · Gate: `3/6`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-DEBUG-CONSOLE -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-BALANCE-GROUND -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-TOOL-BALANCE-GROUND` · Release: `v0.1` · Roadmap: `E1.2`  
 > Stato: **IMPLEMENTING** · Gate: `3/6`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-BALANCE-GROUND -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-SCENARIO-COMPOSER -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Mai verificata, e non lo sarà** — il registro che ne avrebbe registrato la verifica è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-TOOL-SCENARIO-COMPOSER` · Release: `future` · Roadmap: `M9`  
 > Stato: **DESIGNED** · Gate: `0/7`  
 > Scenario: `—`  
 > Verificato il `—` su `—`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-SCENARIO-COMPOSER -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-TOOL-MAP-EDITOR -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-12** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-TOOL-MAP-EDITOR` · Release: `v0.1` · Roadmap: `M9`  
 > Stato: **INTEGRATED** · Gate: `5/6`  
 > Scenario: `—`  
 > Verificato il `2026-08-12` su `4fce92ca`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-TOOL-MAP-EDITOR -->
 
 ## Fonti normative
 

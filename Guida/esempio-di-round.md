@@ -52,35 +52,35 @@ Il gioco aggiorna gli effetti di fine round e passa al Planning successivo.
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-TURN -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-CORE-TURN` · Release: `v0.1` · Roadmap: `E2.2, E2.1`  
 > Stato: **RELEASE_READY** · Gate: `8/9`  
 > Scenario: `Visual.Core.PhaseOrder`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-TURN -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-CORE-PLAYBACK -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-CORE-PLAYBACK` · Release: `v0.1` · Roadmap: `E11.1`  
 > Stato: **INTEGRATED** · Gate: `5/7`  
 > Scenario: `Visual.Core.PhaseOrder`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-CORE-PLAYBACK -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-COMBAT-LOG -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-10** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-COMBAT-LOG` · Release: `v0.1` · Roadmap: `E11.3`  
 > Stato: **RELEASE_READY** · Gate: `6/7`  
 > Scenario: `Visual.Core.PhaseOrder`  
 > Verificato il `2026-08-10` su `c634c50`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-COMBAT-LOG -->
 
 ## Fonti normative
 

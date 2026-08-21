@@ -95,15 +95,15 @@ la conoscenza parziale ha la sua epic.
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ACTION-PLAN-VALIDATION -->
 
-> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Mai verificata, e non lo sarà** — il registro che ne avrebbe registrato la verifica è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> ⚠️ **Progettata, non implementata.** Questa pagina descrive una meccanica **decisa e documentata** che il gioco **non esegue ancora**: oggi non è giocabile. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-ACTION-PLAN-VALIDATION` · Release: `v0.2` · Roadmap: `E38`  
 > Stato: **DESIGNED** · Gate: `0/10`  
 > Scenario: `Spec.ActionEconomy.OverwatchReservesMovementSlot (pianificato)`  
 > Verificato il `—` su `—`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ACTION-PLAN-VALIDATION -->
 
 ## Fonti normative
 

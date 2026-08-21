@@ -4,15 +4,15 @@
 
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-UI-BOARD-GRAMMAR -->
 
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-16** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-UI-BOARD-GRAMMAR` · Release: `v0.1` · Roadmap: `E47.3`  
 > Stato: **IMPLEMENTING** · Gate: `0/7`  
 > Scenario: `—`  
 > Verificato il `2026-08-16` su `80d967ee`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-UI-BOARD-GRAMMAR -->
 
 ![La mappa è un'arma: superfici, oggetti, coperture e transizioni su una scena esagonale isometrica](images/wiki/core/05_mappa-e-un-arma.png)
 
@@ -93,56 +93,56 @@ La quota non dà un bonus numerico universale alla vista nella v0.1. È già imp
 
 Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-HEXGRAPH -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-MAP-HEXGRAPH` · Release: `v0.1` · Roadmap: `E2.1`  
 > Stato: **RELEASE_READY** · Gate: `8/9`  
 > Scenario: `Visual.Map.MultiLevel`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-HEXGRAPH -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-MAP-HIGH-GROUND -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-MAP-HIGH-GROUND` · Release: `v0.1` · Roadmap: `E9.1`  
 > Stato: **INTEGRATED** · Gate: `6/8`  
 > Scenario: `Visual.Map.HighGroundNoBonus`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-MAP-HIGH-GROUND -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-TERRAIN -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-ENV-TERRAIN` · Release: `v0.1` · Roadmap: `E8.1`  
 > Stato: **INTEGRATED** · Gate: `6/9`  
 > Scenario: `Visual.Movement.RoughRefusesCharge`  
 > Gli otto terreni sono implementati e testati; strutture e interazioni continuano a essere estese.  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-TERRAIN -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-STEAM -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-09** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-ENV-STEAM` · Release: `v0.1` · Roadmap: `E8.1`  
 > Stato: **INTEGRATED** · Gate: `6/9`  
 > Scenario: `Visual.Combat.SmokeCapsTargeting`  
 > Verificato il `2026-08-09` su `4c50c07`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-STEAM -->
 
-<!-- RT_FEATURE_STATUS:BEGIN RT-FEAT-ENV-ICE -->
 
-> **Stato di sviluppo** — generato dal Feature Registry, non modificare a mano.  
+> ⛔ **Fotografia ferma al 2026-08-08** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> **Stato di sviluppo** — **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
 > Feature: `RT-FEAT-ENV-ICE` · Release: `v0.1` · Roadmap: `E8.1`  
 > Stato: **INTEGRATED** · Gate: `6/9`  
 > Scenario: `Visual.Environment.IceSlide`  
 > Verificato il `2026-08-08` su `2094b86`
 
-<!-- RT_FEATURE_STATUS:END RT-FEAT-ENV-ICE -->
 
 ## Fonti normative
 

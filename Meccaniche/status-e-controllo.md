@@ -246,10 +246,11 @@ Due conseguenze che il giocatore vede:
 La feature è `RT-FEAT-STATUS-FRAMEWORK` — roadmap **E36**, release **v0.2**, stato **DESIGNED**,
 gate **0/9** al momento in cui questa pagina è stata scritta. ⛔ La pagina che ne teneva il valore aggiornato è stata ritirata il 2026-08-21: oggi si legge in [`roadmap-v0.1.md`](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/roadmap/roadmap-v0.1.md).
 
-> ⚙️ **Questa pagina non ha ancora il blocco generato.** Il deploy trasporta i blocchi
-> `RT_FEATURE_STATUS` solo sulle pagine che il registry dichiara nei propri `wiki_refs`: finché
-> `RT-FEAT-STATUS-FRAMEWORK` non elenca questa pagina, il numero qui sopra è **scritto a mano e
-> invecchia in silenzio** — esattamente ciò che il blocco generato esiste per impedire. Aggiungere il
+> ⛔ **Questa pagina non ha mai avuto il blocco generato, e ora non può più averlo.** Il deploy lo
+> trasportava solo sulle pagine che il registry dichiarava nei propri `wiki_refs`, e
+> `RT-FEAT-STATUS-FRAMEWORK` non elencava questa; il registry è stato rimosso il 2026-08-21. Il numero
+> qui sopra resta **scritto a mano e invecchia in silenzio** — che era esattamente ciò che il blocco
+> generato esisteva per impedire, e che ora vale per **tutte** le pagine. Aggiungere il
 > riferimento nel registry è il modo di chiudere la questione.
 
 ## Fonti normative
