@@ -101,8 +101,11 @@ Una sola forma è condivisa da difesa, vista e Overwatch: **niente tre definizio
 > **esiste** da quel giorno, e segna come «in lavorazione» un checkpoint dell'Overwatch che era **già
 > chiuso**. I colori della sua legenda sono suoi e non corrispondono agli stati del Feature Registry.
 >
-> Lo stato vivo è il blocco in fondo a questa pagina. ⛔ *Stato delle feature* è stata ritirata il 2026-08-21; era una pagina che
-> sono **generati**. Se divergono, ha ragione il generato.
+> Fino al 2026-08-21 questa nota rimandava al blocco in fondo alla pagina, che era generato e diceva
+> lo stato vivo. Non lo dice più: ⛔ è fermo al **2026-08-13** su `83fb5ee9`, cioè allo **stesso
+> giorno** dell'immagine. Le due non si correggono più a vicenda — sono due fotografie della stessa
+> data. Lo stato di oggi sta nel codice e nei test in `Source/RefactorTactics/`; il perché e le altre
+> fonti sono in [[Stato delle feature|Stato-delle-feature]].
 
 ## Una nota per chi manutiene questa coppia
 
