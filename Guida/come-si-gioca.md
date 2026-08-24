@@ -5,13 +5,6 @@
 > **Già giocabile?** Lo stato di sviluppo dei sistemi citati qui è [in fondo alla pagina](#stato-di-sviluppo).
 
 
-> ⛔ **Fotografia ferma al 2026-08-13** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
->  
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
-> Feature: `RT-FEAT-UI-POINTER-INTERACTION` · Release: `v0.1` · Roadmap: `E11.8`  
-> Stato: **IMPLEMENTING** · Gate: `1/8`  
-> Scenario: `Visual.UI.SelectMoveCancel (pianificato)`  
-> Verificato il `2026-08-13` su `80e10a1d`
 
 
 ## Una partita in una frase
@@ -89,17 +82,9 @@ azione principale, reazione — e non c'è un elenco laterale della squadra: la 
 barra sopra ciascuna unità.
 
 
-> ⛔ **Fotografia ferma al 2026-08-13** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
->  
-> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
-> Feature: `RT-FEAT-UI-SCREEN-HUD` · Release: `v0.1` · Roadmap: `E11.7`  
-> Stato: **IMPLEMENTING** · Gate: `1/7`  
-> Scenario: `—`  
-> Verificato il `2026-08-13` su `7afe6264`
 
 
-> Il blocco qui sopra riguarda **solo** questo paragrafo: lo Screen HUD è CP 11.7, la terna degli slot è
-> CP 11.1. Tutto ciò che è descritto sopra il paragrafo **esiste già**.
+> Riguarda **solo** questo paragrafo: tutto ciò che è descritto sopra **esiste già ed è giocabile**.
 
 ## La regola mentale più importante
 
@@ -113,7 +98,9 @@ Chiediti:
 
 ## Stato di sviluppo
 
-Generato dal Feature Registry del repository del gioco: dice quanto di questa pagina il gioco esegue davvero. Non modificare a mano.
+Quanto di questa pagina il gioco esegue davvero. ⛔ **Non è più generato**: il Feature Registry che
+produceva questi blocchi è stato rimosso il 2026-08-21, quindi da qui in poi si corregge **a mano** —
+e ogni blocco porta la data a cui è fermo.
 
 
 > ⛔ **Fotografia ferma al 2026-08-14** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
@@ -163,6 +150,28 @@ Generato dal Feature Registry del repository del gioco: dice quanto di questa pa
 > Stato: **TESTABLE** · Gate: `5/8`  
 > Scenario: `—`  
 > Verificato il `2026-08-08` su `2094b86`
+
+
+I due blocchi che seguono descrivono il **puntatore** e lo **Screen HUD**, citati nel corpo della pagina.
+Stavano accanto ai rispettivi paragrafi: sono stati portati qui, dove la pagina dichiara di tenere lo stato.
+Lo Screen HUD è `CP 11.7`, la terna degli slot `CP 11.1`.
+
+> ⛔ **Fotografia ferma al 2026-08-13** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
+> Feature: `RT-FEAT-UI-POINTER-INTERACTION` · Release: `v0.1` · Roadmap: `E11.8`  
+> Stato: **IMPLEMENTING** · Gate: `1/8`  
+> Scenario: `Visual.UI.SelectMoveCancel (pianificato)`  
+> Verificato il `2026-08-13` su `80e10a1d`
+
+
+> ⛔ **Fotografia ferma al 2026-08-13** — il registro che la teneva aggiornata è stato rimosso il 2026-08-21: [[perché, e dove guardare adesso|Stato-delle-feature]]
+>  
+> 🚧 **Parzialmente giocabile.** Il codice esiste ma la feature non è completa: i gate qui sotto dicono quanto manca. Blocco **non più generato**: il Feature Registry è stato rimosso il 2026-08-21, e da qui in poi si corregge a mano.  
+> Feature: `RT-FEAT-UI-SCREEN-HUD` · Release: `v0.1` · Roadmap: `E11.7`  
+> Stato: **IMPLEMENTING** · Gate: `1/7`  
+> Scenario: `—`  
+> Verificato il `2026-08-13` su `7afe6264`
 
 
 ## Fonti normative
