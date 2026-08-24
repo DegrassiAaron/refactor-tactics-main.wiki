@@ -135,6 +135,22 @@ Sono **quattro** limiti che rispondono a domande diverse, e non si convertono l'
 Se un'azione ti è vietata, il gioco deve dirti **quale** dei quattro te la sta vietando: «slot occupato» e
 «non ancora ricaricata» portano a due mosse diverse.
 
+![Action economy: un movimento, una principale, una reazione, e Wait che non occupa nessuno slot; i quattro budget indipendenti, fase diversa da slot, piani legali e illegali, drawback invece di costo](images/wiki/technical/45_action-economy.png)
+
+> 📌 **La stessa cosa detta con i nomi tecnici.** `VIS-3` · v1.0 · 23 agosto 2026, e si autodichiara
+> `CURRENT CANON` accanto a `IMPL. DEBT`. Se questa sezione ti basta, la figura non aggiunge regole:
+> aggiunge i nomi con cui le stesse regole compaiono nel codice e nei documenti. Il dettaglio, con gli
+> owner riga per riga, sta nella [[scheda dati|azioni-e-movimento-scheda-dati]].
+>
+> **Verificata contro `Source/` e contro gli owner doc**: `Sprint 8 MP`, `Withdraw 2 MP`, `Move 5 MP`
+> — e `Sneak` senza valore, che è il buco già registrato come `AE-5`. `Charge` sulla principale,
+> `Brace` che si radica da sé, `Sprint` che rinuncia alla reazione: sono le quattro forme di drawback
+> di questa pagina.
+>
+> ⚠️ **Il riquadro in fondo dichiara un debito vero.** `Sprint` è canonicamente un profilo della
+> famiglia `Move` e deve risolvere dopo il `Blast`; nel codice risolve ancora prima, come movimento
+> rapido. È `D-116`, ed è aperto.
+
 > 🔜 **In arrivo nella v0.2 — i limiti diventeranno cinque.** Oggi i punti movimento rispondono da soli a
 > *«fin dove arrivo?»*, e per questo il terreno accidentato e la distanza si mangiano lo stesso numero.
 > [D-117](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/decisions/RT_PDR_00_Decision_Log.md)

@@ -101,6 +101,31 @@ Due conseguenze che si leggono nel diagramma: un passo **bloccato** non ti gira 
 puoi, resti come sei — e la correzione finale avviene **dopo** l'ultimo passo, quindi non cambia
 retroattivamente il lato che hai offerto a metà strada.
 
+![Movement + Facing System: traversal contro transfer, la matrice dei quattro modi di muoversi, profili di movimento, facing durante il movimento, movimento forzato, pivot finale e angolo d'ingresso tattico](images/wiki/technical/52_movement-facing-system.png)
+
+> 📌 **Il facing e il movimento, nella stessa tavola.** `VIS-10` · v1.0 · 23 agosto 2026 · UE 5.8.1,
+> con tre badge: `CANON`, `RUNTIME`, `IMPL. DEBT`. La matrice al centro è la parte che qui non c'era:
+> quattro modi di attraversare lo spazio — `Move`, `Dash`, `Transfer`, `Forced` — confrontati su otto
+> proprietà, fra cui **da dove ciascuno prende il facing**.
+>
+> **La regola di questa sezione è la sua, parola per parola**: il facing è la direzione dell'**ultimo
+> passo completato**, mai del prossimo passo pianificato. E la figura dice anche perché l'alternativa è
+> stata scartata, che è la ragione dichiarata in `adr-0008` §3: il facing è una posa **osservabile**, e
+> derivarlo dal passo successivo lascerebbe leggere a un avversario dove stai per andare.
+>
+> **I numeri coincidono con `Source/` e con gli owner doc**: `Move 5 MP`, `Sprint 8 MP`,
+> `Withdraw 2 MP`, `Sneak` senza valore — il buco `AE-5` — e i cinque valori di `ERTMovementStyle`
+> sono quelli dell'enum, nessuno in più.
+>
+> 🎯 **Due righe che chiudono equivoci ricorrenti.** Il movimento forzato — spinte, trazioni,
+> respingimenti — **non consuma** punti movimento della vittima, non le occupa slot, e le fa
+> attraversare le celle davvero, hazard compresi: essere spinti dentro il fuoco brucia anche con zero
+> punti spesi. E il piano **non si ricalcola da solo**: un percorso ostruito produce una risoluzione
+> dichiarata, non una rotta nuova scelta dal motore.
+>
+> ⚠️ **Il riquadro `Sprint` dichiara un debito aperto**, lo stesso di `D-116`: canonicamente `Sprint` è
+> un profilo della famiglia `Move` e risolve dopo il `Blast`, nel codice risolve ancora prima.
+
 ## Quando cambia, dentro il round
 
 Il facing non è un valore per turno: cambia **più volte**, e ogni sistema legge il valore più recente al

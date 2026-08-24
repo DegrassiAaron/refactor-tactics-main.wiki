@@ -21,7 +21,20 @@
 
 ## Il flusso, dall'evento al consumatore
 
-![Team Knowledge e percezione: il flusso da evento di simulazione a view model sanitizzato, i livelli di conoscenza, i fattori di percezione e le regole di privacy](images/wiki/technical/41_team-knowledge-perception.png)
+![Team Knowledge e percezione — UML: perceiver e visione frontale, conoscenza di squadra, memoria dell'ultimo contatto, classificazione del bersaglio e confine di privacy](images/wiki/technical/58_team-knowledge-perception-uml.png)
+
+> 📌 **Sostituisce la figura del 16 agosto**, che questa pagina teneva con due difetti di contenuto
+> dichiarati: usava «Fog of War», un nome che il progetto ha deciso di non adottare, ed elencava sei
+> livelli di conoscenza dove il brief ne adotta tre più una memoria. `VIS-16` · v1.0 · 23 agosto 2026
+> · UE 5.8.1, `CURRENT RUNTIME`. **Entrambi i difetti sono chiusi**, e non per accordo con la pagina
+> ma perché la figura legge il codice: `ERTAwareness` ha esattamente tre valori — `Hidden`,
+> `Uncertain`, `Detected` — e `FogOfWar` non compare, né nella figura né in `Source/`.
+>
+> **Verificata riquadro per riquadro, e coincide anche sui numeri**: `CloseAwarenessRange = 2`,
+> `ContactLifetimeTurns = 1` — cioè la persistenza a un turno che questa pagina dichiara qui sotto —
+> visione frontale a 120° con LOS richiesta, consapevolezza ravvicinata a 360° entro due celle.
+> Tutti i tipi nominati esistono: `FRTPerceiver` 9 file, `URTPerceptionLibrary` 5, `FRTTeamKnowledge`
+> 8, `FRTLastKnownContact` 6, `URTTeamKnowledgeLibrary` 6, `URTAcousticPropagationLibrary` 5.
 
 La catena della figura è quella vera, ed è la ragione per cui vale la pena averla:
 
@@ -32,17 +45,14 @@ eventi di simulazione → percezione → conoscenza di squadra → view model sa
 I consumatori sono quattro — UI, targeting, bot, avvisi — e leggono **tutti la stessa fonte**. È la
 proprietà che rende la privacy verificabile invece che promessa.
 
-> ⚠️ **Due divergenze dal testo di questa pagina, entrambe di contenuto.**
->
-> **«Applica Fog of War»**, nel riquadro del view model, usa un nome che il progetto ha deciso di non
-> adottare: il concetto è la conoscenza parziale di squadra. `FogOfWar` non esiste nel codice.
->
-> **La figura elenca sei livelli di conoscenza**; il brief ne adotta **tre più una memoria** — vedi
-> qui sotto. Dei sei, `Inferred` è **belief**, cioè `E27` / v0.3: non è uno stato della conoscenza
-> corrente, e la regola che lo governa è che *un'ipotesi non promuove mai un nemico a «visto»*.
->
-> Le regole di privacy in fondo alla figura sono invece **corrette e complete**, compresa quella che
-> si dimentica più spesso: niente metadati di pianificazione — slot usati, timer di ready.
+La figura aggiunge il passaggio che la vecchia lasciava implicito: l'incertezza **cambia il tipo di
+bersaglio legale**, e lo fa con un enum suo, `ERTTargetKnowledge` — `Allowed` per un nemico rilevato,
+`CellOnly` per un contatto incerto, `Rejected` per uno nascosto. Un'unità che non sai dov'è non è un
+bersaglio con una penalità: non è un bersaglio, e l'azione usa il proprio fallback dichiarato.
+
+> 🎯 **`Uncertain` non è «rilevato male».** Su un contatto incerto puoi bersagliare la **cella**
+> dell'ultimo contatto, se l'azione lo consente, e non puoi agganciare l'unità. La distinzione è
+> quella fra informazione storica e visione a raggi X, e la figura la scrive per esteso.
 
 ## Tre stati, più una memoria — e perché la distinzione conta
 

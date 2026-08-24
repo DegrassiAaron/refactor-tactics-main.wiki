@@ -60,6 +60,38 @@ proteggerebbe di più, e sarebbe un cambio di bilanciamento mascherato da cambio
 
 Una sola forma è condivisa da difesa, vista e Overwatch: **niente tre definizioni diverse di «davanti»**.
 
+## Il modello, dal grafo al facing autorevole
+
+![Movement + Facing System — UML: mappa e dati dell'azione, resolver runtime, confine semantico delle celle attraversate, regola del facing corrente, pivot finale, i quattro percorsi di movimento](images/wiki/technical/53_movement-facing-uml.png)
+
+> 📌 `VIS-11` · v1.0 · 23 agosto 2026 · UE 5.8.1, con tre badge — `RUNTIME`, `CANON`, `IMPL. DEBT`.
+> La riga che tiene insieme la figura sta in fondo: **tre librerie, tre domande diverse**.
+> `URTHexPathLibrary` risponde a *«quale percorso è pianificabile?»*, `URTHexSimLibrary` a *«che cosa
+> succede davvero durante il movimento simultaneo?»*, `URTMovementActionLibrary` a *«come attraversa
+> questo stile di movimento?»*. Non è una gerarchia: sono responsabilità separate, e la figura nega
+> esplicitamente che il pathfinding di Unreal sia l'autorità tattica.
+>
+> **Verificata su `Source/`**: `URTHexPathLibrary` 23 file, `URTHexSimLibrary` 25,
+> `URTMovementActionLibrary` 13, `ERTHexDirection` 68, `ERTMovementStyle` 28, `FRTHexMoveResult` 12,
+> `URTPerceptionLibrary` 5, `URTHexCombatLibrary` 24. `ERTMovementStyle` ha i cinque valori del
+> diagramma e nient'altro.
+>
+> 🎯 **Il riquadro `FACING` è la regola di `adr-0008` in forma di contratto**: `FacingAt(k)` è la
+> direzione dell'ultimo passo **completato**, il prossimo passo pianificato è input **non ammesso**, e
+> i consumatori — copertura direzionale, arco frontale della percezione, geometria di reazione e
+> Overwatch — leggono sempre il valore corrente. La figura la chiama *«no future-path leak into
+> current state»*, che è l'invariante `#6` detta dal lato dei dati.
+>
+> ⚠️ **Due nomi del riquadro `URTHeroData` sono canone e non codice.** `MoveEndPivotMaxSteps` e
+> `DashEndPivotMaxSteps` hanno **zero occorrenze** in `Source/`, mentre `MovePoints`, nello stesso
+> riquadro, ne ha 11. I due campi sono decisi — `D-060`, `adr-0008` §1, con la tabella per eroe che
+> [[la pagina del giocatore|facing-e-direzionalita]] pubblica — ma il **budget di pivot non è
+> implementato**. La figura non distingue i due casi dentro il riquadro; questa nota lo fa al posto
+> suo, ed è la stessa lacuna che `FAC-12` registra qui sopra.
+>
+> ℹ️ **Il riquadro `«FUTURE — E39»`** — `Blink`, `Swap`, `Recall` — è dichiarato senza forma del dato:
+> non sono valori dell'enum corrente, e la figura lo scrive invece di disegnarli come se esistessero.
+
 ## Copertura degli scenari — fotografia del 2026-08-13
 
 ![Mappa di copertura degli scenari del facing](images/wiki/technical/23_facing-scenario-coverage-snapshot.png)

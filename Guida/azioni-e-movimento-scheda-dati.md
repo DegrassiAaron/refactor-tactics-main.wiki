@@ -55,6 +55,29 @@ e `RES_REACTION` (cap 1). È un sinonimo ammesso **nei soli documenti di bilanci
 sistema — e quel workbook resta `RESEARCH`
 ([D-023](https://github.com/DegrassiAaron/refactor-tactics-main/blob/main/docs/decisions/RT_PDR_00_Decision_Log.md)).
 
+![Action economy — UML: piano dell'unità e validazione, ERTActionSlot, i quattro budget indipendenti senza frecce di conversione, esempi di piano valido e illegale, migrazione di Sprint](images/wiki/technical/46_action-economy-uml.png)
+
+> 📌 **La vista strutturale dei quattro budget.** `VIS-4` · v1.0 · 23 agosto 2026 · UE 5.8.1, con tre
+> stati dichiarati insieme: `RUNTIME`, `CANON`, `IMPL. DEBT`. Il riquadro che vale la pena guardare è
+> quello centrale: quattro budget **senza una sola freccia di conversione fra loro**, che è la
+> proprietà enunciata qui sopra disegnata invece che detta.
+>
+> **Verificata su `Source/`.** `ERTActionSlot` ha esattamente i cinque valori del diagramma —
+> `None`, `Movement`, `Main`, `MovementAndMain`, `Reaction` — e la figura marca `MovementAndMain` come
+> debito di migrazione da sé, senza che questa pagina debba correggerla. `URTPlanValidationLibrary`
+> esiste (3 file), `URTHeroData` 56, `FRTActionDef` 50, `ARTTurnManager` 96.
+>
+> ⚠️ **Due nomi nel riquadro `URTHeroData` sono canone, non codice.** `MoveEndPivotMaxSteps` e
+> `DashEndPivotMaxSteps` hanno **zero occorrenze** in `Source/`, mentre `MovePoints`, che sta nello
+> stesso riquadro, ne ha 11. Non è un errore della figura sul canone: i due campi sono decisi da
+> `D-060` in `docs/decisions/adr-0008-rotazione-e-policy-di-facing.md` §1, con la tabella per eroe —
+> Gadget 2/2, Phase 2/3, Riktor 1/0, Wraith 3/3, scala 0–3. È il **budget di pivot a non essere
+> implementato**, ed è la stessa cosa che dice `FAC-12` in fondo a questa pagina. La figura non
+> distingue i due casi dentro il riquadro; questa nota lo fa al posto suo.
+>
+> La label *«Signature Resource Data»* è invece dichiarata dalla figura stessa come concettuale:
+> nessun identificatore C++ le corrisponde, ed è il conflitto `AE-4`.
+
 ## Il peso si paga in drawback, non in costo
 
 Se non esiste una grandezza da spendere, resta la domanda che il costo risolveva: come si impedisce a
@@ -91,6 +114,45 @@ Un'azione è una definizione con una lista di **effetti atomici** — `Damage`, 
 `Pull`, `Status`, `DamageReduction`, `SetDoorState`, `SelfReposition`, `CancelDisplacement`,
 `CancelStatus` e poche altre. L'effetto porta poco: che cosa fa, quanto, con quale tag di status e per
 quanto tempo.
+
+![Ability / Effect System: azioni data-driven, cinque principi, il flusso da piano a TurnLog, un esempio reale con i suoi effetti, targeting, fallback e vocabolario degli effetti](images/wiki/technical/43_ability-effect-system.png)
+
+> 📌 **«E poche altre» è esattamente una.** Il vocabolario degli effetti della v0.1 è **chiuso** e ha
+> dodici voci: le undici elencate qui sopra più `DamageStructure`. La figura le mostra tutte, e
+> l'enum `ERTActionEffect` in `Source/` (36 file) le porta nello stesso ordine. `VIS-1` · v1.0 ·
+> 23 agosto 2026 · UE 5.8.1, `CURRENT RUNTIME`.
+>
+> **L'esempio non è inventato.** `Hero.Phase.PressureJet` sta nel catalogo eroi campo per campo:
+> display *«Getto in pressione»*, `ResolutionPhase = Attack`, `Priority = 50`, `Range = 5`,
+> `Shape = Line`, `Cooldown = 0`, `Fallback = AttackCell`, e i tre effetti `Damage 16` ·
+> `Status.Wet` durata 1 · `Push 1` — gli stessi numeri della [[scheda dati di
+> Phase|phase-scheda-dati]].
+>
+> 🎯 **La riga in cima chiude una domanda ricorrente**: la v0.1 **non usa GAS**. Verificato —
+> `AbilitySystemComponent` e `GameplayAbility` hanno zero occorrenze in `Source/`, e l'unica
+> dipendenza imparentata è il modulo `GameplayTags`, che serve al vocabolario dei tag di status e non
+> è il sistema di abilità di Unreal.
+
+![Ability / Effect System — UML: dato dell'azione, istanza, resolver, eventi; targeting e planning, catalogo e validazione](images/wiki/technical/44_ability-effect-uml.png)
+
+**Che cosa di questa UML esiste davvero: tutto.** È la prima figura della Wiki di cui si possa dire
+senza riserve, e per questo la tabella elenca i conteggi invece delle eccezioni.
+
+| Nel diagramma | In `Source/` |
+|---|---|
+| `URTActionData` · `FRTActionDef` | 49 e 50 file |
+| `FRTActionInstance` · `FRTActionEffectSpec` · `FRTAbilityVariant` | 17, 36 e 8 file |
+| `URTActionEffectLibrary` · `FRTActionEvent` | 10 e 9 file |
+| `ARTTurnManager` | 96 file |
+| `URTPointerLibrary` · `ERTPointerTargetKind` · `ERTAbilityShape` | 5, 6 e 29 file |
+| `URTCatalogLibrary` · `URTHeroCatalogLibrary` | 58 e 62 file |
+
+I due enum di targeting hanno i valori del diagramma e nient'altro: `ERTPointerTargetKind` è
+`None · Unit · Cell · Edge · Object`, `ERTAbilityShape` è `Single · Area · Line · Cone`.
+
+> ⚠️ **`DamageStructure` e `SetDoorState` portano un asterisco, e la figura spiega perché**: non sono
+> mutazioni di un'unità come le altre dieci, ma hanno percorsi runtime propri verso strutture e porte.
+> Vale la pena saperlo prima di trattare il vocabolario come una lista piatta.
 
 La tentazione ricorrente è di appendere all'effetto una «condizione» generica. Sotto quella singola
 parola stanno però **quattro domande diverse**, che nel progetto hanno già quattro proprietari:

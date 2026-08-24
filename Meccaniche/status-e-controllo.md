@@ -50,6 +50,41 @@ Ha una conseguenza concreta e recente: `D-169` ha **tolto** da un checkpoint il 
 Disarm invalidano l'Overwatch», perché chiedeva un comportamento a due stati che non esistono. Un
 requisito scritto su un'entità immaginaria non è severo: è solo impossibile da verificare.
 
+![Status e controllo: i sette status temporanei con i loro numeri, Electrified che non è uno status, la pipeline di applicazione, modello di durata, ordine del Cleanup e separazione dei domini](images/wiki/technical/56_status-control-system.png)
+
+> 📌 **Sette, non undici — e non è una contraddizione con la tabella qui sopra.** `VIS-14` · v1.0 ·
+> 23 agosto 2026 · UE 5.8.1, `CURRENT RUNTIME`. Gli undici sono i **tag** dichiarati in
+> `RTGameplayTags.h`, contati: undici esatti. I sette sono gli **status temporanei
+> dell'unità**: `Root`, `Slow`, `Exposed`, `Marked`, `Wet`, `Burning`, `Obscured`. Gli altri quattro
+> hanno lifecycle diversi — `Guarded`, `Braced` e `Reveal` sono tag di stato preparato o di visibilità,
+> ed `Electrified` non ha durata affatto.
+>
+> ⚡ **`Electrified` è un evento, non uno status**, e la figura è la prima fonte della Wiki a dirlo per
+> esteso. Nel codice il tag esiste, ma nessuno lo scrive in `StatusTurns`: la propagazione elettrica
+> produce un evento istantaneo, non una condizione che dura. Scrivere `Electrified` con una durata è
+> l'errore che la figura vieta per nome. Questa pagina lo collocava già fra gli **hazard**, non fra gli
+> stati dell'unità; ora c'è anche il perché.
+>
+> **I numeri coincidono con `Source/`**: `ExposedFirstHitBonus = 5`, `MarkedFirstHitBonus = 6`,
+> `BurningCleanupDamage = 8` con durata 2, e `Slow` che alza di **1 il costo di ogni cella**. Su
+> quest'ultimo la figura sta con questa pagina e **contro un commento rimasto nel codice**, che accanto
+> alla dichiarazione del tag dice ancora *«range di movimento dimezzato»*. È esattamente la formula che
+> la sezione più sotto dichiara superata: il commento non è stato aggiornato, il runtime sì.
+
+![Status e controllo — UML: specifica dell'effetto, vocabolario dei tag, ARTUnit come unico proprietario dello storage, i due storage StatusTurns e CellBoundStatuses, ciclo di Cleanup](images/wiki/technical/57_status-control-uml.png)
+
+> 📌 **Non esiste uno Status Manager, e la figura lo dichiara barrando i nomi che non ci sono.**
+> `VIS-15` · v1.0 · 23 agosto 2026 · UE 5.8.1. Verificato: `UStatusManager`, `UStatusComponent`,
+> `UControlManager` e `UStatusSubsystem` hanno **zero occorrenze** in `Source/`. Lo storage vive dentro
+> `ARTUnit`, e sono **due**: `StatusTurns` per gli status a durata, `CellBoundStatuses` per quelli che
+> la cella sostiene finché ci stai sopra. La distinzione ha una conseguenza che sorprende, e la figura
+> la mostra con un esempio: lo **stesso tag** può arrivare da due sorgenti indipendenti, e le due non
+> si sovrascrivono.
+>
+> 🎯 **Anche il controllo non ha un manager.** `Root`, `Slow` e gli spostamenti forzati non passano da
+> un sistema di controllo: emergono da status e da effetti. `Push` e `Pull` non sono nemmeno status —
+> sono effetti di spostamento, e la figura tiene la riga separata.
+
 ## `Root` non è «bloccato»
 
 È la distinzione che cambia più decisioni in partita, e vale la pena isolarla:
@@ -138,6 +173,37 @@ Cleanup          una forma a durata fissa può scadere qui
 
 > ⚙️ **Un cambio rifiutato non è un silenzio.** Deve avere un motivo registrato: *«non è successo
 > niente»* non è un esito accettabile per una cosa che il giocatore aveva dichiarato.
+
+![Character State Configuration: le cinque famiglie, il budget di complessità, il ponte con il profilo d'azione fisso, lifecycle proposto, sei regole di design, anti-pattern e stato del roster v0.1](images/wiki/technical/47_character-state-configuration.png)
+
+> 📌 **La sezione qui sopra, disegnata — e con lo stesso avvertimento in cima.** `VIS-5` · v1.0 ·
+> 23 agosto 2026 · UE 5.8.1, e i tre badge dicono tutto prima del contenuto: `CURRENT BRIEF`,
+> `POST-v0.1`, `NOT IMPLEMENTED`. Le cinque famiglie sono le cinque di questa pagina —
+> **Stance** postura, **Form** forma, **Overdrive** sovraccarico, **Environmental** ambientale,
+> **Configuration** assetto — e il principio in cima è quello che le governa tutte.
+>
+> **Il lifecycle coincide**: pianificazione → `Prep` → Dash/Blast/Move → `Cleanup`, e la figura ci
+> aggiunge la riga che chiude la domanda ricorrente — **Character State non aggiunge una macro-fase**.
+> Gli anti-pattern in fondo sono la stessa cosa detta al negativo, incluso il *«free toggle»* che qui
+> si chiama «non deve essere un interruttore».
+>
+> ℹ️ **Il roster non ne ha nessuno.** Gadget, Phase, Riktor e Wraith hanno `CHARACTER STATE ASSIGNED:
+> NONE`, e tutte le candidate restano proposte. I pesi accanto alle famiglie sono indicativi, non
+> statistiche: la figura lo scrive da sé.
+
+![Character State — UML: confini del sistema corrente, architettura proposta post-v0.1, flusso e contratto di fase, integrazione con i dati esistenti, Character State contro Temporary Status](images/wiki/technical/48_character-state-uml.png)
+
+> 📌 **Una UML che dichiara di non descrivere codice.** `VIS-6` · v1.0 · 23 agosto 2026, e il riquadro
+> proposto porta la riga *«nessun prefisso U / F / A / E — non sono classi Unreal»*. È l'onestà che a
+> questa Wiki è costato più tempo ottenere dalle figure precedenti, e qui arriva dichiarata.
+>
+> **Verde e viola sono il codice di oggi, e sono veri**: `URTHeroData` 56 file, `URTActionData` 49,
+> `FRTActionDef` 50, `URTEquipmentData` 13, `ARTTurnManager` 96. Il tratteggio è tutto il resto.
+>
+> 🎯 **Il riquadro in basso a destra è la tesi di questa pagina, in forma di diagramma**: Character
+> State e `Status.*` **non hanno alcuna relazione di ereditarietà**, e non esiste un collegamento
+> diretto da `Status.Wet` a uno stato del personaggio. Sono due sistemi che l'italiano chiama con la
+> stessa parola.
 
 ## Sette cose che si somigliano e non vanno confuse
 

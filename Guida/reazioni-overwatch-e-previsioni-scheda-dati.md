@@ -10,31 +10,43 @@
 
 ## Le due viste d'insieme
 
-![Reaction Tactic System: modello unificato, action economy, Overwatch, finestra e prompt, Brace e Reaction Profile](images/wiki/technical/26_reaction-tactic-system-infografica.png)
+![Reaction Tactic System: opportunity e decision boundary, Overwatch, Brace e Reaction Profile, declared contro executable, Reaction Clash](images/wiki/technical/54_reaction-tactic-system.png)
 
-> ⚠️ **La figura ha difetti di resa, non di contenuto.** In quattro riquadri il testo si sovrappone e
-> alcune righe sono illeggibili: *Modello unificato*, la riga `Reaction Slot` di *Action Economy*, le
-> voci `Trigger` e `Direzione` di *Overwatch*, e la chiusa di *Round / Decision Boundary*. Il testo
-> valido è quello di questa pagina; l'immagine serve come colpo d'occhio, non come fonte.
+> 📌 **Sostituisce la coppia del 19 agosto**, che questa pagina teneva con quattro riquadri illeggibili
+> dichiarati in nota. `VIS-12` · v1.0 · 23 agosto 2026 · UE 5.8.1, e si autodichiara `CURRENT RUNTIME`
+> accanto a `DESIGN NOT WIRED` — due stati diversi nella stessa figura, e la distinzione è esplicita
+> riquadro per riquadro.
 >
-> Il contenuto è stato verificato riga per riga contro gli owner doc e **coincide**: cardinalità
-> `≤1 / ≥2`, Overwatch su Main con profilo `Withdraw` e 2 MP, `3.0 s`, timeout `HOLD`,
-> `MaxPrompts = 3`, macro-fasi invariate, privacy temporale.
+> **Verificata contro gli owner doc e contro `Source/`, e coincide**: cardinalità `≤1 / ≥2`, Overwatch
+> sul Main con lo slot Movement riservato al profilo `Withdraw` (2 MP), `3.0 s` di decisione, timeout
+> deterministico `HOLD`, nessuna finestra dentro una finestra. I sei valori del riquadro
+> `ERTReactionTrigger` sono quelli dell'enum, nell'ordine dell'enum.
+>
+> **Non dice** il tetto `MaxPromptsPerReaction() = 3`, che questa pagina enuncia più sotto in
+> *Parametri*. È un'omissione, non una divergenza.
 
-![Reaction Tactic System — UML: opportunity, boundary, decision provider, commit, TurnLog e replay](images/wiki/technical/27_reaction-tactic-system-uml.png)
+![Reaction Tactic System — UML: opportunity key, reaction profile catalog, brace profile flow, privacy boundary e Reaction Clash](images/wiki/technical/55_reaction-tactic-uml.png)
 
-**Che cosa di questa UML esiste davvero.** La figura si autodichiara — *«i nomi dei servizi sono
-concettuali dove non confermati da main»* — e la verifica su `Source/` la conferma:
+**Che cosa di questa UML esiste davvero.** La coppia precedente aveva quattro nomi che il codice non
+portava. Questa non ne ha nessuno: ogni tipo del diagramma è un simbolo di `Source/`.
 
 | Nel diagramma | In `Source/` |
 |---|---|
-| `FRTReactionOpportunity` | **esiste** — 15 file |
+| `FRTReactionOpportunity` | **esiste** — 16 file |
 | `FRTReactionOpportunityKey` | **esiste** — 7 file |
-| `DecisionProvider` | **esiste** — 4 file |
-| `Opportunity Builder` · `Decision Boundary Orchestrator` · `Response Validator` · `Response Committer` | **concettuali**, nessun simbolo corrispondente |
+| `URTReactionOpportunityLibrary` | **esiste** — 20 file |
+| `FRTReactionProfileDef` · `FRTReactionResponseDef` | **esistono** — 3 e 2 file |
+| `URTCatalogLibrary` | **esiste** — 58 file |
+| `FRTReactionParticipant` · `FRTContestedBoundary` · `FRTContestedLock` · `FRTManeuverDef` · `ERTGrammarIntent` | **esistono** — 3 file ciascuno |
 
-Le prime tre righe sono architettura; le altre sono **una proposta di scomposizione**, e vanno lette
-come tali finché il codice non le nomina.
+La riga che conta è l'ultima, e la figura la tratta come merita: quei cinque tipi **esistono ma non
+sono cablati al resolver principale**. Il Reaction Clash è logica pura — `IsContested()`,
+`SortParticipantsCanonically()`, `CompareGrammarIntents()` — che nessuno chiama ancora dalla
+risoluzione. Nel diagramma la freccia verso il resolver è tratteggiata e barrata, non piena.
+
+> ⚠️ **`ERTGrammarIntent` è marcata «proposed for playtest».** I tre valori `Stand · Read · Shift`
+> sono nel codice, ma la grammatica che li ordina — `READ > STAND`, `STAND > SHIFT`, `SHIFT > READ` —
+> è una proposta da banco di prova, non gameplay canonico.
 
 ## Chi possiede cosa
 

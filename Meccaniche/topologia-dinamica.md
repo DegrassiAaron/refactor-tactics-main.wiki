@@ -87,6 +87,31 @@ Per il giocatore la conseguenza è semplice: **quello che vedi cambiare sulla ma
 > **identità narrativa** e non concede permessi né bonus — vedi [[Fazioni|Fazioni]]. Il controllo di un
 > elemento passa da squadra e possesso, non dall'organizzazione di appartenenza.
 
+![Interactive Map Elements — UML: grafo tattico multilivello, celle ed archi, porte coperture e strutture, puntatore e bersaglio logico, flusso di interazione, stato logico contro rappresentazione visiva](images/wiki/technical/51_interactive-map-elements-uml.png)
+
+> 📌 **La figura qui sopra è il catalogo di design; questa è l'architettura che c'è già.** `VIS-9` ·
+> v1.0 · 23 agosto 2026 · UE 5.8.1, `CURRENT RUNTIME`. Le due non si sostituiscono: la prima dice
+> quali elementi il progetto vuole avere, la seconda dice su che cosa poggiano quelli che esistono —
+> porte, coperture e strutture della v0.1.
+>
+> **Tutti i tipi esistono**: `FRTCellId` 186 file, `URTHexMapAsset` 151, `ARTHexMapActor` 80,
+> `URTHexCoverLibrary` 22, `ERTHexDoorState` 18, `URTHexDoorLibrary` 13, `ERTHexArcState` 10,
+> `URTStructureIdentityLibrary` 9, `RTGeometryBake` 7.
+>
+> 🎯 **La riga in cima è la tesi**: la mappa logica è un **grafo tattico multilivello**, e gli Actor
+> sono presentazione. Il gameplay autorevole legge dati di cella, topologia del grafo, stato di
+> bordo e identità stabili — non posizioni nel mondo né puntatori ad Actor. È la ragione per cui il
+> nome del personaggio non è mai la chiave, e vale per le strutture allo stesso modo.
+>
+> ℹ️ **Un portale non è un movimento, è topologia.** La figura lo dice per esteso, e chiude
+> l'equivoco che questa pagina affronta più sopra: un passaggio speciale è una transizione del grafo
+> che il pathfinding legge, non un teletrasporto applicato all'unità. Cambia la mappa, non la
+> posizione.
+>
+> ⚠️ **Un dettaglio del riquadro multilivello è dichiarato concettuale dalla figura stessa**: ponti,
+> tunnel ed elevatori compaiono come *esempio* di topologia verticale, non come classi correnti. I
+> layer sovrapposti invece sono reali, e stanno in `FRTCellId.Layer`.
+
 Il modo sbagliato di modellare una mappa è questo:
 
 ```text

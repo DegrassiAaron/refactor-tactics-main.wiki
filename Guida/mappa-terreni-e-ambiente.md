@@ -43,6 +43,21 @@ Porte e ponti non sono soltanto mesh decorative: possono cambiare la **topologia
 > potrebbe fare, non identità del dato. Il vocabolario degli elementi e il catalogo delle superfici
 > sono due assi diversi, e collassarli produce contenuti che sembrano già supportati e non lo sono.
 
+![Environment / Surface Reaction System: gli 8 terreni canonici con i loro valori, i tre livelli da non confondere, la catena superficie-effetto-status, superfici dinamiche e matrice anti-confusione](images/wiki/technical/49_environment-surface-reaction.png)
+
+> 📌 **La figura dice la stessa cosa di questa sezione, e la dice per prima**: in cima, in rosso, il
+> divieto di leggere gli otto terreni come `Fire · Water · Air · Earth · Acid · Arcane`. `VIS-7` ·
+> v1.0 · 23 agosto 2026 · UE 5.8.1, `CURRENT RUNTIME`.
+>
+> **Verificata contro il catalogo in `Source/`, riga per riga, e coincide su tutti e otto**: costi di
+> movimento, `bBlocksDashCharge` su Rough, `bConductsElectricity` su acqua bassa e superficie
+> conduttiva, `Damage 10 + Burning 2` all'ingresso nel fuoco, `MaxTargetingRangeThrough = 2` nel fumo,
+> `SlideCells = 1` sul ghiaccio, e nessun bonus numerico di vista sull'altura.
+>
+> ℹ️ **Una nota che questa pagina non dava.** L'enum `ERTHexSurface` ha un nono valore, `Void`, che la
+> figura isola come *«valore dell'enum, non terreno canonico»*. Non è un terreno mancante dalla
+> tabella qui sopra: è l'assenza di cella, e tenerlo fuori dagli otto è corretto.
+
 ### Superficie e stato non sono la stessa cosa
 
 Sono due domini separati, e il fuoco lo mostra meglio di tutti:
@@ -61,6 +76,26 @@ conduttivo è una proprietà del **bordo**, una porta chiusa è lo stato di una 
 
 Le superfici temporanee ricordano anche **che cosa c'era prima** e per quanto durano: quando scadono, il
 terreno torna quello di partenza invece di restare com'è.
+
+![Environment / Surface Reaction — UML: dato della cella, catalogo dei terreni, vocabolario condiviso degli effetti, consumatori di movimento e targeting, superfici dinamiche e confini di dominio](images/wiki/technical/50_environment-surface-uml.png)
+
+> 📌 **La vista tecnica della separazione appena descritta.** `VIS-8` · v1.0 · 23 agosto 2026 ·
+> UE 5.8.1, `CURRENT RUNTIME`. In fondo c'è la riga che vale la pena portarsi via: **dominio della
+> cella → dominio dell'effetto → dominio dell'unità**, senza ereditarietà e senza equivalenza fra i
+> tre. La cella *sostiene* lo status; l'unità lo *possiede*.
+>
+> **Tutti i tipi esistono**: `FRTHexCellData` 96 file, `ERTHexSurface` 47, `URTTerrainLibrary` 33,
+> `URTHexPathLibrary` 23, `URTHexSimLibrary` 25, `URTHexCombatLibrary` 24, `URTMovementActionLibrary`
+> 13, `FRTTerrainDef` 11.
+>
+> 🎯 **Il principio che la figura enuncia e che questa pagina dava per scontato**: terreno e azioni
+> condividono **lo stesso vocabolario di effetti**. Non esiste un sistema di effetti ambientali
+> separato — il fuoco applica `Damage` e `Status` con la stessa struttura con cui li applica
+> un'abilità, ed è la ragione per cui una superficie nuova non richiede una riga nel motore.
+>
+> ⚠️ **Un limite corrente, dichiarato nella figura**: lo scivolamento del ghiaccio vale per il Move
+> normale, e le mobilità lineari — Dash, Charge, Leap, Pass — non lo condividono. Non è una scelta di
+> design chiusa: è scritto come `CURRENT LIMIT`.
 
 ### Se il terreno cambia sotto i tuoi piedi
 
